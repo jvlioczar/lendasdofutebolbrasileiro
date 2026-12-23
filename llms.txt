@@ -41,9 +41,9 @@ Atualizado em 2026-12-24. Todas as seleções em texto corrido: [llms-full.txt](
 - [América-MG (Belo Horizonte, MG)](https://lendasdofutebolbrasileiro.biblioverse.org/times/america-mg.html): 3 de 4 seleções montadas; maiores craques: Jair Bala, Satyro Taboada e Milagres; capitão: Wellington Paulo
 - [Ipatinga (Ipatinga, MG)](https://lendasdofutebolbrasileiro.biblioverse.org/times/ipatinga.html): 1 de 4 seleções montadas; maiores craques: Rodrigo Posso, Alessandro e Walter Minhoca; capitão: William
 - [Juventude (Caxias do Sul, RS)](https://lendasdofutebolbrasileiro.biblioverse.org/times/juventude.html): 2 de 4 seleções montadas; maiores craques: Lauro, Mário Martini e Flávio Campos; capitão: Flávio Campos
-- [Caxias (Caxias do Sul, RS)](https://lendasdofutebolbrasileiro.biblioverse.org/times/caxias.html): 1 de 4 seleções montadas; maiores craques: Washington, Gil Baiano e Gilmar Dal Pozzo
-- [Ypiranga de Erechim (Erechim, RS)](https://lendasdofutebolbrasileiro.biblioverse.org/times/ypiranga-rs.html): 1 de 4 seleções montadas; maiores craques: Paulo Gaúcho, Erick e Edson
-- [Brasil de Pelotas (Pelotas, RS)](https://lendasdofutebolbrasileiro.biblioverse.org/times/brasil-pelotas.html): 1 de 4 seleções montadas; maiores craques: Claudio Milar
+- [Caxias (Caxias do Sul, RS)](https://lendasdofutebolbrasileiro.biblioverse.org/times/caxias.html): 2 de 4 seleções montadas; maiores craques: Washington, Gil Baiano e Gilmar Dal Pozzo; capitão: Felipão
+- [Ypiranga de Erechim (Erechim, RS)](https://lendasdofutebolbrasileiro.biblioverse.org/times/ypiranga-rs.html): 2 de 4 seleções montadas; maiores craques: Paulo Gaúcho, Erick e Edson; capitão: Gedeílson
+- [Brasil de Pelotas (Pelotas, RS)](https://lendasdofutebolbrasileiro.biblioverse.org/times/brasil-pelotas.html): 2 de 4 seleções montadas; maiores craques: Claudio Milar, Birinha e Leandro Leite; capitão: Leandro Leite
 - [Criciúma (Criciúma, SC)](https://lendasdofutebolbrasileiro.biblioverse.org/times/criciuma.html): 3 de 4 seleções montadas; maiores craques: Vanderlei, Itá e Soares; capitão: Itá
 - [Chapecoense (Chapecó, SC)](https://lendasdofutebolbrasileiro.biblioverse.org/times/chapecoense.html): 2 de 4 seleções montadas; maiores craques: Bruno Rangel, Danilo e Índio; capitão: Cléber Santana
 - [Avaí (Florianópolis, SC)](https://lendasdofutebolbrasileiro.biblioverse.org/times/avai.html): 2 de 4 seleções montadas; maiores craques: Zenon, Saul e Adolfinho
@@ -53,9 +53,9 @@ Atualizado em 2026-12-24. Todas as seleções em texto corrido: [llms-full.txt](
 - [Coritiba (Curitiba, PR)](https://lendasdofutebolbrasileiro.biblioverse.org/times/coritiba.html): 2 de 4 seleções montadas; maiores craques: Alex, Rafael e Dirceu Krüger; capitão: Emerson
 - [Paraná (Curitiba, PR)](https://lendasdofutebolbrasileiro.biblioverse.org/times/parana.html): 3 de 4 seleções montadas; maiores craques: Saulo, Adoílson e Régis
 - [Operário (Ponta Grossa, PR)](https://lendasdofutebolbrasileiro.biblioverse.org/times/operario-pr.html): 2 de 4 seleções montadas; maiores craques: Simão, Boschilia e Duílio Dias; capitão: Boschilia
-- [Londrina (Londrina, PR)](https://lendasdofutebolbrasileiro.biblioverse.org/times/londrina.html): 1 de 4 seleções montadas; maiores craques: Paulinho e Éverton
+- [Londrina (Londrina, PR)](https://lendasdofutebolbrasileiro.biblioverse.org/times/londrina.html): 2 de 4 seleções montadas; maiores craques: Carlos Alberto Garcia, Gauchinho e Marinho; capitão: Germano
 - [Maringá (Maringá, PR)](https://lendasdofutebolbrasileiro.biblioverse.org/times/maringa.html): 2 de 4 seleções montadas; maiores craques: Léo Maringá, Gabriel Barcos e Cristiano; capitão: Léo Maringá
-- [Cascavel (Cascavel, PR)](https://lendasdofutebolbrasileiro.biblioverse.org/times/cascavel.html): 1 de 4 seleções montadas; maiores craques: Robinho, Libano e Léo Itaperuna
+- [Cascavel (Cascavel, PR)](https://lendasdofutebolbrasileiro.biblioverse.org/times/cascavel.html): 2 de 4 seleções montadas; maiores craques: Robinho, Libano e Léo Itaperuna; capitão: Willian Gomes
 - [Bahia (Salvador, BA)](https://lendasdofutebolbrasileiro.biblioverse.org/times/bahia.html): 2 de 4 seleções montadas; maiores craques: Bobô, Charles e Paulo Rodrigues
 - [Vitória (Salvador, BA)](https://lendasdofutebolbrasileiro.biblioverse.org/times/vitoria.html): 3 de 4 seleções montadas; maiores craques: Petkovic, Mário Sérgio e Osni; capitão: Ramon Menezes
 - [Sport (Recife, PE)](https://lendasdofutebolbrasileiro.biblioverse.org/times/sport.html): 3 de 4 seleções montadas; maiores craques: Magrão, Leonardo e Raúl Bentancor; capitão: Durval
@@ -70,21 +70,21 @@ Atualizado em 2026-12-24. Todas as seleções em texto corrido: [llms-full.txt](
 - [Paysandu (Belém, PA)](https://lendasdofutebolbrasileiro.biblioverse.org/times/paysandu.html): 2 de 4 seleções montadas; maiores craques: Quarentinha, Bené e Sandro Goiano; capitão: Gino
 - [Remo (Belém, PA)](https://lendasdofutebolbrasileiro.biblioverse.org/times/remo.html): 3 de 4 seleções montadas; maiores craques: Alcino, Bira e Dico; capitão: Mesquita
 - [CRB (Maceió, AL)](https://lendasdofutebolbrasileiro.biblioverse.org/times/crb.html): 2 de 4 seleções montadas; maiores craques: Joãozinho Paulista, Silva e Roberval Davino
-- [CSA (Maceió, AL)](https://lendasdofutebolbrasileiro.biblioverse.org/times/csa.html): 1 de 4 seleções montadas; maiores craques: Mimi e Missinho
-- [ASA (Arapiraca, AL)](https://lendasdofutebolbrasileiro.biblioverse.org/times/asa.html): 1 de 4 seleções montadas; maiores craques: Freitas, Didira e Jaelson
-- [ABC (Natal, RN)](https://lendasdofutebolbrasileiro.biblioverse.org/times/abc.html): 1 de 4 seleções montadas; maiores craques: Leandrão
+- [CSA (Maceió, AL)](https://lendasdofutebolbrasileiro.biblioverse.org/times/csa.html): 3 de 4 seleções montadas; maiores craques: Jacozinho, Dida e Paranhos
+- [ASA (Arapiraca, AL)](https://lendasdofutebolbrasileiro.biblioverse.org/times/asa.html): 2 de 4 seleções montadas; maiores craques: Freitas, Didira e Jaelson
+- [ABC (Natal, RN)](https://lendasdofutebolbrasileiro.biblioverse.org/times/abc.html): 3 de 4 seleções montadas; maiores craques: Alberi, Jorginho e Danilo Menezes; capitão: Danilo Menezes
 - [América-RN (Natal, RN)](https://lendasdofutebolbrasileiro.biblioverse.org/times/america-rn.html): 2 de 4 seleções montadas; maiores craques: Souza, Ivan Silva e Scala
 - [Sampaio Corrêa (São Luís, MA)](https://lendasdofutebolbrasileiro.biblioverse.org/times/sampaio-correa.html): 4 de 4 seleções montadas; maiores craques: Pelezinho, Pimentinha e Marcelo Baron
-- [Botafogo-PB (João Pessoa, PB)](https://lendasdofutebolbrasileiro.biblioverse.org/times/botafogo-pb.html): 1 de 4 seleções montadas; maiores craques: Pagé e Warley
-- [Treze (Campina Grande, PB)](https://lendasdofutebolbrasileiro.biblioverse.org/times/treze.html): 1 de 4 seleções montadas; maiores craques: Adelino, Mário Buchudo e Harry Carey
-- [Confiança (Aracaju, SE)](https://lendasdofutebolbrasileiro.biblioverse.org/times/confianca.html): 1 de 4 seleções montadas; maiores craques: Audair, Fábio e Cristiano Alagoano
-- [River-PI (Teresina, PI)](https://lendasdofutebolbrasileiro.biblioverse.org/times/river-pi.html): 1 de 4 seleções montadas; maiores craques: Sima, Vilmar e Tassu
-- [Amazonas FC (Manaus, AM)](https://lendasdofutebolbrasileiro.biblioverse.org/times/amazonas.html): 1 de 4 seleções montadas; maiores craques: Sassá, Rafael Tavares e Ítalo
+- [Botafogo-PB (João Pessoa, PB)](https://lendasdofutebolbrasileiro.biblioverse.org/times/botafogo-pb.html): 3 de 4 seleções montadas; maiores craques: Chico Matemático, Washington Luiz e Dentinho; capitão: Washington Luiz
+- [Treze (Campina Grande, PB)](https://lendasdofutebolbrasileiro.biblioverse.org/times/treze.html): 2 de 4 seleções montadas; maiores craques: Adelino, Mário Buchudo e Harry Carey
+- [Confiança (Aracaju, SE)](https://lendasdofutebolbrasileiro.biblioverse.org/times/confianca.html): 2 de 4 seleções montadas; maiores craques: Audair, Valdson e Nunes; capitão: Fiscina
+- [River-PI (Teresina, PI)](https://lendasdofutebolbrasileiro.biblioverse.org/times/river-pi.html): 2 de 4 seleções montadas; maiores craques: Sima, Tassu e Vilmar
+- [Amazonas FC (Manaus, AM)](https://lendasdofutebolbrasileiro.biblioverse.org/times/amazonas.html): 2 de 4 seleções montadas; maiores craques: Sassá, Rafael Tavares e Ítalo Carvalho; capitão: Fabiano
 - [Rio Branco-AC (Rio Branco, AC)](https://lendasdofutebolbrasileiro.biblioverse.org/times/rio-branco-ac.html): 2 de 4 seleções montadas; maiores craques: Juliano César, Testinha e Palmiro
-- [São Raimundo-RR (Boa Vista, RR)](https://lendasdofutebolbrasileiro.biblioverse.org/times/sao-raimundo-rr.html): 1 de 4 seleções montadas; maiores craques: Belão, Tavinho e Juninho; capitão: Belão
-- [Operário-MS (Campo Grande, MS)](https://lendasdofutebolbrasileiro.biblioverse.org/times/operario-ms.html): 1 de 4 seleções montadas; maiores craques: Manga, Arturzinho e Lima
-- [Comercial-MS (Campo Grande, MS)](https://lendasdofutebolbrasileiro.biblioverse.org/times/comercial-ms.html): 1 de 4 seleções montadas; maiores craques: Cido, Búfalo Gil e Gonçalves
-- [Brasiliense (Taguatinga, DF)](https://lendasdofutebolbrasileiro.biblioverse.org/times/brasiliense.html): 1 de 4 seleções montadas; maiores craques: Gil Baiano e Wellington Dias
+- [São Raimundo-RR (Boa Vista, RR)](https://lendasdofutebolbrasileiro.biblioverse.org/times/sao-raimundo-rr.html): 2 de 4 seleções montadas; maiores craques: Belão, Tavinho e Juninho; capitão: Belão
+- [Operário-MS (Campo Grande, MS)](https://lendasdofutebolbrasileiro.biblioverse.org/times/operario-ms.html): 2 de 4 seleções montadas; maiores craques: Manga, Arturzinho e Lima
+- [Comercial-MS (Campo Grande, MS)](https://lendasdofutebolbrasileiro.biblioverse.org/times/comercial-ms.html): 2 de 4 seleções montadas; maiores craques: Cido, Búfalo Gil e Diogo
+- [Brasiliense (Taguatinga, DF)](https://lendasdofutebolbrasileiro.biblioverse.org/times/brasiliense.html): 2 de 4 seleções montadas; maiores craques: Iranildo, Wellington Dias e Jairo
 - [Gama (Gama, DF)](https://lendasdofutebolbrasileiro.biblioverse.org/times/gama.html): 2 de 4 seleções montadas; maiores craques: Fantato, Rodrigo Beckham e Romualdo; capitão: Fantato
 - [Rio Branco-ES (Vitória, ES)](https://lendasdofutebolbrasileiro.biblioverse.org/times/rio-branco-es.html): 2 de 4 seleções montadas; maiores craques: Alcy Simões, Paixão e Jorge Reis
 
