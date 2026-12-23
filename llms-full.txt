@@ -2,7 +2,7 @@
 
 > O Lendas do Futebol Brasileiro monta as seleções de todos os tempos da Seleção Brasileira e de clubes de todos os 27 estados do Brasil. Cada time tem quatro seleções (Titular, Reserva, Suplente 1 e Suplente 2), cada uma com seu treinador, além do capitão de todos os tempos, dos três maiores craques e de outros nomes. As escolhas pesam marcas individuais (prêmios mundiais, artilharias, recordes de jogos), marcas coletivas (títulos) e representação popular (idolatria da torcida), com fontes listadas em cada time. Clubes sem ídolos suficientes podem ter menos seleções. O site é em português e é um projeto de Julio Cesar Prava, parte da BiblioVerse.
 
-Atualizado em 2026-12-23. Site: https://lendasdofutebolbrasileiro.biblioverse.org/. Posições: GOL goleiro, LD lateral-direito, ZAG zagueiro, LE lateral-esquerdo, VOL volante, MEI meia, PD ponta-direita, PE ponta-esquerda, ATA centroavante, TÉC técnico. Os técnicos de cada clube seguem a ordem de títulos conquistados no clube. Os clubes ainda em pesquisa não aparecem aqui.
+Atualizado em 2026-12-24. Site: https://lendasdofutebolbrasileiro.biblioverse.org/. Posições: GOL goleiro, LD lateral-direito, ZAG zagueiro, LE lateral-esquerdo, VOL volante, MEI meia, PD ponta-direita, PE ponta-esquerda, ATA centroavante, TÉC técnico. Os técnicos de cada clube seguem a ordem de títulos conquistados no clube. Os clubes ainda em pesquisa não aparecem aqui.
 
 # Os melhores do futebol brasileiro por posição
 
@@ -1527,38 +1527,61 @@ Fontes: Wikipédia: artilheiros, técnicos campeões, títulos e seleção do s�
 
 Página: https://lendasdofutebolbrasileiro.biblioverse.org/times/america-mg.html
 Cidade: Belo Horizonte, Minas Gerais. Fundado em 1912.
-Os 3 maiores craques: 1º Satyro Taboada (Maior artilheiro da história do clube: 167 gols); 2º Tostão (Revelado no clube antes de brilhar no Cruzeiro e na Seleção); 3º Euller (O "Filho do Vento", 79 gols, quinto maior artilheiro).
+Capitão de todos os tempos: Wellington Paulo. Capitão do título mineiro de 2001.
+Os 3 maiores craques: 1º Jair Bala (Apontado como o maior ídolo do clube e campeão mineiro invicto em 1971); 2º Satyro Taboada (Maior artilheiro da história do América); 3º Milagres (Goleiro eleito pela torcida e segundo em número de jogos pelo clube).
 
 ### Titular (4-3-3)
 
-- GOL · Milagres: Goleiro com mais jogos pelo clube: 372 (1990 a 2001).
-- LD · Danilo: Revelado no clube, depois lateral da Seleção, do Real Madrid e da Juventus.
-- ZAG · Júnior: Titular contra o Milan na Copa Centenário de 1997.
-- ZAG · Ricardo: Titular contra o Milan na Copa Centenário de 1997.
-- LE · Tércio: Titular contra o Milan na Copa Centenário de 1997.
-- VOL · Gilberto Silva: Revelado no clube, depois campeão mundial em 2002.
-- MEI · Pintado: Titular contra o Milan na Copa Centenário de 1997.
-- MEI · Tostão: Revelado no clube, depois tricampeão mundial em 1970.
-- PD · Euller: 79 gols, quinto maior artilheiro do clube.
-- ATA · Fred: Revelado no clube, depois ídolo do Fluminense.
-- PE · Éder: Revelado no clube, depois ídolo do Atlético e da Seleção de 1982.
-- Técnico · Givanildo Oliveira: Técnico do clube em 1997, ano do título da Série B.
+- GOL · Milagres: Mais de 360 jogos pelo clube entre 1990 e 2001.
+- LD · Danilo: Lateral lançado pelo clube em 2009.
+- ZAG · Wellington Paulo (capitão): 307 jogos e capitão do título mineiro de 2001.
+- ZAG · Ricardo Evaristo: 279 jogos e titular na Série B de 1997.
+- LE · Ronaldo Luiz: Revelação do Campeonato Mineiro de 1988.
+- VOL · Gilberto Silva: Campeão da Série B de 1997 e da Copa Sul-Minas de 2000.
+- MEI · Palhinha: 77 gols pelo clube.
+- MEI · Juca Show: Destaque do time do Brasileirão de 1973.
+- PD · Richarlison: Eleito para o ataque pela torcida em 2022.
+- ATA · Satyro Taboada: Maior artilheiro da história do clube.
+- PE · Jair Bala: Artilheiro do Mineiro em 1964 e 1971.
+- Técnico · Givanildo Oliveira: Campeão da Série B de 1997 e da Série C de 2009.
 
-### Reserva
+### Reserva (4-4-2)
 
-Em pesquisa.
+- GOL · Tonho: 325 jogos entre as décadas de 1940 e 1950.
+- LD · Evanílson: Revelado pelo clube nos anos 1990.
+- ZAG · Vander: Titular no título mineiro invicto de 1971.
+- ZAG · Zé Horta: Titular no título mineiro invicto de 1971.
+- LE · Cláudio Mineiro: Titular no título mineiro invicto de 1971.
+- VOL · Juninho: Recordista de jogos, com mais de 400.
+- VOL · Pedro Omar: Bola de Prata da Placar em 1973.
+- MEI · Zuca: Mais de 70 gols pelo clube.
+- MEI · Amauri Horta: Artilheiro do Mineiro de 1961 e campeão em 1971.
+- ATA · Euller: 79 gols e campeão mineiro de 1993.
+- ATA · Gunga: 109 gols em 153 jogos.
+- Técnico · Flávio Lopes: Campeão da Copa Sul-Minas de 2000.
 
-### Suplente 1
+### Suplente 1 (4-4-2)
 
-Em pesquisa.
+- GOL · Neneca: Goleiro do time do Brasileirão de 1973.
+- LD · Estevam: 304 jogos e campeão da Série B de 1997.
+- ZAG · Gaia: Mais de 360 jogos entre 1945 e 1958.
+- ZAG · Luiz Carlos Marins: 273 jogos e campeão mineiro de 1993.
+- LE · Marcos Paulo: Campeão da Série B de 1997 e da Copa Sul-Minas de 2000.
+- VOL · Dirceu Alves: Duas passagens e retorno no ano do título de 1971.
+- VOL · Pintado: Campeão da Série B de 1997 e da Copa Sul-Minas de 2000.
+- MEI · Boiadeiro (capitão): Capitão do título da Série B de 1997.
+- MEI · Irênio: 275 jogos e campeão da Série B de 1997.
+- ATA · Tupãzinho: Artilheiro da Série B de 1997, com 13 gols.
+- ATA · Cândido: 15 gols no Brasileirão de 1973.
+- Técnico · Biju: Campeão mineiro invicto em 1971.
 
 ### Suplente 2
 
-Em pesquisa.
+O clube não tem craques e ídolos suficientes para preencher este time.
 
-Outros nomes que poderiam estar nas seleções do América-MG: Gilberto (GOL), Evanílson (LD), Estevam (LD), Nakazawa (ZAG), Irênio (MEI), Marco Antônio Boiadeiro (MEI), Satyro Taboada (ATA), Gunga (ATA), Petrônio (ATA), Harvey (ATA), Jair Bala (ATA), Palhinha (ATA), Tupãzinho (ATA), Alex Mineiro (ATA), Richarlison (ATA).
+Outros nomes que poderiam estar nas seleções do América-MG: Jardel (GOL), Dênis (ZAG), Dario Alegria (ATA), Fred (ATA), Éder (ATA), Petrônio (ATA), Gilberto (GOL), Nakazawa (ZAG), Marco Antônio Boiadeiro (MEI), Harvey (ATA), Alex Mineiro (ATA), Orlando Fantoni (TÉC).
 
-Fontes: Wikipédia: revelações, artilheiros, mais jogos, títulos e escalação contra o Milan (1997) <https://pt.wikipedia.org/wiki/América_Futebol_Clube_(Belo_Horizonte)>.
+Fontes: Wikipédia: revelações, artilheiros, mais jogos, títulos e escalação contra o Milan (1997) <https://pt.wikipedia.org/wiki/América_Futebol_Clube_(Belo_Horizonte)>; Com Jair Bala e Richarlison, América apresenta seleção de todos os tempos <https://www.otempo.com.br/sports/america/com-jair-bala-e-richarlison-america-apresenta-selecao-de-todos-os-tempos-1.2661343>; Torcedores e personalidades montam a seleção do América de todos os tempos <https://www.mg.superesportes.com.br/app/noticias/especiais/america100/1,651,1,8/2012/05/01/noticia_america_mg,215948/torcedores-e-personalidades-montam-a-selecao-do-america-de-todos-os-tempos.shtml>; Acervo do Coelho: recordes <https://web.archive.org/web/2023/http://acervodocoelho.com.br/recordes/>; Acervo do Coelho: era Mineirão <https://web.archive.org/web/2023/http://acervodocoelho.com.br/1964-1979-era-mineirao/>; Acervo do Coelho: era Independência <https://web.archive.org/web/2023/http://acervodocoelho.com.br/1990-2002-era-independencia/>; Futebol de Todos os Tempos: América-MG 1971 <http://ftt-futeboldetodosostempos.blogspot.com/2010/09/esquadrao-inesquecivel-america-mg-1971.html>; América Futebol Clube (Belo Horizonte), Wikipédia <https://pt.wikipedia.org/wiki/América_Futebol_Clube_(Belo_Horizonte)>.
 
 ## Ipatinga
 
@@ -1762,63 +1785,98 @@ Fontes: Wikipédia: ídolos, títulos e campanha de 1985 <https://pt.wikipedia.o
 
 Página: https://lendasdofutebolbrasileiro.biblioverse.org/times/criciuma.html
 Cidade: Criciúma, Santa Catarina. Fundado em 1947.
-Os 3 maiores craques: 1º Vilmar (Gol na primeira final da Copa do Brasil de 1991); 2º Roberto Cavalo (Volante da Copa do Brasil de 1991 e depois técnico campeão nacional pelo Avaí).
+Capitão de todos os tempos: Itá. Usava a braçadeira na Copa do Brasil de 1991.
+Os 3 maiores craques: 1º Vanderlei (Maior artilheiro e recordista de jogos do clube nas contas do Meu Time na Rede, com 84 gols em 431 partidas); 2º Itá (Capitão do título da Copa do Brasil de 1991, com 385 jogos na lateral esquerda); 3º Soares (Centroavante de 82 gols, segundo maior artilheiro do clube e campeão da Copa do Brasil).
 
-### Titular (4-4-2)
+### Titular (4-3-3)
 
-- GOL · Alexandre: Titular nas finais da Copa do Brasil de 1991, título nacional do clube.
-- LD · Sarandí: Titular nas finais da Copa do Brasil de 1991, título nacional do clube.
-- ZAG · Vilmar: Titular nas finais da Copa do Brasil de 1991, título nacional do clube. Fez o gol na primeira final.
-- ZAG · Altair: Titular nas finais da Copa do Brasil de 1991, título nacional do clube.
-- LE · Itá: Titular nas finais da Copa do Brasil de 1991, título nacional do clube.
-- VOL · Roberto Cavalo: Titular nas finais da Copa do Brasil de 1991, título nacional do clube.
-- VOL · Grizzo: Titular nas finais da Copa do Brasil de 1991, título nacional do clube.
-- MEI · Zé Roberto: Titular nas finais da Copa do Brasil de 1991, título nacional do clube.
-- MEI · Gelson: Titular nas finais da Copa do Brasil de 1991, título nacional do clube.
-- ATA · Jairo Lenzi: Titular nas finais da Copa do Brasil de 1991, título nacional do clube.
-- ATA · Soares: Titular nas finais da Copa do Brasil de 1991, título nacional do clube.
+- GOL · Alexandre: 302 jogos entre 1989 e 1998.
+- LD · Paulo Baier: 42 gols em 173 jogos.
+- ZAG · Vilmar: 296 jogos de 1989 a 1994.
+- ZAG · Luciano: 282 jogos, Séries B e C.
+- LE · Itá (capitão): 385 jogos, capitão em 1991.
+- VOL · Roberto Cavalo: 298 jogos e 19 gols.
+- MEI · Grizzo: 48 gols em 233 jogos.
+- MEI · Gelson: 278 jogos de 1989 a 1996.
+- PD · Vanderlei: 84 gols em 431 jogos.
+- ATA · Soares: 82 gols em 271 jogos.
+- PE · Jairo Lenzi: 51 gols, cinco na Libertadores.
 - Técnico · Luiz Felipe Scolari: Campeão da Copa do Brasil de 1991.
 
-### Reserva
+### Reserva (4-4-2)
 
-Em pesquisa.
+- GOL · Fabiano: 296 jogos, Séries B e C.
+- LD · Sarandí: 373 jogos, campeão em 1991.
+- ZAG · Wilson: 426 jogos de 1987 a 1999.
+- ZAG · Sílvio Criciúma: 279 jogos em duas passagens.
+- LE · Marcelo Hermes: 225 jogos desde 2022.
+- VOL · Paulo da Pinta: 265 jogos e 23 gols.
+- VOL · Carlos Alberto: 208 jogos, campeão em 1986.
+- MEI · Douglas: Campeão das Séries B e C.
+- MEI · Mabília: Eleito na enquete de 2016.
+- ATA · Zé Carlos: 27 gols na Série B de 2012.
+- ATA · Jorge Veras: 64 gols em 182 jogos.
+- Técnico · Edson Gaúcho: Campeão da Série B de 2002.
 
-### Suplente 1
+### Suplente 1 (4-4-2)
 
-O clube não tem craques e ídolos suficientes para preencher este time.
+- GOL · Luiz: 244 jogos de 2014 a 2019.
+- LD · Claudinho: Campeão em 2023 e 2024.
+- ZAG · Rodrigo: 271 jogos desde 2021.
+- ZAG · Silvio Laguna: 205 jogos, campeão em 1986.
+- LE · Marlon: 186 jogos, campeão em 2013.
+- VOL · Barreto: 204 jogos em duas passagens.
+- VOL · Serrano: 183 jogos de 1978 a 1984.
+- MEI · Fellipe Mateus: 240 jogos desde 2021.
+- MEI · Dejair: 49 gols em 139 jogos.
+- ATA · Edemílson: 59 gols em 262 jogos.
+- ATA · Mahicon Librelato: 42 gols em 76 jogos.
+- Técnico · Cláudio Tencati: Bicampeão catarinense em 2023 e 2024.
 
 ### Suplente 2
 
 O clube não tem craques e ídolos suficientes para preencher este time.
 
-Outros nomes que poderiam estar nas seleções do Criciúma: Vanderlei (MEI).
+Outros nomes que poderiam estar nas seleções do Criciúma: Altair (ZAG), Evandro (ZAG), Zé Roberto (MEI), Luiz Carlos Oliveira (MEI), Paulo César (MEI), Athos (MEI), Laerte (ATA), Delmer (ATA), Lucca (ATA), Ademir Patrício (ATA), Roberto (GOL), Álvaro (LE), Jairo Santos (LD), Levir Culpi (TÉC), Lori Sandri (TÉC), Gonzaga Milioli (TÉC).
 
-Fontes: Wikipédia: escalações das finais da Copa do Brasil de 1991 <https://pt.wikipedia.org/wiki/Copa_do_Brasil_de_Futebol_1991_-_Final>.
+Fontes: Wikipédia: escalações das finais da Copa do Brasil de 1991 <https://pt.wikipedia.org/wiki/Copa_do_Brasil_de_Futebol_1991_-_Final>; Enquete: o Criciúma de todos os tempos (2016) <http://gilbertocustodio.blogspot.com/2016/05/finalizado-o-criciuma-de-todos-os.html>; Meu Time na Rede: quem mais jogou pelo Criciúma <https://www.meutimenarede.com.br/jogadores/atuando-pelo-criciuma/ordenacao:jogos>; Meu Time na Rede: artilheiros do Criciúma <https://www.meutimenarede.com.br/jogadores/atuando-pelo-criciuma/ordenacao:gols>; Trivela: 30 anos da Copa do Brasil do Criciúma <https://trivela.com.br/brasil/copa-do-brasil/ha-30-anos-o-criciuma-se-sagrava-campeao-e-escrevia-uma-das-historias-mais-fantasticas-da-copa-do-brasil/>; ND Mais: jogadores que marcaram a história do Tigre <https://ndmais.com.br/futebol/criciuma-73-anos-confira-alguns-registros-e-jogadores-que-marcaram-historia-no-tigre/>; Meu Tigrão: os 10 maiores ídolos do Criciúma <https://meutigrao.com.br/os-10-maiores-idolos-de-toda-a-historia-do-criciuma/>; Tribuna do Paraná: Criciúma campeão da Série B de 2002 <https://www.tribunapr.com.br/noticias/criciuma-goleia-o-fortaleza-e-e-campeao-brasileiro-da-serie-b/>; Criciúma: bicampeão no centenário do Catarinense (2024) <https://www.criciuma.com.br/noticias/o-clube/tigre-e-bicampeao-no-centenario-do-campeonato-catarinense>.
 
 ## Chapecoense
 
 Página: https://lendasdofutebolbrasileiro.biblioverse.org/times/chapecoense.html
 Cidade: Chapecó, Santa Catarina. Fundado em 1973.
-Os 3 maiores craques: 1º Cléber Santana (Meia titular na campanha da Sul-Americana de 2016); 2º Danilo (Goleiro das defesas decisivas na semifinal da Sul-Americana de 2016); 3º Bruno Rangel (Atacante da campanha de 2016).
+Capitão de todos os tempos: Cléber Santana. Capitão na final do Catarinense de 2016.
+Os 3 maiores craques: 1º Bruno Rangel (Maior artilheiro da história do clube, com 81 gols); 2º Danilo (Goleiro de 152 jogos, escolhido pela torcida para representar a Sul-Americana de 2016); 3º Índio (Autor de 62 gols entre 1995 e 1997, campeão catarinense em 1996).
 
-### Titular (4-3-3)
+### Titular (4-4-2)
 
-- GOL · Danilo: Titular na semifinal da Copa Sul-Americana de 2016; morreu no acidente aéreo de novembro daquele ano.
-- LD · Gimenez: Titular na semifinal da Copa Sul-Americana de 2016; morreu no acidente aéreo de novembro daquele ano.
-- ZAG · Thiego: Titular na semifinal da Copa Sul-Americana de 2016; morreu no acidente aéreo de novembro daquele ano.
-- ZAG · Neto: Titular na semifinal da Copa Sul-Americana de 2016; sobrevivente do acidente aéreo.
-- LE · Dener: Titular na semifinal da Copa Sul-Americana de 2016; morreu no acidente aéreo de novembro daquele ano.
-- VOL · Matheus Biteco: Titular na semifinal da Copa Sul-Americana de 2016; morreu no acidente aéreo de novembro daquele ano.
-- MEI · Gil: Titular na semifinal da Copa Sul-Americana de 2016; morreu no acidente aéreo de novembro daquele ano.
-- MEI · Cléber Santana: Titular na semifinal da Copa Sul-Americana de 2016; morreu no acidente aéreo de novembro daquele ano.
-- PD · Ananias: Gol de empate na semifinal de ida da Copa Sul-Americana de 2016; morreu no acidente aéreo.
-- ATA · Bruno Rangel: Titular na semifinal da Copa Sul-Americana de 2016; morreu no acidente aéreo de novembro daquele ano.
-- PE · Tiaguinho: Titular na semifinal da Copa Sul-Americana de 2016; morreu no acidente aéreo de novembro daquele ano.
-- Técnico · Caio Júnior: Técnico da campanha da Sul-Americana de 2016; morreu no acidente aéreo.
+- GOL · Danilo: 152 jogos, símbolo de 2016.
+- LD · Apodi: 138 jogos pelo clube.
+- ZAG · Rafael Lima: Mais de 200 jogos pelo clube.
+- ZAG · Thiego: Titular em 2016.
+- LE · Dener: 119 jogos, titular em 2016.
+- VOL · Janga: Campeão do primeiro título, em 1977.
+- VOL · Neném: Recordista, com 305 jogos.
+- MEI · Cléber Santana (capitão): Capitão do título de 2016.
+- MEI · Athos: Eleito pelo acesso de 2012.
+- ATA · Bruno Rangel: Maior artilheiro, 81 gols.
+- ATA · Índio: 62 gols entre 1995 e 1997.
+- Técnico · Caio Júnior: Levou o time à final da Sul-Americana de 2016.
 
-### Reserva
+### Reserva (4-4-2)
 
-Em pesquisa.
+- GOL · Nivaldo: 298 jogos, campeão em 2007.
+- LD · Gimenez: Campeão catarinense em 2016.
+- ZAG · Neto: Titular nas semifinais de 2016.
+- ZAG · Luiz Otávio: 75 jogos, campeão da Série B.
+- LE · Alan Ruschel (capitão): Capitão em 2020.
+- VOL · Josimar: Titular no título de 2016.
+- VOL · Gil: Titular no título de 2016.
+- MEI · Cadu Gaúcho: Eleito pelo acesso de 2009.
+- MEI · João Carlos Maringá: Campeão catarinense em 1996.
+- ATA · Wellington Paulista: Eleito pelo título de 2017.
+- ATA · Anselmo Ramon: Gol do título da Série B.
+- Técnico · Umberto Louzer: Campeão catarinense e da Série B de 2020.
 
 ### Suplente 1
 
@@ -1828,9 +1886,9 @@ O clube não tem craques e ídolos suficientes para preencher este time.
 
 O clube não tem craques e ídolos suficientes para preencher este time.
 
-Outros nomes que poderiam estar nas seleções da Chapecoense: Follmann (GOL), Alan Ruschel (LE), Josimar (VOL), Sérgio Manoel (MEI), Kempes (ATA), Lucas Gomes (ATA).
+Outros nomes que poderiam estar nas seleções da Chapecoense: João Ricardo (GOL), Fabiano (LD), Douglas Grolli (ZAG), Itá (LE), Matheus Biteco (VOL), Wanderson (VOL), Elicarlos (VOL), Aloísio (ATA), Ananias (ATA), Tiaguinho (ATA), Paulo Rink (ATA), Rodrigo Gral (ATA), Perotti (ATA), Leandro Pereira (ATA), Follmann (GOL), Sérgio Manoel (MEI), Kempes (ATA), Lucas Gomes (ATA), Gilmar Dal Pozzo (TÉC), Guto Ferreira (TÉC), Vagner Mancini (TÉC), Mauro Ovelha (TÉC), Agenor Piccinin (TÉC), Edgar Ferreira (TÉC).
 
-Fontes: O Imparcial: escalação da semifinal de ida contra o San Lorenzo (2016) <https://oimparcial.com.br/esportes/2016/11/chapecoense-arranca-empate-com-o-san-lorenzo-na-argentina/>; Gazeta Esportiva: a classificação para a final de 2016 <https://www.gazetaesportiva.com/?p=2387600>.
+Fontes: O Imparcial: escalação da semifinal de ida contra o San Lorenzo (2016) <https://oimparcial.com.br/esportes/2016/11/chapecoense-arranca-empate-com-o-san-lorenzo-na-argentina/>; Gazeta Esportiva: a classificação para a final de 2016 <https://www.gazetaesportiva.com/?p=2387600>; ClicRDC: a Seleção Cinquentenária da Chapecoense (2023) <https://clicrdc.com.br/siga-chape/selecao-cinquentenaria-chapecoense-divulga-time-de-atletas-que-marcaram-epoca-no-clube/>; Wikipédia: Associação Chapecoense de Futebol <https://pt.wikipedia.org/wiki/Associa%C3%A7%C3%A3o_Chapecoense_de_Futebol>; Wikipédia: final do Catarinense de 2016 <https://pt.wikipedia.org/wiki/Final_do_Campeonato_Catarinense_de_Futebol_de_2016>; Gazeta Esportiva: a saída de Rafael Lima <https://www.gazetaesportiva.com/times/chapecoense/apos-cinco-temporadas-zagueiro-rafael-lima-deixa-chapecoense/>; Terra: a saída de Athos em 2013 <https://www.terra.com.br/esportes/futebol/em-carta-aberta-athos-expoe-insatisfacao-por-deixar-chapecoense,945f6350c0eb2410VgnCLD2000000ec6eb0aRCRD.html>; Meu Time na Rede: Criciúma x Chapecoense de 1996 <https://www.meutimenarede.com.br/partidas/1107/campeonato-catarinense-1-divisao/1996-06-22/criciuma-0-x-2-chapecoense-sc>; Ficha do jogo do título da Série B de 2020 <https://fichadojogo.wordpress.com/2021/01/30/chapecoense-3-x-1-confianca/>; ND Mais: Janga, campeão de 1977 <https://ndmais.com.br/futebol-catarinense/chapecoense/idolo-do-primeiro-titulo-da-chape-janga-vende-cachorro-quente-de-sucesso-na-arena-conda/>; Lance: Índio, campeão de 1996 <https://www.lance.com.br/chapecoense/idolo-chape-indio-diz-fama-internacional-interrompida-uma-forma-triste.html>; ND Mais: os 50 anos da Chapecoense <https://ndmais.com.br/futebol/chapecoense-chega-aos-50-anos-com-trajetoria-de-paixao-e-conquistas/>; CBF: dez anos do acidente aéreo <https://www.cbf.com.br/a-cbf/noticias/por-dentro-cbf-noticias/a/10-anos-do-acidente-aereo-da-chapecoense>.
 
 ## Avaí
 
@@ -1884,38 +1942,61 @@ Fontes: Wikipédia: seleção histórica, títulos e escalações dos times camp
 
 Página: https://lendasdofutebolbrasileiro.biblioverse.org/times/figueirense.html
 Cidade: Florianópolis, Santa Catarina. Fundado em 1921.
-Os 3 maiores craques: 1º Cleiton Xavier (Meia titular na final da Copa do Brasil de 2007); 2º André Santos (Lateral da final de 2007, depois da Seleção); 3º Henrique (Gol na primeira final da Copa do Brasil de 2007).
+Capitão de todos os tempos: Clebão. Capitão nos estaduais de 2003 e 2004, segundo o clube.
+Os 3 maiores craques: 1º Fernandes (Maior artilheiro do clube, com 108 gols em 403 jogos entre 1999 e 2012); 2º Pinga (Recordista de partidas, com 483 jogos, campeão estadual em 1972 e 1974); 3º Albeneir (Centroavante de 93 gols em 221 jogos, eleito para a Seleção do Centenário).
 
-### Titular (3-4-2-1)
+### Titular (3-5-2)
 
-- GOL · Wilson: Titular na primeira final da Copa do Brasil de 2007, no vice-campeonato.
-- ZAG · Felipe Santana: Titular na primeira final da Copa do Brasil de 2007, no vice-campeonato.
-- ZAG · Chicão: Titular na primeira final da Copa do Brasil de 2007, no vice-campeonato.
-- ZAG · Vinícius: Titular na primeira final da Copa do Brasil de 2007, no vice-campeonato.
-- LD · Diogo: Titular na primeira final da Copa do Brasil de 2007, no vice-campeonato.
-- VOL · Edson: Titular na primeira final da Copa do Brasil de 2007, no vice-campeonato.
-- VOL · Henrique: Titular na primeira final da Copa do Brasil de 2007, no vice-campeonato. Fez o gol do Figueirense.
-- LE · André Santos: Titular na primeira final da Copa do Brasil de 2007, no vice-campeonato.
-- MEI · Ruy: Titular na primeira final da Copa do Brasil de 2007, no vice-campeonato.
-- MEI · Cleiton Xavier: Titular na primeira final da Copa do Brasil de 2007, no vice-campeonato.
-- ATA · Victor Simões: Titular na primeira final da Copa do Brasil de 2007, no vice-campeonato.
-- Técnico · Mário Sérgio: Vice-campeão da Copa do Brasil de 2007.
+- GOL · Wilson: Goleiro com mais jogos pelo clube.
+- ZAG · Clebão (capitão): Capitão em 2003 e 2004.
+- ZAG · Márcio Goiano: Capitão do estadual de 2002.
+- ZAG · Chicão: Campeão estadual em 2006.
+- LD · Pinga: Recordista, com 483 jogos.
+- VOL · Jeovânio: Campeão em 2003 e 2004.
+- MEI · Fernandes: Maior artilheiro, 108 gols.
+- MEI · Balduíno: 335 jogos e 75 clássicos.
+- LE · Casagrande: 430 jogos, de 1973 a 1982.
+- ATA · Edmundo: 15 gols em 31 jogos em 2005.
+- ATA · Albeneir: 93 gols em 221 jogos.
+- Técnico · Lauro Búrigo: Recordista, com 373 jogos no comando.
 
-### Reserva
+### Reserva (4-3-3)
 
-Em pesquisa.
+- GOL · Edson Bastos: 208 jogos de 2000 a 2005.
+- LD · Paulo Sérgio: 221 jogos de 2002 a 2005.
+- ZAG · Reginaldo: 236 jogos de 1979 a 1983.
+- ZAG · Adaírton: 234 jogos em três passagens.
+- LE · Filipe Luís: Revelado no clube, estreou em 2003.
+- VOL · Sérgio Lopes (capitão): Capitão do título de 1974.
+- MEI · Cleiton Xavier: Capitão do estadual de 2008.
+- MEI · Roberto Firmino: Destaque da Série B de 2010.
+- PD · Marcos: 57 gols em 171 jogos.
+- ATA · Ivo: 66 gols em 86 jogos.
+- PE · Calico: Seis estaduais e 94 gols.
+- Técnico · Jorge Ferreira: Campeão em 1972 e segundo em jogos, com 220.
 
-### Suplente 1
+### Suplente 1 (4-3-3)
 
-O clube não tem craques e ídolos suficientes para preencher este time.
+- GOL · Peçanha: 304 jogos em duas passagens.
+- LD · Almir: 217 jogos de 1981 a 1986.
+- ZAG · Jaílson (capitão): Capitão do título de 1972.
+- ZAG · Nelson: Candidato à zaga do Centenário.
+- LE · André Santos: Vice da Copa do Brasil de 2007.
+- VOL · Marcinho Guerreiro: Candidato a volante do Centenário.
+- MEI · Edison: 54 gols em 206 jogos.
+- MEI · Caco: 236 jogos de 1970 a 1976.
+- PD · Sebinho: 205 jogos de 1976 a 1982.
+- ATA · Aldrovani: 62 gols em 104 jogos.
+- PE · Marquinhos: 229 jogos de 1979 a 1983.
+- Técnico · Abel Ribeiro: Campeão catarinense em 1999, com 120 jogos.
 
 ### Suplente 2
 
 O clube não tem craques e ídolos suficientes para preencher este time.
 
-Outros nomes que poderiam estar nas seleções do Figueirense: Anderson Luís (LD).
+Outros nomes que poderiam estar nas seleções do Figueirense: Felipe Santana (ZAG), Vinícius (ZAG), Diogo (LD), Edson (VOL), Henrique (VOL), Ruy (MEI), Victor Simões (ATA), Vanusa (VOL), Gilmar Serafim (MEI), Moacir (MEI), Biro-Biro (MEI), Ronaldo (PE), Augusto (ATA), Genílson (ATA), Carlinhos (ZAG), Anderson Luís (LD), Adilson Batista (TÉC), Nelson Garcia (TÉC), Dorival Júnior (TÉC).
 
-Fontes: Wikipédia: escalações das finais da Copa do Brasil de 2007 <https://pt.wikipedia.org/wiki/Copa_do_Brasil_de_Futebol_2007_-_Final>.
+Fontes: Wikipédia: escalações das finais da Copa do Brasil de 2007 <https://pt.wikipedia.org/wiki/Copa_do_Brasil_de_Futebol_2007_-_Final>; ND Mais: a Seleção do Centenário do Figueirense (2021) <https://ndmais.com.br/futebol-catarinense/confira-a-selecao-do-centenario-do-figueirense-eleita-pela-audiencia-do-nd>; ND Mais: os 22 jogadores que mais vestiram a camisa <https://ndmais.com.br/futebol/os-22-jogadores-que-mais-vestiram-a-camisa-do-figueirense-veja-a-lista/>; ND Mais: números dos 100 anos do Figueirense <https://ndmais.com.br/futebol/centenario-do-figueirense-confira-numeros-dos-100-anos-de-historia/>; ND Mais: seleção do Figueirense de todos os tempos, por um colunista <https://ndmais.com.br/futebol/video-a-minha-selecao-do-figueirense-de-todos-os-tempos/>; NSC Total: seleção do Figueirense nos 101 anos <https://www.nsctotal.com.br/?p=2507963>; Figueirense: homenagem aos campeões do centenário <https://figueirense.com.br/homenagens-campeoes-do-centenario/>; Figueirense: o título estadual de 2003 <https://figueirense.com.br/memoria-alvinegra-conquista-do-12o-titulo-estadual-completa-16-anos/>; NSC Total: a carreira de Albeneir <https://www.nsctotal.com.br/?p=6871269>; Federação Catarinense: campeões e vices <https://fcf.com.br/departamento-de-competicoes/campeoes-e-vice-campeoes/>.
 
 ## Joinville
 
@@ -2351,76 +2432,121 @@ Página: https://lendasdofutebolbrasileiro.biblioverse.org/times/vitoria.html
 Cidade: Salvador, Bahia. Fundado em 1899.
 Torcida: entre 0,8% e 1,7% dos brasileiros (Ipsos-Ipec / O Globo (junho de 2025); AtlasIntel / ge (2025)).
 Capitão de todos os tempos: Ramon Menezes. Capitão nas finais da Copa do Brasil de 2010.
-Os 3 maiores craques: 1º Bebeto (Revelado no clube, depois tetracampeão mundial em 1994); 2º Dida (Revelado no clube, goleiro do vice-campeonato brasileiro de 1993); 3º Petkovic (Meia sérvio, ídolo do clube no fim dos anos 1990).
+Os 3 maiores craques: 1º Petkovic (O mais votado na seleção do Correio de 2019, com 11 dos 12 votos); 2º Mário Sérgio (Campeão baiano de 1972, recebeu 10 votos na mesma eleição); 3º Osni (Campeão baiano de 1972, com 271 jogos pelo clube).
 
 ### Titular (4-3-3)
 
-- GOL · Dida: Revelado no clube, goleiro do vice-campeonato brasileiro de 1993 e depois campeão da Champions League. Prêmios: Melhor goleiro do mundo: 2º em 2005, 3º em 2004.
-- LD · Nino Paraíba: Titular na final de volta da Copa do Brasil de 2010, no vice-campeonato.
-- ZAG · David Luiz: Revelado no clube, depois zagueiro da Seleção e campeão da Champions League.
-- ZAG · Anderson Martins: Titular na final de volta da Copa do Brasil de 2010, no vice-campeonato.
-- LE · Egídio: Titular na final de volta da Copa do Brasil de 2010, no vice-campeonato.
-- VOL · Vampeta: Revelado no clube, depois pentacampeão mundial em 2002.
-- MEI · Ramon Menezes (capitão): Capitão nas finais da Copa do Brasil de 2010.
-- MEI · Petkovic: Meia sérvio, ídolo do clube no fim dos anos 1990.
-- PD · Elkeson: Titular na final de volta da Copa do Brasil de 2010, no vice-campeonato.
-- ATA · Bebeto: Revelado no clube, depois tetracampeão mundial em 1994.
-- PE · Schwenck: Titular na final de volta da Copa do Brasil de 2010, no vice-campeonato.
-- Técnico · Ricardo Silva: Vice-campeão da Copa do Brasil de 2010.
+- GOL · Detinho: Goleiro de 1966 a 1970.
+- LD · Rodrigo Chagas: Vice-campeão brasileiro em 1993.
+- ZAG · Romenil: Bicampeão baiano em 1964 e 1965.
+- ZAG · Nelinho: 342 jogos, recorde no total geral.
+- LE · França: Campeão baiano em 1972.
+- VOL · Bigu: Campeão baiano em 1985 e 1989.
+- MEI · Petkovic: Ídolo entre 1997 e 1999.
+- MEI · Ramon Menezes (capitão): Vice da Copa do Brasil em 2010.
+- PD · Osni: Campeão baiano em 1972.
+- ATA · André Catimba: Campeão baiano em 1972.
+- PE · Mário Sérgio: Bola de Prata pelo clube.
+- Técnico · Vagner Mancini: Eleito em votação no site do clube, campeão baiano em 2008.
 
-### Reserva
+### Reserva (4-4-2)
 
-Em pesquisa.
+- GOL · Dida: Bola de Prata em 1993. Prêmios: Melhor goleiro do mundo: 2º em 2005, 3º em 2004.
+- LD · Valvir: 281 jogos pelo clube.
+- ZAG · Flávio Tanajura: Cinco Baianos e duas Copas do Nordeste.
+- ZAG · Tinho: Bicampeão baiano em 1964 e 1965.
+- LE · Esquerdinha: Quatro votos na eleição de 2019.
+- VOL · Vanderson: Tetracampeão baiano de 2007 a 2010.
+- VOL · Roberto Cavalo: Vice-campeão brasileiro em 1993.
+- MEI · Allan Dellon: Quatro Baianos e três Copas do Nordeste.
+- MEI · Bida: Tetracampeão baiano de 2007 a 2010.
+- ATA · Ricky: Artilheiro baiano em 1984 e 1985.
+- ATA · Juvenal: 150 gols, maior artilheiro do clube.
+- Técnico · Ricardo Silva: Vice da Copa do Brasil e campeão do Nordeste em 2010.
 
-### Suplente 1
+### Suplente 1 (4-4-2)
 
-Em pesquisa.
+- GOL · Lucas Arcanjo: 280 jogos oficiais, recorde do clube.
+- LD · Apodi: Campeão baiano em 2007 e 2009.
+- ZAG · Válter: 316 jogos pelo clube.
+- ZAG · Wallace: 253 jogos pelo clube.
+- LE · Joel: 323 jogos pelo clube.
+- VOL · Vampeta: Vice-campeão brasileiro em 1993.
+- VOL · Fernando: 217 jogos oficiais pelo clube.
+- MEI · Arturzinho: Campeão baiano em 1992.
+- MEI · Jackson: No clube de 2007 a 2009.
+- ATA · Bebeto: Revelado pelo clube.
+- ATA · Neto Baiano: Maior artilheiro do Barradão.
+- Técnico · Fito Neves: Vice-campeão brasileiro em 1993.
 
 ### Suplente 2
 
-O clube não tem craques e ídolos suficientes para preencher este time.
+Em pesquisa.
 
-Outros nomes que poderiam estar nas seleções do Vitória: Viáfara (GOL), Neto Coruja (VOL), Bida (VOL), Júnior (ATA), Hulk (ATA), Alex Alves (ATA).
+Outros nomes que poderiam estar nas seleções do Vitória: Viáfara (GOL), Nadinho (GOL), Borges (GOL), Nino Paraíba (LD), David Luiz (ZAG), Anderson Martins (ZAG), Leonardo Silva (ZAG), Agnaldo Liz (ZAG), Egídio (LE), Leandrinho (LE), Elkeson (MEI), Quarentinha (ATA), Siri (ATA), Aristizábal (ATA), Índio (ATA), Nádson (ATA), Schwenck (ATA), Neto Coruja (VOL), Júnior (ATA), Hulk (ATA), Alex Alves (ATA).
 
-Fontes: Wikipédia: escalações das finais da Copa do Brasil de 2010 <https://pt.wikipedia.org/wiki/Final_da_Copa_do_Brasil_de_Futebol_de_2010>.
+Fontes: Wikipédia: escalações das finais da Copa do Brasil de 2010 <https://pt.wikipedia.org/wiki/Final_da_Copa_do_Brasil_de_Futebol_de_2010>; Correio: a seleção de todos os tempos do Vitória <https://www.correio24horas.com.br/noticia/nid/so-idolos-qual-seria-a-selecao-de-todos-os-tempos-do-vitoria/>; iBahia: time dos sonhos BaVi, Osni <https://www.ibahia.com/detalhe/noticia/time-dos-sonhos-bavi-osni-o-gigante-da-bola/>; iBahia: time dos sonhos BaVi, Detinho <https://www.ibahia.com/esportes/time-dos-sonhos-bavi-detinho-o-goleiro-eleito-do-vitoria>; Bahia Notícias: jogadores com mais partidas pelo Vitória <https://www.bahianoticias.com.br/esportes/vitoria/31921-lucas-arcanjo-termina-2026-como-jogador-com-mais-partidas-oficiais-na-historia-do-vitoria-aponta-levantamento>; Bem Paraná: o time dos sonhos eleito no site do Vitória <https://www.bemparana.com.br/esportes/atletico-paranaense/sete-ex-atletico-pr-estao-no-time-dos-sonhos-do-vitoria/amp/>; Time dos sonhos: Esporte Clube Vitória <https://majorsports772949483.wordpress.com/2019/02/18/time-dos-sonhos-futebol-16-esporte-clube-vitoria/>.
 
 ## Sport
 
 Página: https://lendasdofutebolbrasileiro.biblioverse.org/times/sport.html
 Cidade: Recife, Pernambuco. Fundado em 1905.
 Torcida: entre 1,3% e 2,4% dos brasileiros (Ipsos-Ipec / O Globo (junho de 2025); AtlasIntel / ge (2025)).
-Os 3 maiores craques: 1º Magrão (Recordista de jogos pelo clube: 732 (2005 a 2019)); 2º Traçaia (Maior artilheiro da história do clube: 202 gols); 3º Juninho Pernambucano (Revelado no clube, depois ídolo do Vasco e do Lyon).
+Capitão de todos os tempos: Durval. Capitão que levantou a Copa do Brasil de 2008.
+Os 3 maiores craques: 1º Magrão (Recordista de jogos pelo clube, com 732 partidas); 2º Leonardo (Fez 367 jogos e ganhou sete Pernambucanos e duas Copas do Nordeste); 3º Raúl Bentancor (Meia bicampeão pernambucano em 1961 e 1962, com cerca de 90 gols).
 
 ### Titular (4-4-2)
 
-- GOL · Magrão: Titular na final de volta da Copa do Brasil de 2008, título nacional do clube. Recordista de jogos: 732.
-- LD · Diogo: Titular na final de volta da Copa do Brasil de 2008, título nacional do clube.
-- ZAG · Durval: Titular na final de volta da Copa do Brasil de 2008, título nacional do clube. Terceiro em jogos pelo clube: 472.
-- ZAG · Igor: Titular na final de volta da Copa do Brasil de 2008, título nacional do clube.
-- LE · Dutra: Titular na final de volta da Copa do Brasil de 2008, título nacional do clube.
-- VOL · Daniel Paulista: Titular na final de volta da Copa do Brasil de 2008, título nacional do clube.
-- VOL · Sandro Goiano: Titular na final de volta da Copa do Brasil de 2008, título nacional do clube.
-- MEI · Kassio: Titular na final de volta da Copa do Brasil de 2008, título nacional do clube.
-- MEI · Luciano Henrique: Titular na final de volta da Copa do Brasil de 2008, título nacional do clube. Fez um gol na final.
-- ATA · Carlinhos Bala: Titular na final de volta da Copa do Brasil de 2008, título nacional do clube. Fez um gol na final.
-- ATA · Leandro Machado: Titular na final de volta da Copa do Brasil de 2008, título nacional do clube.
+- GOL · Magrão: 732 jogos pelo clube, recorde.
+- LD · Betão: Campeão brasileiro em 1987.
+- ZAG · Durval (capitão): 472 jogos e capitão em 2008.
+- ZAG · Aílton: Eleito pela torcida em 2011.
+- LE · Dutra: Campeão da Copa do Brasil de 2008.
+- VOL · Givanildo Oliveira: Tricampeão pernambucano de 1980 a 1982.
+- VOL · Leomar: Eleito na seleção de 2011.
+- MEI · Ribamar: Campeão brasileiro em 1987.
+- MEI · Raúl Bentancor: Bicampeão pernambucano em 1961 e 1962.
+- ATA · Traçaia: 202 gols, contando amistosos.
+- ATA · Leonardo: 367 jogos e duas Copas do Nordeste.
 - Técnico · Nelsinho Baptista: Campeão da Copa do Brasil de 2008.
 
-### Reserva
+### Reserva (4-4-2)
 
-Em pesquisa.
+- GOL · Manga: Revelado pelo clube, campeão em 1955, 1956 e 1958.
+- LD · Russo: Lateral da seleção do UOL de 2014.
+- ZAG · Estevam Soares (capitão): Capitão do time campeão brasileiro de 1987.
+- ZAG · Marco Antônio: Autor do gol do título de 1987.
+- LE · Dedé: Eleito na seleção de 2011.
+- VOL · Dinho: Campeão da Série B de 1990.
+- VOL · Rithely: 356 jogos entre 2011 e 2018.
+- MEI · Juninho Pernambucano: Revelado pelo clube, campeão em 1994.
+- MEI · Jackson: Bola de Prata de 1998.
+- ATA · Ademir: Campeão e artilheiro pernambucano em 1941.
+- ATA · Dadá: Dez gols em um jogo de 1976.
+- Técnico · Emerson Leão: Dirigiu o time na campanha de 1987 e voltou em 2000.
 
-### Suplente 1
+### Suplente 1 (4-4-2)
 
-Em pesquisa.
+- GOL · Bosco: Sete títulos pernambucanos.
+- LD · Luisinho Netto: Lateral na Copa do Brasil de 2008.
+- ZAG · Bria: Mais de 550 jogos entre 1949 e 1961.
+- ZAG · Chico Monte Alegre: Zagueiro de 1991 a 1997.
+- LE · Zé Carlos Macaé: Campeão brasileiro em 1987.
+- VOL · Merica: Jogou no clube de 1980 a 1984.
+- VOL · Biro-Biro: Revelado pelo clube, campeão em 1977.
+- MEI · Romerito: Artilheiro da Copa do Brasil de 2008.
+- MEI · Diego Souza: 38 gols em Campeonatos Brasileiros pelo clube.
+- ATA · Roberto Coração de Leão: 89 gols pelo clube.
+- ATA · Djalma Freitas: Cerca de 160 gols pelo clube.
+- Técnico · Jair Picerni: Técnico no quadrangular final do Brasileiro de 1987.
 
 ### Suplente 2
 
 Em pesquisa.
 
-Outros nomes que poderiam estar nas seleções do Sport: Manga (GOL), Luisinho Netto (LD), Bria (ZAG), Rithely (VOL), Fábio Gomes (VOL), Juninho Pernambucano (MEI), Diego Souza (MEI), Traçaia (ATA), Djalma Freitas (ATA), Ademir de Menezes (ATA), Vavá (ATA), Dadá Maravilha (ATA), Roberto Coração de Leão (ATA), Emerson Leão (TÉC), Jair Picerni (TÉC).
+Outros nomes que poderiam estar nas seleções do Sport: Carlinhos Bala (ATA), Fumagalli (MEI), Igor (ZAG), Daniel Paulista (VOL), Sandro Goiano (VOL), Luciano Henrique (MEI), Neto Baiano (ATA), Luís Carlos (ATA), Fábio Gomes (VOL), Ademir de Menezes (ATA), Vavá (ATA), Dadá Maravilha (ATA).
 
-Fontes: Wikipédia: escalações das finais da Copa do Brasil de 2008 <https://pt.wikipedia.org/wiki/Final_da_Copa_do_Brasil_de_Futebol_de_2008>; Wikipédia: artilheiros, mais jogos, técnicos e títulos <https://pt.wikipedia.org/wiki/Sport_Club_do_Recife>.
+Fontes: Wikipédia: escalações das finais da Copa do Brasil de 2008 <https://pt.wikipedia.org/wiki/Final_da_Copa_do_Brasil_de_Futebol_de_2008>; Wikipédia: artilheiros, mais jogos, técnicos e títulos <https://pt.wikipedia.org/wiki/Sport_Club_do_Recife>; Os 22 feras inesquecíveis do Sport, com as seleções da Placar, do clube, do UOL e da Fox Sports <https://vozesdazonanorte.blogspot.com/2021/06/os-22-feras-inesqueciveis-do-sport-club.html>; Folha de Pernambuco: elenco campeão em 87 <https://www.folhape.com.br/esportes/elenco-campeao-em-87-tinha-perfis-que-se-completavam/58211/>; Recordistas de jogos nos grandes clubes do Nordeste <https://cassiozirpoli.com.br/os-recordistas-de-jogos-nos-grandes-clubes-do-nordeste-de-300-a-700/>; Diario de Pernambuco: a seleção pernambucana de todos os tempos <https://www.diariodepernambuco.com.br/200anos/2025/11/11699919-a-selecao-pernambucana-de-todos-os-tempos.html>; Futuro Sport: recordes do Sport <https://futurosportrecife.blogspot.com/2014/12/recordes-do-sport.html>; Wikipédia: Sport Club do Recife <https://pt.wikipedia.org/wiki/Sport_Club_do_Recife>.
 
 ## Náutico
 
@@ -2476,26 +2602,38 @@ Fontes: Wikipédia: artilheiros, títulos e técnicos <https://pt.wikipedia.org/
 Página: https://lendasdofutebolbrasileiro.biblioverse.org/times/santa-cruz.html
 Cidade: Recife, Pernambuco. Fundado em 1914.
 Torcida: 0,6% dos brasileiros (Ipsos-Ipec / O Globo (junho de 2025)).
-Os 3 maiores craques: 1º Rivaldo (Revelado no clube, depois campeão mundial em 2002 e melhor do mundo em 1999); 2º Ricardo Rocha (Revelado no clube, depois tetracampeão mundial em 1994); 3º Ramón (Atacante do time dos anos 1970).
+Capitão de todos os tempos: Aldemar. Capitão do time campeão pernambucano de 1957.
+Os 3 maiores craques: 1º Givanildo (Volante que mais vestiu a camisa do clube, com 599 jogos); 2º Ramón (Artilheiro do Brasileiro de 1973, com 21 gols); 3º Tará (Maior artilheiro do clube, com 207 gols).
 
-### Titular (2-3-5)
+### Titular (4-4-2)
 
-- GOL · Aníbal: Titular na final do Pernambucano de 1957 contra o Sport.
-- ZAG · Diogo: Titular na final do Pernambucano de 1957 contra o Sport.
-- ZAG · Sidney: Titular na final do Pernambucano de 1957 contra o Sport.
-- VOL · Zequinha: Titular na final do Pernambucano de 1957 contra o Sport.
-- VOL · Aldemar: Titular na final do Pernambucano de 1957 contra o Sport.
-- VOL · Edinho: Titular na final do Pernambucano de 1957 contra o Sport.
-- PD · Lanzoninho: Titular na final do Pernambucano de 1957 contra o Sport.
-- MEI · Rudimar: Titular na final do Pernambucano de 1957 contra o Sport.
-- ATA · Faustino: Titular na final do Pernambucano de 1957 contra o Sport.
-- MEI · Mituca: Titular na final do Pernambucano de 1957 contra o Sport.
-- PE · Jorginho: Titular na final do Pernambucano de 1957 contra o Sport.
-- Técnico · Alfredo González: Campeão pernambucano de 1957, o primeiro Supercampeonato.
+- GOL · Tiago Cardoso: Eleito na seleção do centenário.
+- LD · Carlos Alberto Barbosa: 299 jogos pelo clube.
+- ZAG · Aldemar (capitão): Capitão no título de 1957.
+- ZAG · Ricardo Rocha: Campeão pernambucano em 1983.
+- LE · Pedrinho: 342 jogos entre 1974 e 1980.
+- VOL · Givanildo: 599 jogos, recorde do clube.
+- VOL · Zé do Carmo: Doze anos de clube.
+- MEI · Luciano Veloso: 174 gols em 409 jogos.
+- MEI · Henágio: Campeão pernambucano em 1983.
+- ATA · Ramón: Artilheiro do Brasileiro de 1973.
+- ATA · Nunes: 86 gols em 152 jogos.
+- Técnico · Evaristo de Macedo: Campeão pernambucano em 1972, 1978 e 1979.
 
-### Reserva
+### Reserva (4-3-3)
 
-Em pesquisa.
+- GOL · Detinho: Campeão pernambucano de 1970 a 1973.
+- LD · Gena: Campeão pernambucano de 1970 a 1973.
+- ZAG · Paranhos: Bicampeão pernambucano em 1978 e 1979.
+- ZAG · Alfredo Santos: Seis votos na eleição do centenário.
+- LE · Renatinho: Cinco títulos estaduais entre 2011 e 2016.
+- VOL · Zequinha: Campeão pernambucano em 1957.
+- MEI · Mazinho: Eleito na seleção do centenário.
+- MEI · Betinho: 143 gols pelo clube.
+- PD · Fumanchu: Ponta do time semifinalista de 1975.
+- ATA · Tará: 207 gols, recorde do clube.
+- PE · Pio: Campeão pernambucano em 1976.
+- Técnico · Carlos Alberto Silva: Campeão pernambucano em 1983.
 
 ### Suplente 1
 
@@ -2503,11 +2641,11 @@ Em pesquisa.
 
 ### Suplente 2
 
-O clube não tem craques e ídolos suficientes para preencher este time.
+Em pesquisa.
 
-Outros nomes que poderiam estar nas seleções do Santa Cruz: Ricardo Rocha (ZAG), Givanildo (VOL), Rivaldo (MEI), Ramón (ATA), Nunes (ATA), Grafite (ATA), Keno (ATA), Arthur (ATA), Milton Mendes (TÉC).
+Outros nomes que poderiam estar nas seleções do Santa Cruz: Fernando Santana (ATA), Rivaldo (MEI), Grafite (ATA), Marlon (ATA), Levir Culpi (ZAG), Birigui (GOL), Aníbal (GOL), Everton Sena (ZAG), Edinho (LD), Cabral (LE), Lanzoninho (MEI), Siduca (ATA), Joãozinho (ATA), Keno (ATA), Arthur (ATA), Alfredo González (TÉC), Milton Mendes (TÉC).
 
-Fontes: Wikipédia: história, títulos e escalações <https://pt.wikipedia.org/wiki/Santa_Cruz_Futebol_Clube>.
+Fontes: Wikipédia: história, títulos e escalações <https://pt.wikipedia.org/wiki/Santa_Cruz_Futebol_Clube>; Superesportes: a seleção do centenário do Santa <https://www.pe.superesportes.com.br/app/noticias/especiais/santa-cruz-100-anos/2014/02/03/noticia_santa100anos,28303/a-selecao-do-centenario-do-santa.shtml>; Os 22 feras inesquecíveis do Santa Cruz, com outras seleções publicadas <https://vozesdazonanorte.blogspot.com/2026/01/os-22-feras-inesqueciveis-do-santa-cruz.html>; Recordistas de jogos nos grandes clubes do Nordeste <https://cassiozirpoli.com.br/os-recordistas-de-jogos-nos-grandes-clubes-do-nordeste-de-300-a-700/>; Trivela: a década de ouro do Santa Cruz <https://trivela.com.br/brasil/santa-cruz-100-anos-decada-de-ouro-dominio-em-pernambuco-e-projecao-nacional/>; Diario de Pernambuco: a seleção pernambucana de todos os tempos <https://www.diariodepernambuco.com.br/200anos/2025/11/11699919-a-selecao-pernambucana-de-todos-os-tempos.html>; Wikipédia: Santa Cruz Futebol Clube <https://pt.wikipedia.org/wiki/Santa_Cruz_Futebol_Clube>.
 
 ## Ceará
 
@@ -2576,26 +2714,37 @@ Página: https://lendasdofutebolbrasileiro.biblioverse.org/times/fortaleza.html
 Cidade: Fortaleza, Ceará. Fundado em 1918.
 Torcida: entre 0,7% e 1,0% dos brasileiros (Ipsos-Ipec / O Globo (junho de 2025); AtlasIntel / ge (2025)).
 Capitão de todos os tempos: Tinga. Capitão na final da Copa Sul-Americana de 2023.
-Os 3 maiores craques: 1º Tinga (Capitão na final da Copa Sul-Americana de 2023); 2º João Ricardo (Goleiro titular na final da Copa Sul-Americana de 2023); 3º Juan Martín Lucero (Centroavante titular na final da Copa Sul-Americana de 2023).
+Os 3 maiores craques: 1º Mozart Gomes (O único nome presente nas cinco seleções do centenário publicadas pelo O POVO); 2º Clodoaldo (Cinco vezes campeão cearense e mais de 120 gols); 3º Geraldino Saravá (Maior artilheiro do clube, com mais de 150 gols).
 
-### Titular (4-2-3-1)
+### Titular (4-4-2)
 
-- GOL · João Ricardo: Titular na final da Copa Sul-Americana de 2023, no vice-campeonato.
-- LD · Tinga (capitão): Capitão na final da Copa Sul-Americana de 2023.
-- ZAG · Emanuel Brítez: Titular na final da Copa Sul-Americana de 2023, no vice-campeonato.
-- ZAG · Titi: Titular na final da Copa Sul-Americana de 2023, no vice-campeonato.
-- LE · Bruno Pacheco: Titular na final da Copa Sul-Americana de 2023, no vice-campeonato.
-- VOL · Zé Welison: Titular na final da Copa Sul-Americana de 2023, no vice-campeonato.
-- VOL · Caio Alexandre: Titular na final da Copa Sul-Americana de 2023, no vice-campeonato.
-- PD · Marinho: Titular na final da Copa Sul-Americana de 2023, no vice-campeonato.
-- MEI · Tomás Pochettino: Titular na final da Copa Sul-Americana de 2023, no vice-campeonato.
-- PE · Guilherme: Titular na final da Copa Sul-Americana de 2023, no vice-campeonato.
-- ATA · Juan Martín Lucero: Titular na final da Copa Sul-Americana de 2023, no vice-campeonato.
-- Técnico · Juan Pablo Vojvoda: Vice-campeão da Copa Sul-Americana de 2023.
+- GOL · Salvino: Campeão cearense em 1982, 1983 e 1985.
+- LD · Louro: Bola de Prata de 1974.
+- ZAG · Pedro Basílio: Seis títulos cearenses.
+- ZAG · Ronaldo Angelim: Quatro títulos cearenses e dois acessos.
+- LE · Carneiro: Escalado em três seleções do centenário.
+- VOL · Dude: Mais de 400 jogos e sete títulos cearenses.
+- VOL · Daniel Frasson: Autor do gol do título cearense de 2000.
+- MEI · Mozart Gomes: Vice da Taça Brasil de 1968.
+- MEI · Amilton Melo: 86 gols pelo clube.
+- ATA · Croinha: Vice da Taça Brasil de 1968.
+- ATA · Clodoaldo: Mais de 120 gols e cinco títulos cearenses.
+- Técnico · Juan Pablo Vojvoda: Vice da Sul-Americana de 2023 e bicampeão do Nordeste.
 
-### Reserva
+### Reserva (4-4-2)
 
-Em pesquisa.
+- GOL · Marcelo Boeck: Capitão no acesso à Série B em 2017.
+- LD · Tinga (capitão): Capitão na final da Sul-Americana de 2023.
+- ZAG · Zé Paulo: Escalado em seleção do centenário.
+- ZAG · Titi: Três Cearenses e duas Copas do Nordeste.
+- LE · Bruno Melo: Gols nos acessos de 2017 e 2018.
+- VOL · Felipe: Eleito na seleção da década.
+- VOL · Corrêa: Bicampeão cearense em 2015 e 2016.
+- MEI · Moésio Gomes: 83 gols e quatro títulos cearenses.
+- MEI · Lúcio Bala: Destaque na Série A de 2005.
+- ATA · Geraldino Saravá: 154 gols, maior artilheiro do clube.
+- ATA · Rinaldo: 108 gols e artilheiro da Série B de 2004.
+- Técnico · Rogério Ceni: Campeão da Série B de 2018 e da Copa do Nordeste de 2019.
 
 ### Suplente 1
 
@@ -2603,11 +2752,11 @@ Em pesquisa.
 
 ### Suplente 2
 
-O clube não tem craques e ídolos suficientes para preencher este time.
+Em pesquisa.
 
-Outros nomes que poderiam estar nas seleções do Fortaleza: Yago Pikachu (LD), Lucas Crispim (MEI), Thiago Galhardo (ATA), Silvio Romero (ATA).
+Outros nomes que poderiam estar nas seleções do Fortaleza: João Ricardo (GOL), Bosco (GOL), Pedrinho Simões (GOL), Brítez (ZAG), Quintero (ZAG), Bruno Pacheco (LE), Zé Welison (VOL), Caio Alexandre (VOL), Éderson (VOL), Zé Eduardo (VOL), Lucinho (MEI), Pochettino (MEI), Lucero (ATA), Marinho (ATA), Guilherme (ATA), Bececê (ATA), Sandro Gaúcho (ATA), Juracy Machado (ATA), Mirandinha (ATA), Yago Pikachu (LD), Lucas Crispim (MEI), Thiago Galhardo (ATA), Silvio Romero (ATA), Moésio Gomes (TÉC).
 
-Fontes: Wikipédia (inglês): escalação da final da Copa Sul-Americana de 2023 <https://en.wikipedia.org/wiki/2023_Copa_Sudamericana_final>.
+Fontes: Wikipédia (inglês): escalação da final da Copa Sul-Americana de 2023 <https://en.wikipedia.org/wiki/2023_Copa_Sudamericana_final>; O POVO: a seleção dos sonhos do Fortaleza em 100 anos <https://www.opovo.com.br/esportes/futebol/times/fortaleza/2018/10/qual-a-selecao-dos-sonhos-do-fortaleza-em-100-anos-personalidades-opi.html>; O POVO: a seleção da década do Fortaleza <https://www.opovo.com.br/esportes/futebol/times/fortaleza/2019/12/27/confira-a-selecao-da-decada-do-fortaleza--de-2010-ate-2019--eleita-pelo-o-povo-e-pela-torcida.html>; Fortaleza Esporte Clube: ídolos <https://fortaleza1918.com.br/idolos/>; Goal: maiores artilheiros do Fortaleza <https://www.goal.com/br/listas/maiores-artilheiros-fortaleza-historia/blt9ede8bbf1409ea68>; Diário do Nordeste: ídolos do Clássico-Rei <https://diariodonordeste.verdesmares.com.br/opiniao/colunistas/tom-barros/idolos-do-classico-rei-1.3740790>; Wikipédia: Fortaleza Esporte Clube <https://pt.wikipedia.org/wiki/Fortaleza_Esporte_Clube>; Wikipédia: final da Copa Sul-Americana de 2023 <https://pt.wikipedia.org/wiki/Final_da_Copa_Sul-Americana_de_2023>.
 
 ## Atlético-GO
 
@@ -2662,39 +2811,61 @@ Fontes: Wikipédia: artilheiros e títulos <https://pt.wikipedia.org/wiki/Atlét
 
 Página: https://lendasdofutebolbrasileiro.biblioverse.org/times/goias.html
 Cidade: Goiânia, Goiás. Fundado em 1943.
-Capitão de todos os tempos: Wellington Saci. Capitão nas finais da Copa Sul-Americana de 2010.
-Os 3 maiores craques: 1º Harlei (Goleiro titular nas finais da Copa Sul-Americana de 2010); 2º Rafael Moura (Centroavante titular nas finais da Copa Sul-Americana de 2010); 3º Túlio Maravilha (Atacante que despontou no clube antes de brilhar no Botafogo).
+Capitão de todos os tempos: Sílvio Criciúma. Capitão do título da Série B de 1999.
+Os 3 maiores craques: 1º Harlei (Recordista de jogos pelo clube, com 831); 2º Araújo (Maior artilheiro da história do Goiás, com 145 gols); 3º Luvanor (Meia revelado no clube e campeão goiano em três anos).
 
-### Titular (3-5-2)
+### Titular (4-4-2)
 
-- GOL · Harlei: Titular nas finais da Copa Sul-Americana de 2010, no vice-campeonato.
-- ZAG · Ernando: Titular nas finais da Copa Sul-Americana de 2010, no vice-campeonato.
-- ZAG · Rafael Toloi: Titular nas finais da Copa Sul-Americana de 2010, no vice-campeonato.
-- ZAG · Marcão: Titular nas finais da Copa Sul-Americana de 2010, no vice-campeonato.
-- LD · Douglas: Titular nas finais da Copa Sul-Americana de 2010, no vice-campeonato.
-- VOL · Amaral: Titular nas finais da Copa Sul-Americana de 2010, no vice-campeonato.
-- MEI · Marcelo Costa: Titular nas finais da Copa Sul-Americana de 2010, no vice-campeonato.
-- MEI · Carlos Alberto: Titular nas finais da Copa Sul-Americana de 2010, no vice-campeonato.
-- LE · Wellington Saci (capitão): Capitão nas finais da Copa Sul-Americana de 2010.
-- ATA · Rafael Moura: Titular nas finais da Copa Sul-Americana de 2010, no vice-campeonato.
-- ATA · Otacílio Neto: Titular nas finais da Copa Sul-Americana de 2010, no vice-campeonato.
-- Técnico · Artur Neto: Vice-campeão da Copa Sul-Americana de 2010.
+- GOL · Harlei: Recordista de jogos pelo clube, com 831.
+- LD · Zé Teodoro: Titular na campanha do Brasileirão de 1983.
+- ZAG · Macalé: 118 jogos no Brasileirão e campeão goiano de 1966.
+- ZAG · Sílvio Criciúma (capitão): Capitão do título da Série B de 1999.
+- LE · Jadílson: Bola de Prata no Brasileirão de 2005.
+- VOL · Josué: Campeão da Série B de 1999.
+- VOL · Uidemar: Tricampeão goiano nos anos 1980.
+- MEI · Luvanor: Campeão goiano em 1981, 1983 e 1990.
+- MEI · Fernandão: 108 gols e campeão da Série B de 1999.
+- ATA · Araújo: Maior artilheiro do clube, com 145 gols.
+- ATA · Lincoln: Mais de cem gols e artilheiro goiano nos anos 1970.
+- Técnico · Paulo Gonçalves: Técnico do time quinto colocado no Brasileirão de 1983.
 
-### Reserva
+### Reserva (4-4-2)
 
-Em pesquisa.
+- GOL · Tadeu: Goleiro com 400 jogos completados em 2026.
+- LD · Paulo Baier: 78 gols em duas passagens.
+- ZAG · Ernando (capitão): 405 jogos e campeão da Série B de 2012.
+- ZAG · André Dias: Escolhido em seleções de torcedores e cronistas.
+- LE · Lira: Campeão goiano de 1990.
+- VOL · Amaral: 373 jogos pelo clube.
+- VOL · Matinha: No clube de 1971 a 1982.
+- MEI · Danilo: Campeão da Série B de 1999 e sete vezes campeão goiano.
+- MEI · Tuíra: 63 jogos no Brasileirão entre 1973 e 1975.
+- ATA · Túlio Maravilha: 93 gols pelo clube.
+- ATA · Dill: 133 gols pelo clube.
+- Técnico · Geninho: Terceiro colocado no Brasileirão de 2005.
 
-### Suplente 1
+### Suplente 1 (4-2-4)
 
-Em pesquisa.
+- GOL · Amauri: Goleiro da seleção publicada em guia da CBF em 2015.
+- LD · Triel: No clube de 1973 a 1979.
+- ZAG · Rafael Tolói: Revelado no clube, com mais de 100 jogos.
+- ZAG · Alexandre Neto: Escolhido em seleções de torcedores e cronistas.
+- LE · Augusto: Tricampeão goiano de 1994 a 1996.
+- VOL · Túlio Guerreiro: Campeão da Série B de 1999.
+- MEI · Carlos Alberto Santos: Revelado no clube e titular em 1983.
+- PD · Cacau: 105 jogos no Brasileirão pelo clube.
+- ATA · Alex Dias: 94 gols pelo clube.
+- ATA · Paghetti: 18 gols em 64 jogos no Brasileirão.
+- PE · Michael: Revelação do Brasileirão de 2019.
+- Técnico · Hélio dos Anjos: Campeão da Série B de 1999.
 
 ### Suplente 2
 
 O clube não tem craques e ídolos suficientes para preencher este time.
 
-Outros nomes que poderiam estar nas seleções do Goiás: Túlio Maravilha (ATA), Fernandão (ATA).
+Outros nomes que poderiam estar nas seleções do Goiás: Fabão (ZAG), Wilson Goiano (LD), Adalberto (LE), Cláudio Macedo (LE), Artur Neto (TÉC).
 
-Fontes: Wikipédia (inglês): escalações das finais da Copa Sul-Americana de 2010 <https://en.wikipedia.org/wiki/2010_Copa_Sudamericana_finals>.
+Fontes: Wikipédia (inglês): escalações das finais da Copa Sul-Americana de 2010 <https://en.wikipedia.org/wiki/2010_Copa_Sudamericana_finals>; A seleção do Goiás Esporte Clube <https://sagresonline.com.br/a-selecao-do-goias-esporte-clube/>; Em guia da CBF, torcedores ilustres escalam seus times dos sonhos <https://www.gremioavalanche.net/noticia/11543/em-guia-da-cbf-torcedores-ilustres-escalam-seus-times-dos-sonhos-veja>; Goiás 1999: campeão da Série B com um time recheado de ídolos <https://sagresonline.com.br/goias-1999-campeao-brasileiro-serie-b-com-um-time-recheado-de-idolos/>; Os maiores artilheiros da história do Goiás <https://www.minhatorcida.com.br/maiores-artilheiros-da-historia-do-goias/>; Tadeu completa 400 jogos pelo Goiás <https://tribunadoplanalto.com.br/?p=109833>; Grandes ídolos, Portal do Torcedor Esmeraldino <https://portalesmeraldino.wordpress.com/grandes-idolos/>; Morreu Adalberto, titular do Goiás de 1983 <https://jornalopcao.com.br/colunas-e-blogs/imprensa/morreu-adalberto-sabaozinho-titular-do-melhor-goias-de-todos-os-tempos-529275/>; Goiás Esporte Clube, Wikipédia <https://pt.wikipedia.org/wiki/Goiás_Esporte_Clube>.
 
 ## Vila Nova
 
@@ -2749,26 +2920,38 @@ Fontes: Wikipédia: artilheiro, técnicos e títulos <https://pt.wikipedia.org/w
 
 Página: https://lendasdofutebolbrasileiro.biblioverse.org/times/cuiaba.html
 Cidade: Cuiabá, Mato Grosso. Fundado em 2001.
-Os 3 maiores craques: 1º Fernando (Maior artilheiro da história do clube: 54 gols); 2º Walter (Recordista de jogos: 203); 3º Jonathan Cafu (Atacante com mais jogos pelo clube: 156).
+Capitão de todos os tempos: Walter. Capitão do Cuiabá na Série A.
+Os 3 maiores craques: 1º Walter (Recordista de jogos e eleito o maior ídolo do clube por jornalistas em 2023); 2º Fernando (Maior artilheiro da história do Cuiabá, com 54 gols); 3º Bogé (Volante com 177 jogos e quatro títulos estaduais).
 
 ### Titular (4-4-2)
 
-- GOL · Walter: Entre os jogadores com mais partidas pelo clube: 203 (recordista).
-- LD · Matheus Alexandre: Entre os jogadores com mais partidas pelo clube: 102.
-- ZAG · Marllon Borges: Entre os jogadores com mais partidas pelo clube: 194.
-- ZAG · Alan Empereur: Entre os jogadores com mais partidas pelo clube: 178.
-- LE · Natanael: Entre os jogadores com mais partidas pelo clube: 101.
-- VOL · Bogé: Entre os jogadores com mais partidas pelo clube: 177.
-- VOL · Jean: Entre os jogadores com mais partidas pelo clube: 171.
-- MEI · Denilson: Entre os jogadores com mais partidas pelo clube: 149.
-- MEI · Fernando: Maior artilheiro do clube: 54 gols em 109 jogos.
-- ATA · Jonathan Cafu: Entre os jogadores com mais partidas pelo clube: 156.
-- ATA · Isidro Pitta: 33 gols e 108 jogos.
-- Técnico · Ary Marques: Técnico com mais jogos pelo clube: 124.
+- GOL · Walter (capitão): Recordista de jogos pelo clube, com 203.
+- LD · Matheus Alexandre: 102 jogos pelo clube.
+- ZAG · Marllon Borges: 194 jogos entre 2021 e 2024.
+- ZAG · Alan Empereur: Terceiro em número de jogos pelo clube.
+- LE · Natanael: 101 jogos pelo clube.
+- VOL · Bogé: 177 jogos e quatro títulos estaduais.
+- VOL · Jean: 171 jogos e quatro títulos estaduais.
+- MEI · Fernando: Maior artilheiro do clube, com 54 gols.
+- MEI · Denilson: 149 jogos entre 2022 e 2025.
+- ATA · Elton: Artilheiro do time no acesso à Série A em 2020.
+- ATA · Isidro Pitta: 33 gols em 108 jogos.
+- Técnico · Ary Marques: Técnico com mais jogos pelo clube, 124.
 
-### Reserva
+### Reserva (4-4-2)
 
-Em pesquisa.
+- GOL · João Carlos: 101 jogos pelo clube.
+- LD · João Lucas: 84 jogos entre 2021 e 2022.
+- ZAG · Anderson Conceição: 108 jogos, Copa Verde de 2019 e acesso de 2020.
+- ZAG · Ednei: 101 jogos pelo clube.
+- LE · Uendel: 84 jogos entre 2021 e 2023.
+- VOL · Lucas Mineiro: 109 jogos entre 2023 e 2025.
+- VOL · Fernando Sobral: 109 jogos entre 2023 e 2024.
+- MEI · Rafael Gava: 132 jogos e tricampeão estadual de 2021 a 2023.
+- MEI · Max: 102 jogos pelo clube.
+- ATA · Deyverson: 32 gols em 83 jogos.
+- ATA · Moreno: 31 gols e campeão estadual em 2011 e 2013.
+- Técnico · Itamar Schulle: 95 jogos no comando do clube.
 
 ### Suplente 1
 
@@ -2778,34 +2961,46 @@ O clube não tem craques e ídolos suficientes para preencher este time.
 
 O clube não tem craques e ídolos suficientes para preencher este time.
 
-Outros nomes que poderiam estar nas seleções do Cuiabá: Ednei (ZAG), Anderson Conceição (ZAG), Lucas Mineiro (VOL), Fernando Sobral (VOL), Rafael Gava (MEI), Max (MEI), Felipe Marques (ATA), Clayson (ATA), Jenison (ATA), Deyverson (ATA), Marcelo Chamusca (TÉC), Itamar Schulle (TÉC), António Oliveira (TÉC).
+Outros nomes que poderiam estar nas seleções do Cuiabá: Jonathan Cafu (ATA), Jenison (ATA), Felipe Marques (ATA), Clayson (ATA), Robinho (ATA), Buiú (ATA), Marcelo Chamusca (TÉC), António Oliveira (TÉC).
 
-Fontes: Wikipédia: mais jogos (com posições), artilheiros, técnicos e títulos <https://pt.wikipedia.org/wiki/Cuiabá_Esporte_Clube>.
+Fontes: Wikipédia: mais jogos (com posições), artilheiros, técnicos e títulos <https://pt.wikipedia.org/wiki/Cuiabá_Esporte_Clube>; Cuiabá Esporte Clube, Wikipédia <https://pt.wikipedia.org/wiki/Cuiabá_Esporte_Clube>; Jornalistas elegem goleiro Walter como maior ídolo da história do Cuiabá <https://mtesporte.com.br/esporte/jornalistas-elegem-goleiro-walter-como-maior-idolo-da-historia-do-cuiaba-veja-o-top-4/>; Top 5 ídolos do futebol: Cuiabá <https://www.futebolnaveia.com.br/top-5-idolos-do-futebol-cuiaba/>; Os 10 maiores artilheiros da história do Cuiabá <https://www.minhatorcida.com.br/maiores-artilheiros-da-historia-do-cuiaba/>; Maiores artilheiros do Cuiabá, Vamos Dourado <https://vamosdourado.com/maiores-artilheiros/>.
 
 ## Paysandu
 
 Página: https://lendasdofutebolbrasileiro.biblioverse.org/times/paysandu.html
 Cidade: Belém, Pará. Fundado em 1914.
-Os 3 maiores craques: 1º Vandick (Ídolo do clube, campeão da Série B de 2001 e da Copa dos Campeões de 2002; depois presidente); 2º Iarley (Destaque da campanha da Libertadores de 2003); 3º Sandro Goiano (Volante dos títulos de 2001 e 2002).
+Capitão de todos os tempos: Gino. Capitão nas conquistas da Série B de 2001 e da Copa dos Campeões de 2002.
+Os 3 maiores craques: 1º Quarentinha (Eleito o maior jogador do clube, com 12 títulos paraenses); 2º Bené (Maior artilheiro da história do Paysandu); 3º Sandro Goiano (Volante escolhido nas seleções de 2010 e de 2020).
 
-### Titular (4-4-2)
+### Titular (4-2-4)
 
-- GOL · Marcão: Titular no título da Copa dos Campeões de 2002.
-- LD · Marcos: Titular no título da Copa dos Campeões de 2002.
-- ZAG · Gino: Titular no título da Copa dos Campeões de 2002.
-- ZAG · Sérgio: Titular no título da Copa dos Campeões de 2002.
-- LE · Luís Fernando: Titular no título da Copa dos Campeões de 2002.
-- VOL · Sandro Goiano: Titular no título da Copa dos Campeões de 2002.
-- VOL · Rogerinho: Titular no título da Copa dos Campeões de 2002.
-- MEI · Jóbson: Titular no título da Copa dos Campeões de 2002.
-- MEI · Vélber: Titular no título da Copa dos Campeões de 2002.
-- ATA · Jajá: Titular no título da Copa dos Campeões de 2002.
-- ATA · Vandick: Titular no título da Copa dos Campeões de 2002. Ídolo do clube e depois presidente.
+- GOL · Castilho: Eleito o maior goleiro do clube e campeão paraense de 1965.
+- LD · Yago Pikachu: 221 jogos e 62 gols pelo clube.
+- ZAG · Gino (capitão): Capitão da Série B de 2001 e da Copa dos Campeões de 2002.
+- ZAG · João Tavares: Onze anos no clube e cinco títulos paraenses.
+- LE · Paulo Tavares: Escolhido nas seleções de 2010 e de 2020.
+- VOL · Sandro Goiano: Campeão da Série B de 2001 e da Copa dos Campeões de 2002.
+- MEI · Quarentinha: Cerca de 750 jogos e 12 títulos paraenses.
+- PD · Chico Spina: Destaque do time campeão paraense de 1981.
+- ATA · Bené: Maior artilheiro do clube, com cerca de 250 gols.
+- ATA · Robilotta: 70 gols e quatro títulos paraenses.
+- PE · Ércio: 104 gols pelo clube.
 - Técnico · Givanildo Oliveira: Campeão da Série B de 2001 e da Copa dos Campeões de 2002.
 
-### Reserva
+### Reserva (3-5-2)
 
-Em pesquisa.
+- GOL · Marcão: Campeão da Série B de 2001 e da Copa dos Campeões de 2002.
+- ZAG · Gilvandro: Zagueiro da seleção eleita em 2010.
+- ZAG · Maurício: Nove anos no clube e cinco títulos paraenses.
+- ZAG · Sérgio: Campeão da Série B de 2001 e da Copa dos Campeões de 2002.
+- LD · Oliveira: Lateral-direito da seleção eleita em 2010.
+- VOL · Rogerinho: Campeão da Série B de 2001 e da Copa dos Campeões de 2002.
+- MEI · Iarley: Autor do gol da vitória sobre o Boca Juniors em 2003.
+- MEI · Quarenta: 208 gols pelo clube entre 1927 e 1945.
+- LE · Lino: Titular na campanha da Série B de 2001.
+- ATA · Hélio: 237 gols e maior artilheiro do Re-Pa, com 48.
+- ATA · Robgol: 91 gols e destaque da Série A de 2005.
+- Técnico · Joel Martins: Campeão da Série B de 1991.
 
 ### Suplente 1
 
@@ -2815,9 +3010,9 @@ Em pesquisa.
 
 O clube não tem craques e ídolos suficientes para preencher este time.
 
-Outros nomes que poderiam estar nas seleções do Paysandu: Valentim (LD), Lino (LE), Luís Carlos Trindade (MEI), Iarley (MEI), Zé Augusto (ATA), Cacaio (ATA), Quarentinha (ATA), Joel Martins (TÉC), Darío Pereyra (TÉC).
+Outros nomes que poderiam estar nas seleções do Paysandu: Vandick (ATA), Vila (PD), Carlos Alberto Urubu (ATA), Cabinho (ATA), Zé Augusto (ATA), Pau Preto (LD), Marcos (LD), Luís Fernando (LE), Vélber (MEI), Jóbson (MEI), Jajá (ATA), Valentim (LD), Luís Carlos Trindade (MEI), Cacaio (ATA), Darío Pereyra (TÉC).
 
-Fontes: Wikipédia: títulos, técnicos e escalações de 2001 e 2002 <https://pt.wikipedia.org/wiki/Paysandu_Sport_Club>.
+Fontes: Wikipédia: títulos, técnicos e escalações de 2001 e 2002 <https://pt.wikipedia.org/wiki/Paysandu_Sport_Club>; Jornalistas e comentaristas esportivos escalam o melhor Paysandu de todos os tempos <https://www.oliberal.com/esportes/paysandu/jornalistas-e-comentaristas-esportivos-escalam-o-melhor-paysandu-de-todos-os-tempos-1.273627>; Quarentinha, com a seleção eleita em 2010, Wikipédia <https://pt.wikipedia.org/wiki/Paulo_Benedito_dos_Santos_Braga>; Paysandu lamenta morte de zagueiro histórico e multicampeão <https://diariodopara.com.br/bola/paysandu-lamenta-morte-de-zagueiro-historico-e-multicampeao/>; Papão dá adeus a Maurício, um dos maiores zagueiros da história bicolor <https://www.paysandu.com.br/noticias/6183/papao-da-adeus-a-mauricio-um-dos-maiores-zagueiros-da-historia-bicolor>; Top 5 ídolos do futebol: Paysandu <https://www.futebolnaveia.com.br/top-5-idolos-do-futebol-paysandu/>; DOL escala negros que fizeram história no futebol paraense <https://dol.com.br/esporte/esporte-para/noticia-557164-no-dia-da-consciencia-negra-dol-escala-negros-que-fizeram-historia-no-futebol-paraense.html>; Gilvandro: o craque galã <https://pontadegol.blogspot.com/2018/12/gilvandro-o-craque-gala.html>; Remo x Paysandu: o infinito Re-Pa <https://imortaisdofutebol.com/remo-x-paysandu-o-infinito-re-pa/>; Paysandu Sport Club, Wikipédia <https://pt.wikipedia.org/wiki/Paysandu_Sport_Club>.
 
 ## Remo
 

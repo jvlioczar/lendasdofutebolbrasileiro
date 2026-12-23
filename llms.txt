@@ -4,7 +4,7 @@
 
 O Lendas do Futebol Brasileiro monta as seleções de todos os tempos da Seleção Brasileira e de clubes de todos os 27 estados do Brasil. Cada time tem quatro seleções (Titular, Reserva, Suplente 1 e Suplente 2), cada uma com seu treinador, além do capitão de todos os tempos, dos três maiores craques e de outros nomes. As escolhas pesam marcas individuais (prêmios mundiais, artilharias, recordes de jogos), marcas coletivas (títulos) e representação popular (idolatria da torcida), com fontes listadas em cada time. Clubes sem ídolos suficientes podem ter menos seleções. O site é em português e é um projeto de Julio Cesar Prava, parte da BiblioVerse.
 
-Atualizado em 2026-12-23. Todas as seleções em texto corrido: [llms-full.txt](https://lendasdofutebolbrasileiro.biblioverse.org/llms-full.txt).
+Atualizado em 2026-12-24. Todas as seleções em texto corrido: [llms-full.txt](https://lendasdofutebolbrasileiro.biblioverse.org/llms-full.txt).
 
 ## Páginas principais
 
@@ -38,16 +38,16 @@ Atualizado em 2026-12-23. Todas as seleções em texto corrido: [llms-full.txt](
 - [Volta Redonda (Volta Redonda, RJ)](https://lendasdofutebolbrasileiro.biblioverse.org/times/volta-redonda.html): 1 de 4 seleções montadas; maiores craques: Túlio Maravilha, Humberto e Bruno Barra
 - [Bangu (Rio de Janeiro, RJ)](https://lendasdofutebolbrasileiro.biblioverse.org/times/bangu.html): 1 de 4 seleções montadas; maiores craques: Zizinho, Domingos da Guia e Ladislau da Guia; capitão: Domingos da Guia
 - [America-RJ (Rio de Janeiro, RJ)](https://lendasdofutebolbrasileiro.biblioverse.org/times/america-rj.html): 1 de 4 seleções montadas; maiores craques: Luisinho, Edu e Danilo Alvim; capitão: Wilson Santos
-- [América-MG (Belo Horizonte, MG)](https://lendasdofutebolbrasileiro.biblioverse.org/times/america-mg.html): 1 de 4 seleções montadas; maiores craques: Satyro Taboada, Tostão e Euller
+- [América-MG (Belo Horizonte, MG)](https://lendasdofutebolbrasileiro.biblioverse.org/times/america-mg.html): 3 de 4 seleções montadas; maiores craques: Jair Bala, Satyro Taboada e Milagres; capitão: Wellington Paulo
 - [Ipatinga (Ipatinga, MG)](https://lendasdofutebolbrasileiro.biblioverse.org/times/ipatinga.html): 1 de 4 seleções montadas; maiores craques: Rodrigo Posso, Alessandro e Walter Minhoca; capitão: William
 - [Juventude (Caxias do Sul, RS)](https://lendasdofutebolbrasileiro.biblioverse.org/times/juventude.html): 2 de 4 seleções montadas; maiores craques: Lauro, Mário Martini e Flávio Campos; capitão: Flávio Campos
 - [Caxias (Caxias do Sul, RS)](https://lendasdofutebolbrasileiro.biblioverse.org/times/caxias.html): 1 de 4 seleções montadas; maiores craques: Washington, Gil Baiano e Gilmar Dal Pozzo
 - [Ypiranga de Erechim (Erechim, RS)](https://lendasdofutebolbrasileiro.biblioverse.org/times/ypiranga-rs.html): 1 de 4 seleções montadas; maiores craques: Paulo Gaúcho, Erick e Edson
 - [Brasil de Pelotas (Pelotas, RS)](https://lendasdofutebolbrasileiro.biblioverse.org/times/brasil-pelotas.html): 1 de 4 seleções montadas; maiores craques: Claudio Milar
-- [Criciúma (Criciúma, SC)](https://lendasdofutebolbrasileiro.biblioverse.org/times/criciuma.html): 1 de 4 seleções montadas; maiores craques: Vilmar e Roberto Cavalo
-- [Chapecoense (Chapecó, SC)](https://lendasdofutebolbrasileiro.biblioverse.org/times/chapecoense.html): 1 de 4 seleções montadas; maiores craques: Cléber Santana, Danilo e Bruno Rangel
+- [Criciúma (Criciúma, SC)](https://lendasdofutebolbrasileiro.biblioverse.org/times/criciuma.html): 3 de 4 seleções montadas; maiores craques: Vanderlei, Itá e Soares; capitão: Itá
+- [Chapecoense (Chapecó, SC)](https://lendasdofutebolbrasileiro.biblioverse.org/times/chapecoense.html): 2 de 4 seleções montadas; maiores craques: Bruno Rangel, Danilo e Índio; capitão: Cléber Santana
 - [Avaí (Florianópolis, SC)](https://lendasdofutebolbrasileiro.biblioverse.org/times/avai.html): 2 de 4 seleções montadas; maiores craques: Zenon, Saul e Adolfinho
-- [Figueirense (Florianópolis, SC)](https://lendasdofutebolbrasileiro.biblioverse.org/times/figueirense.html): 1 de 4 seleções montadas; maiores craques: Cleiton Xavier, André Santos e Henrique
+- [Figueirense (Florianópolis, SC)](https://lendasdofutebolbrasileiro.biblioverse.org/times/figueirense.html): 3 de 4 seleções montadas; maiores craques: Fernandes, Pinga e Albeneir; capitão: Clebão
 - [Joinville (Joinville, SC)](https://lendasdofutebolbrasileiro.biblioverse.org/times/joinville.html): 2 de 4 seleções montadas; maiores craques: Nardela, Lima e Ivan; capitão: Nardela
 - [Athletico Paranaense (Curitiba, PR)](https://lendasdofutebolbrasileiro.biblioverse.org/times/athletico-pr.html): 2 de 4 seleções montadas; maiores craques: Kléberson, Alex Mineiro e Washington; capitão: Thiago Heleno
 - [Coritiba (Curitiba, PR)](https://lendasdofutebolbrasileiro.biblioverse.org/times/coritiba.html): 2 de 4 seleções montadas; maiores craques: Alex, Rafael e Dirceu Krüger; capitão: Emerson
@@ -57,17 +57,17 @@ Atualizado em 2026-12-23. Todas as seleções em texto corrido: [llms-full.txt](
 - [Maringá (Maringá, PR)](https://lendasdofutebolbrasileiro.biblioverse.org/times/maringa.html): 2 de 4 seleções montadas; maiores craques: Léo Maringá, Gabriel Barcos e Cristiano; capitão: Léo Maringá
 - [Cascavel (Cascavel, PR)](https://lendasdofutebolbrasileiro.biblioverse.org/times/cascavel.html): 1 de 4 seleções montadas; maiores craques: Robinho, Libano e Léo Itaperuna
 - [Bahia (Salvador, BA)](https://lendasdofutebolbrasileiro.biblioverse.org/times/bahia.html): 2 de 4 seleções montadas; maiores craques: Bobô, Charles e Paulo Rodrigues
-- [Vitória (Salvador, BA)](https://lendasdofutebolbrasileiro.biblioverse.org/times/vitoria.html): 1 de 4 seleções montadas; maiores craques: Bebeto, Dida e Petkovic; capitão: Ramon Menezes
-- [Sport (Recife, PE)](https://lendasdofutebolbrasileiro.biblioverse.org/times/sport.html): 1 de 4 seleções montadas; maiores craques: Magrão, Traçaia e Juninho Pernambucano
+- [Vitória (Salvador, BA)](https://lendasdofutebolbrasileiro.biblioverse.org/times/vitoria.html): 3 de 4 seleções montadas; maiores craques: Petkovic, Mário Sérgio e Osni; capitão: Ramon Menezes
+- [Sport (Recife, PE)](https://lendasdofutebolbrasileiro.biblioverse.org/times/sport.html): 3 de 4 seleções montadas; maiores craques: Magrão, Leonardo e Raúl Bentancor; capitão: Durval
 - [Náutico (Recife, PE)](https://lendasdofutebolbrasileiro.biblioverse.org/times/nautico.html): 2 de 4 seleções montadas; maiores craques: Bita, Kuki e Bizu; capitão: Ivan Brondi
-- [Santa Cruz (Recife, PE)](https://lendasdofutebolbrasileiro.biblioverse.org/times/santa-cruz.html): 1 de 4 seleções montadas; maiores craques: Rivaldo, Ricardo Rocha e Ramón
+- [Santa Cruz (Recife, PE)](https://lendasdofutebolbrasileiro.biblioverse.org/times/santa-cruz.html): 2 de 4 seleções montadas; maiores craques: Givanildo, Ramón e Tará; capitão: Aldemar
 - [Ceará (Fortaleza, CE)](https://lendasdofutebolbrasileiro.biblioverse.org/times/ceara.html): 3 de 4 seleções montadas; maiores craques: Gildo, Sérgio Alves e Zé Eduardo; capitão: Alexandre Nepomuceno
-- [Fortaleza (Fortaleza, CE)](https://lendasdofutebolbrasileiro.biblioverse.org/times/fortaleza.html): 1 de 4 seleções montadas; maiores craques: Tinga, João Ricardo e Juan Martín Lucero; capitão: Tinga
+- [Fortaleza (Fortaleza, CE)](https://lendasdofutebolbrasileiro.biblioverse.org/times/fortaleza.html): 2 de 4 seleções montadas; maiores craques: Mozart Gomes, Clodoaldo e Geraldino Saravá; capitão: Tinga
 - [Atlético-GO (Goiânia, GO)](https://lendasdofutebolbrasileiro.biblioverse.org/times/atletico-go.html): 2 de 4 seleções montadas; maiores craques: Márcio, Baltazar e Robston; capitão: Márcio
-- [Goiás (Goiânia, GO)](https://lendasdofutebolbrasileiro.biblioverse.org/times/goias.html): 1 de 4 seleções montadas; maiores craques: Harlei, Rafael Moura e Túlio Maravilha; capitão: Wellington Saci
+- [Goiás (Goiânia, GO)](https://lendasdofutebolbrasileiro.biblioverse.org/times/goias.html): 3 de 4 seleções montadas; maiores craques: Harlei, Araújo e Luvanor; capitão: Sílvio Criciúma
 - [Vila Nova (Goiânia, GO)](https://lendasdofutebolbrasileiro.biblioverse.org/times/vila-nova.html): 2 de 4 seleções montadas; maiores craques: Guilherme, Zé Henrique e Túlio Maravilha; capitão: Tim
-- [Cuiabá (Cuiabá, MT)](https://lendasdofutebolbrasileiro.biblioverse.org/times/cuiaba.html): 1 de 4 seleções montadas; maiores craques: Fernando, Walter e Jonathan Cafu
-- [Paysandu (Belém, PA)](https://lendasdofutebolbrasileiro.biblioverse.org/times/paysandu.html): 1 de 4 seleções montadas; maiores craques: Vandick, Iarley e Sandro Goiano
+- [Cuiabá (Cuiabá, MT)](https://lendasdofutebolbrasileiro.biblioverse.org/times/cuiaba.html): 2 de 4 seleções montadas; maiores craques: Walter, Fernando e Bogé; capitão: Walter
+- [Paysandu (Belém, PA)](https://lendasdofutebolbrasileiro.biblioverse.org/times/paysandu.html): 2 de 4 seleções montadas; maiores craques: Quarentinha, Bené e Sandro Goiano; capitão: Gino
 - [Remo (Belém, PA)](https://lendasdofutebolbrasileiro.biblioverse.org/times/remo.html): 3 de 4 seleções montadas; maiores craques: Alcino, Bira e Dico; capitão: Mesquita
 - [CRB (Maceió, AL)](https://lendasdofutebolbrasileiro.biblioverse.org/times/crb.html): 2 de 4 seleções montadas; maiores craques: Joãozinho Paulista, Silva e Roberval Davino
 - [CSA (Maceió, AL)](https://lendasdofutebolbrasileiro.biblioverse.org/times/csa.html): 1 de 4 seleções montadas; maiores craques: Mimi e Missinho
