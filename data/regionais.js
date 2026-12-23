@@ -184,7 +184,7 @@
     outros: [["Gilmar Dal Pozzo", "GOL"], ["Paulo Turra", "ZAG"]],
     outrosTec: ["Tite"],
     nota: "Campeão gaúcho de 2000 sobre o Grêmio de Ronaldinho, com Tite no comando. A escalação completa ainda não foi encontrada.",
-    fontes: [["Lance: Gilmar Dal Pozzo relembra o título de 2000", "https://www.lance.com.br/futebol-nacional/gilmar-dal-pozzo-relembra-historico-titulo-do-caxias-contra-gremio-de-ronaldinho-gaucho.html"]] };
+    fontes: [["Lance: Gilmar Dal Pozzo relembra o título de 2000 (arquivo)", "https://web.archive.org/web/20230412034433/https://www.lance.com.br/futebol-nacional/gilmar-dal-pozzo-relembra-historico-titulo-do-caxias-contra-gremio-de-ronaldinho-gaucho.html"]] };
 
   /* ---------------- Santa Catarina ---------------- */
   R["criciuma"] = { status: "revisao", fundacao: 1947,

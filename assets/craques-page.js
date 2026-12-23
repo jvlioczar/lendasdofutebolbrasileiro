@@ -156,7 +156,7 @@
         return '<li class="rank-item"><span class="rank-n">' + (i + 1) + "º</span><div><h3>" + nomeLink(c.id, p.nome) + "</h3>" +
           '<p class="rank-meta">' + esc(p.meta) + "</p>" + (p.nota ? "<p>" + esc(p.nota) + "</p>" : "") + awardsHTML(p.nome, c.id) + "</div></li>";
       });
-      $("#cq-intro").innerHTML = "Os melhores de cada posição na história do " + esc(c.nome) + ", na ordem das seleções do time (Titular, Reserva e suplentes) e depois dos outros nomes. <a href=\"./#" + (c.id === "selecao" ? "selecao" : "t/" + c.id) + "\">Ver a página do time</a>.";
+      $("#cq-intro").innerHTML = "Os melhores de cada posição na história do " + esc(c.nome) + ", na ordem das seleções do time (Titular, Reserva e suplentes) e depois dos outros nomes. <a href=\"times/" + c.id + ".html\">Ver a página do time</a>.";
     } else {
       xiBox.innerHTML = blocoSelecao(selecaoBrasil(), null, "Seleção de todos os tempos do futebol brasileiro");
       itens = g.lista.slice(0, lim).map(function (p, i) {

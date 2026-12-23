@@ -9,7 +9,11 @@
   function teamUrl(c) { return ROOT + "times/" + c.id + ".html"; }
   var FEM = { portuguesa: 1, "ponte-preta": 1, chapecoense: 1 }; // "da Portuguesa", "do Flamengo"
   function deNome(c) { return (FEM[c.id] ? "da " : "do ") + c.nome; }
-  function teamTitle(c) { return (c.id === "selecao" ? "Seleção Brasileira de todos os tempos" : "Seleção de todos os tempos " + deNome(c)) + " · Lendas do Futebol Brasileiro"; }
+  // a marca só entra no título quando cabe nos ~60 caracteres que o Google mostra (ele já exibe o nome do site)
+  function teamTitle(c) {
+    var t = c.id === "selecao" ? "Seleção Brasileira de todos os tempos" : "Seleção de todos os tempos " + deNome(c);
+    return t.length + 31 <= 60 ? t + " · Lendas do Futebol Brasileiro" : t;
+  }
 
   var UF = {
     SP: ["São Paulo", "sudeste"], RJ: ["Rio de Janeiro", "sudeste"], MG: ["Minas Gerais", "sudeste"], ES: ["Espírito Santo", "sudeste"],
@@ -193,6 +197,10 @@
     $("#count").innerHTML = "<strong>" + rows.length + "</strong> " + (rows.length === 1 ? "time" : "times") + " · " + montados + " com seleções montadas";
     $("#reset").hidden = !(state.q || state.uf || state.status);
     if (!rows.length) { list.innerHTML = '<div class="empty"><h3>Nenhum time encontrado</h3><p>Tente outro nome ou estado.</p></div>'; return; }
+    list.innerHTML = listHTML(rows);
+  }
+  // grade de cards na ordem escolhida (o gerador também grava a lista inicial no index.html, para os buscadores)
+  function listHTML(rows) {
     rows.sort(function (a, b) {
       if (state.sort === "pop") {
         var x = torcida(a.c), y = torcida(b.c);
@@ -204,7 +212,7 @@
       }
       return a.c.nome.localeCompare(b.c.nome, "pt");
     });
-    list.innerHTML = '<div class="grid">' + rows.map(clubCard).join("") + "</div>";
+    return '<div class="grid">' + rows.map(clubCard).join("") + "</div>";
   }
 
   function renderAll() {
@@ -315,14 +323,14 @@
     // capitão e craques
     if (c.capitao || (c.craques && c.craques.length)) {
       html += '<div class="honors">' +
-        (c.capitao ? '<div class="cap-card"><p class="eyebrow">Capitão de todos os tempos</p><h3><span class="c">C</span>' + wk(c, c.capitao) + "</h3>" + (c.capitaoNota ? "<p>" + esc(c.capitaoNota) + "</p>" : "") + "</div>" :
-          '<div class="cap-card"><p class="eyebrow">Capitão de todos os tempos</p><h3>Em pesquisa</h3><p>Ainda não há fonte que aponte o grande capitão da história do clube.</p></div>') +
+        (c.capitao ? '<div class="cap-card"><p class="eyebrow">Capitão de todos os tempos</p><h2><span class="c">C</span>' + wk(c, c.capitao) + "</h2>" + (c.capitaoNota ? "<p>" + esc(c.capitaoNota) + "</p>" : "") + "</div>" :
+          '<div class="cap-card"><p class="eyebrow">Capitão de todos os tempos</p><h2>Em pesquisa</h2><p>Ainda não há fonte que aponte o grande capitão da história do clube.</p></div>') +
         '<div><p class="honors-title">Os 3 maiores craques de todos os tempos</p><div class="craques">' + c.craques.map(function (k, i) {
           return '<div class="craque"><span class="n">' + (i + 1) + "º</span><strong>" + wk(c, k[0]) + "</strong>" + (k[1] ? "<p>" + esc(k[1]) + "</p>" : "") + awards(c, k[0]) + "</div>";
         }).join("") + "</div></div></div>";
     }
     if ((c.outros && c.outros.length) || (c.outrosTec && c.outrosTec.length)) {
-      html += '<section class="panel others"><h3>Outros nomes que poderiam estar nas seleções</h3><div class="people" style="margin-top:12px">' +
+      html += '<section class="panel others"><h2>Outros nomes que poderiam estar nas seleções</h2><div class="people" style="margin-top:12px">' +
         c.outros.map(function (o) {
           var n = nameOf(o), p = Array.isArray(o) ? o[1] : "";
           return '<span class="person' + (q && norm(n).indexOf(q) >= 0 ? " hit" : "") + '"' + (p ? ' title="' + esc(POS_NAME[p] || p) + '"' : "") + ">" + wk(c, n) + (p ? " <small>(" + p + ")</small>" : "") + "</span>";
@@ -330,7 +338,7 @@
         (c.outrosTec || []).map(function (n) { return '<span class="person coach-p" title="Técnico">' + wk(c, n) + " <small>(TÉC)</small></span>"; }).join("") + "</div></section>";
     }
     if (c.idolos && c.idolos.length) {
-      html += '<section class="panel others"><h3>Ídolos já mapeados</h3><p class="muted" style="margin:6px 0 12px">Nomes confirmados que entrarão na análise; ainda sem posição definida nas seleções.</p><div class="people">' +
+      html += '<section class="panel others"><h2>Ídolos já mapeados</h2><p class="muted" style="margin:6px 0 12px">Nomes confirmados que entrarão na análise; ainda sem posição definida nas seleções.</p><div class="people">' +
         c.idolos.map(function (n) { return '<span class="person">' + esc(n) + "</span>"; }).join("") + "</div></section>";
     }
     var notes = [];
@@ -342,7 +350,7 @@
     if (c.coresPendentes) notes.push("Cores do clube a confirmar.");
     html += '<p class="note-box">' + notes.join(" ") + ' <a href="' + ROOT + 'sobre.html#metodo">Como as seleções são montadas</a>.</p>';
     if (c.fontes && c.fontes.length) {
-      html += '<section class="panel others"><h3>Fontes deste time <small><a href="' + ROOT + 'fontes.html#t-' + c.id + '">Ver na página de fontes</a></small></h3><ul class="team-src">' + c.fontes.map(function (f) {
+      html += '<section class="panel others"><h2>Fontes deste time <small><a href="' + ROOT + 'fontes.html#t-' + c.id + '">Ver na página de fontes</a></small></h2><ul class="team-src">' + c.fontes.map(function (f) {
         return '<li><a href="' + esc(f[1]) + '" target="_blank" rel="noopener">' + esc(f[0]) + "</a></li>";
       }).join("") + "</ul></section>";
     }
@@ -382,6 +390,7 @@
 
   // o gerador das páginas estáticas (lendas-tools) usa as mesmas funções
   L.teamHTML = teamHTML; L.teamTitle = teamTitle; L.deNome = deNome; L.colorVars = colorVars;
+  L.listHTML = function () { return listHTML(CLUBES.map(function (c) { return { c: c, hit: null }; })); };
 
   if (home) {
     initHome();

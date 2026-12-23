@@ -2,3 +2,6 @@ User-agent: *
 Allow: /
 
 Sitemap: https://lendasdofutebolbrasileiro.biblioverse.org/sitemap.xml
+
+# Resumo do site para assistentes de IA: https://lendasdofutebolbrasileiro.biblioverse.org/llms.txt
+# Todas as seleções em texto: https://lendasdofutebolbrasileiro.biblioverse.org/llms-full.txt

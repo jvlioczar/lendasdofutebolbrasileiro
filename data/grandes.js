@@ -47,7 +47,7 @@
     outrosTec: ["Telê Santana", "Rubens Minelli"],
     fontes: [["Wikipédia: história e ídolos", WIKI + "Sociedade_Esportiva_Palmeiras"], ["Lance: os 10 maiores artilheiros", "https://www.lance.com.br/palmeiras/artilheiros-palmeiras.html"], ["Palmeiras: goleiros com mais jogos", "https://www.palmeiras.com.br/noticias/prass-iguala-evair-e-integra-top-50-dos-que-mais-jogaram-em-toda-historia-alviverde/"]] },
     [
-      xi("Titular", ["Abel Ferreira", "Bicampeão da Libertadores (2020 e 2021) e campeão brasileiro (2022 e 2023)."], "Gustavo Gómez", [
+      xi("Titular", ["Abel Ferreira", "Tricampeão da Libertadores (2020, 2021 e 2026), bicampeão brasileiro (2022 e 2023) e bicampeão da Copa do Brasil (2020 e 2026)."], "Gustavo Gómez", [
         ["Marcos", "533 jogos."], "Djalma Santos", "Luís Pereira", "Gustavo Gómez", "Roberto Carlos",
         "Dudu (volante)", ["Ademir da Guia", "155 gols; o maior ídolo do clube."], "Alex", "Edmundo", ["Evair", "Herói do título paulista de 1993."], "Dudu (atacante)"]),
       xi("Reserva", ["Luiz Felipe Scolari", "Campeão da Libertadores de 1999 e do Brasileiro de 2018."], "César Sampaio", [
