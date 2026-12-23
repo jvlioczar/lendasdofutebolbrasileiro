@@ -174,17 +174,36 @@
     nota: "O Titular parte do time 3º colocado no Brasileiro de 1985, a melhor campanha de um clube do interior do Sul.",
     fontes: [["Wikipédia: ídolos, títulos e campanha de 1985", WIKI + "Grêmio_Esportivo_Brasil"]] };
 
-  R["juventude"] = { status: "pesquisa",
-    outros: [["Emerson", "GOL"], ["Capone", "ZAG"], ["Flávio", "VOL"], ["Maurílio", "ATA"], ["Márcio Mixirica", "ATA"]],
-    outrosTec: [],
-    nota: "Campeão da Copa do Brasil de 1999. Os nomes listados vêm do relato da final; a escalação completa ainda não foi encontrada.",
-    fontes: [["Soccerway: o dia em que o Juventude conquistou a Copa do Brasil de 1999", "https://br.soccerway.com/noticias/futebol-copa-do-brasil-flashback-o-dia-em-que-o-juventude-frustrou-os-planos-do-bota-e-conquistou-a-copa-do-brasil/GzLFfk1S"]] };
+  R["juventude"] = { status: "revisao", fundacao: 1913,
+    capitao: "Flávio Campos", capitaoNota: "Capitão do Juventude no Campeonato Gaúcho invicto de 1998 e na Copa do Brasil de 1999.",
+    craques: [["Lauro", "Recordista de jogos pelo Juventude, com mais de 500. Campeão da Série B de 1994, do Gaúcho de 1998 e da Copa do Brasil de 1999."], ["Mário Martini", "Maior artilheiro da história do Juventude, com 217 gols."], ["Flávio Campos", "Capitão dos títulos de 1998 e 1999. Fez dois gols no 3 a 1 sobre o Internacional, na final do Gaúcho de 1998."]],
+    times: [
+      xi("Titular", ["Valmir Louruz", "Campeão da Copa do Brasil de 1999."], "Flávio Campos", [
+        ["Emerson", "Campeão da Copa do Brasil de 1999."], ["Itaqui", "Campeão da Série B de 1994."], ["Capone", "Cinco gols na Copa do Brasil de 1999."], ["Índio Alagoano", "Campeão em 1998 e 1999."], ["Dênis", "Campeão da Copa do Brasil de 1999."], ["Lauro", "Recordista de jogos pelo clube."], ["Flávio Campos", "Capitão em 1998 e 1999."], ["Alfredo Jaconi", "Dá nome ao estádio."], ["Mabília", "Campeão da Copa do Brasil de 1999."], ["Mário Martini", "Maior artilheiro do clube, 217 gols."], ["Lory Tonietto", "Artilheiro do Ca-Ju, 19 gols."]], "4-4-2"),
+      xi("Reserva", ["Lori Sandri", "Campeão gaúcho invicto em 1998."], "", [
+        ["Humberto", "Campeão gaúcho de 1998."], ["Marcos Teixeira", "Campeão da Copa do Brasil de 1999."], ["Picoli", "Campeão da Copa do Brasil de 1999."], ["Naldo", "Oito gols em 36 jogos."], ["Édson", "Campeão gaúcho de 1998."], ["Roberto", "Campeão da Copa do Brasil de 1999."], ["Galeano", "Gol do título da Série B de 1994."], ["Wallace", "Dois gols na Libertadores de 2000."], ["Renato Cajá", "Três gols no jogo do acesso de 2019."], ["Maurílio", "Campeão em 1998 e 1999."], ["Mário Maguila", "34 gols em 1994."]], "4-4-2"),
+      pend("Suplente 1"),
+      insuf("Suplente 2")
+    ],
+    outros: [["Márcio Mixirica", "ATA"], ["Sandro Sotilli", "ATA"], ["Everaldo", "LE"], ["Thiago Silva", "ZAG"], ["Dante", "ZAG"], ["Sandro Fonseca", "MEI"], ["Marcão", "VOL"], ["Borges Neto", "LD"], ["Rodrigo Gral", "ATA"]],
+    outrosTec: ["Heron Ferreira", "Ivo Wortmann"],
+    nota: "Campeão da Série B de 1994, do Gaúcho invicto de 1998 e da Copa do Brasil de 1999. Não achamos votação de torcida ou imprensa: a escolha parte de um onze publicado pelo Bola Clássica e das campanhas de 1994 a 1999.",
+    fontes: [["Soccerway: o dia em que o Juventude conquistou a Copa do Brasil de 1999", "https://br.soccerway.com/noticias/futebol-copa-do-brasil-flashback-o-dia-em-que-o-juventude-frustrou-os-planos-do-bota-e-conquistou-a-copa-do-brasil/GzLFfk1S"], ["Juventude de Todos os Tempos (Bola Clássica)", "https://bolaclassica.wordpress.com/2023/06/01/juventude-de-todos-os-tempos/"], ["Esquadrão Imortal: Juventude 1998-1999 (Imortais do Futebol)", "https://imortaisdofutebol.com/2019/06/18/esquadrao-imortal-juventude-1998-1999"], ["O que aconteceu com os campeões da Copa do Brasil de 1999 (Última Divisão)", "https://www.ultimadivisao.com.br/copa-do-brasil-o-que-aconteceu-com-os-campeoes-do-juventude-de-1999/"], ["História, ídolos e conquistas: os 100 anos do Juventude (Última Divisão)", "https://www.ultimadivisao.com.br/historia-idolos-e-conquistas-os-100-anos-do-juventude/"], ["Copa do Brasil 1999, fichas das finais (RSSSF)", "https://rsssf.org/tablesb/brazcup99.html"], ["Por onde anda Itaqui (Lance!)", "https://www.lance.com.br/lancepedia/por-onde-anda-itaqui-gremio-juventude.html"], ["Mário Maguila relembra gols pelo Juventude (Pioneiro)", "https://gauchazh.clicrbs.com.br/pioneiro/esportes/noticia/2013/06/mario-maguila-relembra-historias-e-gols-da-sua-passagem-pelo-juventude-4179556.html"], ["Juventude campeão da Série B de 1994 (O Curioso do Futebol)", "https://www.ocuriosodofutebol.com.br/2019/11/juventude-campeao-da-serie-b-de-1994-o.html"], ["Linha do Tempo (site do Juventude)", "https://www.juventude.com.br/linha-do-tempo"], ["Ca-Ju (Wikipédia)", "https://pt.wikipedia.org/wiki/Ca-Ju"]] };
 
-  R["caxias"] = { status: "pesquisa",
-    outros: [["Gilmar Dal Pozzo", "GOL"], ["Paulo Turra", "ZAG"]],
-    outrosTec: ["Tite"],
-    nota: "Campeão gaúcho de 2000 sobre o Grêmio de Ronaldinho, com Tite no comando. A escalação completa ainda não foi encontrada.",
-    fontes: [["Lance: Gilmar Dal Pozzo relembra o título de 2000 (arquivo)", "https://web.archive.org/web/20230412034433/https://www.lance.com.br/futebol-nacional/gilmar-dal-pozzo-relembra-historico-titulo-do-caxias-contra-gremio-de-ronaldinho-gaucho.html"]] };
+  R["caxias"] = { status: "revisao", fundacao: 1935,
+    capitao: "",
+    craques: [["Washington", "Formado no clube, onde se profissionalizou em 1993. Foi vice-artilheiro da Série C de 1995."], ["Gil Baiano", "Meia campeão gaúcho de 2000, abriu o placar no 3 a 0 da primeira final."], ["Gilmar Dal Pozzo", "Goleiro do título de 2000, não sofreu gol nas duas partidas da final."]],
+    times: [
+      xi("Titular", ["Tite", "Campeão gaúcho de 2000."], "", [
+        ["Gilmar Dal Pozzo", "Campeão gaúcho de 2000, sem sofrer gol na final."], ["Jairo Santos", "Campeão gaúcho de 2000."], ["Émerson", "Campeão gaúcho de 2000."], ["Paulo Turra", "Campeão gaúcho de 2000, depois foi para o Palmeiras."], ["Sandro Neves", "Campeão gaúcho de 2000."], ["Ivair", "Campeão gaúcho de 2000, fez gol na primeira final."], ["Titi", "Campeão gaúcho de 2000."], ["Gil Baiano", "Campeão gaúcho de 2000, fez gol na primeira final."], ["Márcio Hahn", "Campeão gaúcho de 2000, fez gol na primeira final."], ["Washington", "Formado no clube, 11 gols na Série C de 1998."], ["Adão", "Campeão gaúcho de 2000."]], "4-4-2"),
+      pend("Reserva"),
+      pend("Suplente 1"),
+      insuf("Suplente 2")
+    ],
+    outros: [["Bagatini", "GOL"], ["Felipão", "ZAG"], ["Jajá", "PD"], ["Maurício", "MEI"]],
+    outrosTec: [],
+    nota: "O maior título é o Gauchão de 2000, vencido sobre o Grêmio com Tite no banco. A seleção parte do time daquela final e recebe Washington, centroavante formado no clube.",
+    fontes: [["Lance: Gilmar Dal Pozzo relembra o título de 2000 (arquivo)", "https://web.archive.org/web/20230412034433/https://www.lance.com.br/futebol-nacional/gilmar-dal-pozzo-relembra-historico-titulo-do-caxias-contra-gremio-de-ronaldinho-gaucho.html"], ["Caxias tenta repetir feito do time de Tite que bateu o Grêmio de Ronaldinho", "https://www.jornaldocomercio.com/esportes/2020/08/753759-caxias-tenta-repetir-feito-do-time-de-tite-que-bateu-o-gremio-de-ronaldinho.html"], ["Campeonato Gaúcho de 2000", "https://pt.wikipedia.org/wiki/Campeonato_Gaúcho_de_Futebol_de_2000_-_Série_A"], ["Sociedade Esportiva e Recreativa Caxias do Sul", "https://pt.wikipedia.org/wiki/Sociedade_Esportiva_e_Recreativa_Caxias_do_Sul"], ["Washington Stecanela Cerqueira", "https://pt.wikipedia.org/wiki/Washington_Stecanela_Cerqueira"], ["S.E.R. Caxias, Guia de Caxias do Sul", "https://www.guiadecaxiasdosul.com/empresa/outros-atrativos-urbano/s-e-r-caxias-2621"], ["Bagatini, o goleiro de 1001 utilidades", "https://tardesdepacaembu.wordpress.com/2020/03/28/bagatini-o-goleiro-de-1001-utilidades/"]] };
 
   /* ---------------- Santa Catarina ---------------- */
   R["criciuma"] = { status: "revisao", fundacao: 1947,
@@ -239,11 +258,21 @@
     nota: "O Titular é a seleção histórica do clube, escolhida por torcedores e jornalistas em 1998; as posições seguem a ordem clássica da lista (goleiro, zagueiros, linha média e ataque).",
     fontes: [["Wikipédia: seleção histórica, títulos e escalações dos times campeões", WIKI + "Avaí_Futebol_Clube"]] };
 
-  R["joinville"] = { status: "pesquisa",
-    outros: [["Ivan", "GOL"], ["Marcão", "GOL"], ["Nardela", "MEI"], ["Lima", "ATA"], ["Osni Fontan", "ATA"]],
-    outrosTec: ["Arturzinho", "Hemerson Maria"],
-    nota: "Octacampeão catarinense (1978 a 1985), campeão da Série C de 2011 e da Série B de 2014. Lima é o maior artilheiro (140 gols) e Nardela, o recordista de jogos (680).",
-    fontes: [["Wikipédia: ídolos, artilheiros e títulos", WIKI + "Joinville_Esporte_Clube"]] };
+  R["joinville"] = { status: "revisao", fundacao: 1976,
+    capitao: "Nardela", capitaoNota: "Capitão do time octacampeão catarinense em 1985.",
+    craques: [["Nardela", "680 jogos e 130 gols, capitão do time do octacampeonato."], ["Lima", "Maior artilheiro da história do clube, com 140 gols, e campeão da Série C de 2011."], ["Ivan", "Goleiro campeão da Série C de 2011 e da Série B de 2014."]],
+    times: [
+      xi("Titular", ["Hemerson Maria", "Campeão da Série B de 2014 e técnico com mais jogos no clube."], "Nardela", [
+        ["Ivan", "Campeão da Série C de 2011 e da Série B de 2014."], ["Alfinete", "Octacampeão catarinense em 1985."], ["Leandro", "Octacampeão catarinense em 1985."], ["Léo", "Octacampeão catarinense em 1985."], ["Jacenir", "Octacampeão catarinense em 1985."], ["Ricardo", "Octacampeão catarinense em 1985."], ["Nardela", "680 jogos e 130 gols pelo clube."], ["João Carlos Maringá", "Fez gol na final do Catarinense de 1985."], ["Geraldo Pereira", "Octacampeão em 1985, deu o passe para o segundo gol da final."], ["Lima", "Maior artilheiro do clube, com 140 gols."], ["Paulo Egídio", "Fez gol na final do Catarinense de 1985."]], "4-3-3"),
+      xi("Reserva", ["João Francisco", "Campeão catarinense de 1985, no título do octa."], "Osni Fontan", [
+        ["Marcão", "Goleiro do clube de 1999 a 2005."], ["Edson Ratinho", "Campeão da Série B de 2014."], ["Vagner Bacharel", "Tricampeão catarinense de 1978 a 1980."], ["Bruno Aguiar", "Campeão da Série B de 2014."], ["Rogério", "Campeão da Série B de 2014."], ["Naldo", "Campeão da Série B de 2014."], ["Anselmo", "Campeão da Série B de 2014."], ["Marcelo Costa", "Campeão da Série B de 2014."], ["Osni Fontan", "Primeiro capitão e primeiro camisa 10 do clube."], ["Zé Carlos Paulista", "84 gols em três anos, tricampeão de 1980 a 1982."], ["Edigar Junio", "Campeão da Série B de 2014."]], "4-4-2"),
+      pend("Suplente 1"),
+      insuf("Suplente 2")
+    ],
+    outros: [["Walter", "GOL"], ["Guti", "ZAG"], ["Everton", "MEI"], ["Wagner", "ATA"], ["Fernando Viana", "ATA"], ["Jael", "ATA"]],
+    outrosTec: ["Alcino Simas", "Arturzinho"],
+    nota: "Octacampeão catarinense de 1978 a 1985, campeão da Série C de 2011 e da Série B de 2014. A seleção junta o time do octa aos nomes dos dois títulos nacionais e aos maiores artilheiros.",
+    fontes: [["Wikipédia: ídolos, artilheiros e títulos", WIKI + "Joinville_Esporte_Clube"], ["Joinville Esporte Clube", "https://pt.wikipedia.org/wiki/Joinville_Esporte_Clube"], ["JEC 40 anos: o orgulho de torcer para o único time octacampeão em Santa Catarina", "https://ndmais.com.br/esportes/jec-40-anos-o-orgulho-de-torcer-para-o-unico-time-octacampeao-em-santa-catarina/"], ["30 anos do Octa: o histórico 2 a 0 de 1985", "https://ndmais.com.br/esportes/o-historico-2-a-0-de-1985/"], ["Invasão também aconteceu no Octa em 1985", "https://esportejoinville.com.br/torcida-do-joinville-esgota-carga-de-ingressos-para-jogo-contra-o-barra-invasao-tambem-aconteceu-no-octa-em-1985/"], ["JEC 40 anos: Nardela, o eterno ídolo de uma geração avassaladora", "https://ndmais.com.br/futebol/jec-40-anos-nardela-o-eterno-idolo-de-uma-geracao-avassaladora/"], ["Como estão os campeões pelo Joinville da Série B 2014", "https://www.nsctotal.com.br/esportes/como-estao-os-campeoes-pelo-joinville-da-serie-b-2014"], ["Joinville perde para Oeste, mas é campeão da Série B", "https://atarde.com.br/esportes/joinville-perde-para-oeste-mas-e-campeao-da-serie-b-653250"], ["Zé Carlos Paulista e Marcão são homenageados pelo Conselho Deliberativo do JEC", "https://esportejoinville.com.br/ze-carlos-paulista-e-marcao-sao-homenageados-pelo-conselho-deliberativo-do-jec/"], ["Santa Catarina em Pauta, sobre o volante Ricardo", "https://www.santacatarinaempauta.com.br/2025/04/10/mais-um-acidente-com-explosao-em-sc/"], ["Vágner Bacharel", "https://pt.wikipedia.org/wiki/Vágner_Bacharel"]] };
 
   /* ---------------- Paraná ---------------- */
   R["athletico-pr"] = { status: "revisao", fundacao: 1924,
@@ -292,11 +321,22 @@
     outrosTec: ["Floreal Garro", "Varlei de Carvalho", "Claudio Tencati"],
     fontes: [["Wikipédia: jogadores históricos, técnicos, títulos e escalação da final da Série B de 1980", WIKI + "Londrina_Esporte_Clube"]] };
 
-  R["parana"] = { status: "pesquisa",
-    outros: [["Saulo", "ATA"]],
-    outrosTec: ["Rubens Minelli"],
+  R["parana"] = { status: "revisao", fundacao: 1989,
+    capitao: "",
+    craques: [["Saulo", "Maior artilheiro do clube, com 104 gols, e primeiro no ranking dos 30 anos feito por jornalistas."], ["Adoílson", "Segundo no ranking dos 30 anos, com 241 jogos e 78 gols."], ["Régis", "Goleiro escolhido pela torcida na seleção dos 30 anos, com 317 jogos."]],
+    times: [
+      xi("Titular", ["Caio Júnior", "Eleito pela torcida; levou o clube à Libertadores em 2006."], "", [
+        ["Régis", "317 jogos, de 1993 a 1999."], ["Gil Baiano", "Três passagens entre 1995 e 2000."], ["Edinho Baiano", "Campeão estadual de 1994 a 1997."], ["Ageu", "Cerca de 346 jogos pelo clube."], ["Ednelson", "Gol do título paranaense de 1991."], ["Hélcio", "326 jogos."], ["João Antônio", "Titular na final da Série B de 1992."], ["Adoílson", "241 jogos e 78 gols."], ["Ricardinho", "Campeão em 1996 e 1997."], ["Maurílio", "Campeão da Série B de 1992."], ["Saulo", "104 gols, recorde do clube."]], "4-4-2"),
+      xi("Reserva", ["Otacílio Gonçalves", "Campeão da Série B de 1992 e paranaense de 1995."], "Beto", [
+        ["Marcos", "Recordista de jogos, com mais de 360."], ["Balu", "Campeão da Série B de 1992."], ["Hílton", "Campeão do Módulo Amarelo de 2000."], ["Gralak", "Titular na final da Série B de 1992."], ["Eltinho", "Revelado no clube, campeão paranaense de 2006."], ["Beto", "Capitão no título paranaense de 2006."], ["Pierre", "Titular na campanha de 2006."], ["Lúcio Flávio", "306 jogos."], ["Serginho Prestes", "Campeão da Série B de 1992."], ["Renaldo", "30 gols no Brasileirão de 2003."], ["Caio Júnior", "Dois gols na final paranaense de 1997."]], "4-4-2"),
+      xi("Suplente 1", ["Rubens Minelli", "Campeão paranaense de 1997."], "", [
+        ["Flávio", "Goleiro do título paranaense de 2006."], ["Denílson", "Gol do título paranaense de 1995."], ["Marcão", "No clube de 1993 a 1997."], ["Nem", "Campeão do Módulo Amarelo de 2000."], ["Edinho", "Premiado no Paranaense de 2006."], ["Paulo Miranda", "Destaque em 1996."], ["Fernando Miguel", "Revelado no clube, campeão em 2000."], ["Thiago Neves", "Destaque em 2005."], ["Tadeu", "Camisa 10 no título de 1993."], ["Leonardo", "Premiado no Paranaense de 2006."], ["Carlinhos Sabiá", "Campeão paranaense de 1991."]], "4-4-2"),
+      insuf("Suplente 2")
+    ],
+    outros: [["Vágner Bacharel", "ZAG"], ["Emerson", "ZAG"], ["Tcheco", "MEI"], ["Giuliano", "MEI"], ["Maicosuel", "MEI"], ["Sérgio Luiz", "PD"], ["Washington", "ATA"]],
+    outrosTec: ["Geninho", "Luiz Carlos Barbieri"],
     nota: "Campeão da Série B de 1992 e pentacampeão paranaense (1993 a 1997, o último com Rubens Minelli). Saulo é o maior artilheiro da história do clube.",
-    fontes: [["Wikipédia: títulos e história", WIKI + "Paraná_Clube"]] };
+    fontes: [["Wikipédia: títulos e história", WIKI + "Paraná_Clube"], ["Paraná Clube: seleção dos 30 anos (Tribuna do Paraná)", "https://www.tribunapr.com.br/esportes/parana-jantar-de-30-anos/"], ["Craques históricos e nostalgia no jantar de 30 anos do Paraná (Gazeta do Povo)", "https://www.gazetadopovo.com.br/esportes/parana-clube/craques-historicos-nostalgia-jantar-de-aniversario-de-30-anos-do-parana/"], ["Paraná Clube 30 anos: os maiores jogadores, parte 1 (Tribuna do Paraná)", "https://www.tribunapr.com.br/esportes/paranaclube/parana-clube-30-anos-jogadores-historia-parte-1/"], ["Paraná Clube 30 anos: os maiores jogadores, parte 2 (Tribuna do Paraná)", "https://www.tribunapr.com.br/esportes/paranaclube/parana-clube-30-anos-jogadores-historia-parte-2/"], ["Paraná Clube 30 anos: os maiores jogadores, parte 3 (Tribuna do Paraná)", "https://www.tribunapr.com.br/esportes/paranaclube/parana-clube-30-anos-jogadores-historia-parte-3lube-30-anos-os-maiores-jogadores-da-historia-parte-3/"], ["Paraná Clube 30 anos: os maiores jogadores, parte 4 (Tribuna do Paraná)", "https://www.tribunapr.com.br/esportes/paranaclube/parana-clube-30-anos-jogadores-historia-parte-4/"], ["Jogadores com mais partidas pelo Paraná (UmDois Esportes)", "https://www.umdoisesportes.com.br/parana-clube/parana-clube-jogadores-com-mais-partidas-pelo-tricolor/"], ["33 anos do título da Série B (UmDois Esportes)", "https://www.umdoisesportes.com.br/parana-clube/parana-clube-33-anos-titulo-serie-b/"], ["20 anos do título paranaense de 2006 (UmDois Esportes)", "https://www.umdoisesportes.com.br/parana-clube/parana-clube-20-anos-titulo-paranaense-2006/"], ["Campeão brasileiro de 2000 (História Paranista)", "http://historiaparanista.blogspot.com/2009/04/campeao-brasileiro-2000.html"], ["Chuteira de Ouro 2006 (Tribuna do Paraná)", "https://www.tribunapr.com.br/esportes/parana-clube-leva-maioria-dos-premios-na-chuteira-de-ouro-2006/amp/"], ["Paraná Clube (Wikipédia)", "https://pt.wikipedia.org/wiki/Paran%C3%A1_Clube"], ["Renaldo, 30 gols no Brasileirão de 2003 (Tribuna do Paraná)", "https://www.tribunapr.com.br/arquivo/lendas-vivas/renaldo-foi-um-atacante-que-rodou-o-mundo-jogando-bola/"]] };
 
 
   /* ---------------- Bahia ---------------- */
@@ -356,11 +396,21 @@
     nota: "Campeão da Série C de 2013 e da Copa do Nordeste de 2016. O Titular é o time do Supercampeonato pernambucano de 1957; os ídolos posteriores estão em outros nomes enquanto as escalações de 1975 e 2016 não são encontradas.",
     fontes: [["Wikipédia: história, títulos e escalações", WIKI + "Santa_Cruz_Futebol_Clube"]] };
 
-  R["nautico"] = { status: "pesquisa",
-    outros: [["Bita", "ATA"], ["Fernando Carvalheira", "ATA"], ["Baiano", "ATA"], ["Ivson de Freitas", "ATA"], ["Jorge Mendonça", "ATA"]],
+  R["nautico"] = { status: "revisao", fundacao: 1901,
+    capitao: "Ivan Brondi", capitaoNota: "Capitão do hexacampeonato pernambucano de 1963 a 1968. Jogou 126 das 140 partidas da campanha.",
+    craques: [["Bita", "Maior artilheiro da história do Náutico. Marcou quatro gols no 5 a 3 sobre o Santos de Pelé, em 1966."], ["Kuki", "Jogador que mais vestiu a camisa do Náutico, segundo a página do clube, com 387 jogos e 184 gols."], ["Bizu", "Fez 114 gols em 179 jogos, ganhou a Bola de Prata em 1989 e foi artilheiro da Copa do Brasil de 1990."]],
+    times: [
+      xi("Titular", ["Duque", "Campeão pernambucano em 1964, 1966, 1967 e 1968 e vice da Taça Brasil de 1967."], "Ivan Brondi", [
+        ["Lula Monstrinho", "369 jogos, goleiro do hexa."], ["Gena", "Campeão nos seis anos do hexa."], ["Beliato", "Campeão pernambucano de 1974."], ["Sidcley", "Campeão pernambucano de 1974."], ["Clóvis", "Lateral-esquerdo do hexa."], ["Salomão", "125 jogos."], ["Ivan Brondi", "Capitão do hexa."], ["Nado", "Pré-convocado para a Copa de 1966."], ["Bita", "Maior artilheiro do clube."], ["Bizu", "114 gols em 179 jogos."], ["Kuki", "387 jogos e 184 gols."]], "4-2-4"),
+      xi("Reserva", ["Orlando Fantoni", "Técnico do título pernambucano de 1974."], "", [
+        ["Neneca", "1.636 minutos sem levar gol em 1974."], ["Borges", "Campeão pernambucano de 1974."], ["Mauro Calixto", "Tetracampeão de 1965 a 1968."], ["Fraga", "Dupla de Mauro no hexa."], ["Marinho Chagas", "No clube em 1971 e 1972."], ["Lourival", "385 jogos."], ["Vasconcelos", "Campeão pernambucano de 1974."], ["Jorge Mendonça", "95 gols entre 1973 e 1976."], ["Miruca", "Vice da Taça Brasil de 1967."], ["Baiano", "181 gols em 305 jogos."], ["Lala", "357 jogos, ponta do hexa."]], "4-3-3"),
+      pend("Suplente 1"),
+      insuf("Suplente 2")
+    ],
+    outros: [["Fernando Carvalheira", "ATA"], ["Nino", "ATA"], ["Ivson de Freitas", "ATA"], ["Alberto Acosta", "ATA"], ["Derley", "VOL"], ["Ronaldo Alves", "ZAG"], ["Dedeu", "ATA"], ["Lúcio Surubim", "ZAG"]],
     outrosTec: ["Gentil Cardoso", "Palmeira", "Muricy Ramalho", "Zé Teodoro", "Roberto Fernandes"],
-    nota: "Hexacampeão pernambucano (1963 a 1968) e vice da Taça Brasil de 1967. Bita é o maior artilheiro (221 gols em 319 jogos).",
-    fontes: [["Wikipédia: artilheiros, títulos e técnicos", WIKI + "Clube_Náutico_Capibaribe"]] };
+    nota: "Hexacampeão pernambucano (1963 a 1968) e vice da Taça Brasil de 1967. Bita é o maior artilheiro: 221 ou 223 gols, conforme a fonte. O Titular é a Seleção Alvirrubra escolhida em voto popular.",
+    fontes: [["Wikipédia: artilheiros, títulos e técnicos", WIKI + "Clube_Náutico_Capibaribe"], ["Morre Beliato, ex-zagueiro do Náutico (Folha de Pernambuco)", "https://www.folhape.com.br/esportes/morre-beliato-ex-zagueiro-do-nautico/385012/"], ["Hexa do Náutico: curiosidades da conquista (Folha de Pernambuco)", "https://www.folhape.com.br/esportes/hexa-do-nautico-curiosidades-da-conquista/75540/"], ["O Supertime do Náutico da Década de 60 (Campeões do Futebol)", "https://www.campeoesdofutebol.com.br/nautico_supertime_decada_60.html"], ["Náutico, recordes (NáuticoNET)", "https://portal.nauticonet.com.br/nautico/"], ["Top 10: os maiores jogadores da história do Náutico (Futebol na Veia)", "https://www.futebolnaveia.com.br/top-10-os-maiores-jogadores-da-historia-do-nautico/"], ["Campeonato Pernambucano 1974 (Blog do Marcão)", "https://brfut.blogspot.com/2010/03/campeonato-pernambucano-1974-terceiro-e.html"], ["Memória esportiva: final de 1974", "https://www.blogdelenivaldoaragao.com.br/2025/11/memoria-esportiva_19.html"], ["Ainda pintando o sete (Diário do Nordeste)", "https://diariodonordeste.verdesmares.com.br/jogada/ainda-pintando-o-sete-1.687486"], ["Náutico de Todos os Tempos (Bola Clássica)", "https://bolaclassica.wordpress.com/2022/07/31/nautico-de-todos-os-tempos/"], ["Clube Náutico Capibaribe (Wikipédia)", "https://pt.wikipedia.org/wiki/Clube_Náutico_Capibaribe"], ["Taça Brasil de 1967 (Wikipédia)", "https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_1967_(Taça_Brasil)"]] };
 
   /* ---------------- Ceará ---------------- */
   R["fortaleza"] = { status: "revisao", fundacao: 1918,
@@ -375,11 +425,22 @@
     outrosTec: [],
     fontes: [["Wikipédia (inglês): escalação da final da Copa Sul-Americana de 2023", "https://en.wikipedia.org/wiki/2023_Copa_Sudamericana_final"]] };
 
-  R["ceara"] = { status: "pesquisa",
-    outros: [["Diego", "GOL"], ["Walter Barroso", "MEI"], ["Iarley", "MEI"], ["Vina", "MEI"], ["Gildo", "ATA"], ["Rubens Feijão", "ATA"], ["Sérgio Alves", "ATA"]],
-    outrosTec: ["Janos Tratay"],
-    nota: "Tricampeão da Copa do Nordeste (2015, 2020 e 2023) e vice da Copa do Brasil de 1994. Gildo está entre os maiores ídolos do clube.",
-    fontes: [["Wikipédia: ídolos, títulos e técnicos", WIKI + "Ceará_Sporting_Club"]] };
+  R["ceara"] = { status: "revisao", fundacao: 1914,
+    capitao: "Alexandre Nepomuceno", capitaoNota: "Zagueiro e capitão do Ceará no título cearense de 1957 e no tricampeonato de 1961, 1962 e 1963. Fez 444 jogos pelo clube.",
+    craques: [["Gildo", "Maior artilheiro da história do Ceará, tricampeão cearense de 1961 a 1963 e campeão da Taça Norte-Nordeste de 1969."], ["Sérgio Alves", "Vice-campeão da Copa do Brasil de 1994 e artilheiro do Brasil em 2001, com 54 gols no ano."], ["Zé Eduardo", "Único nome unânime na eleição do Ceará de todos os tempos, em 2014. Ganhou seis títulos em nove anos de clube."]],
+    times: [
+      xi("Titular", ["Dimas Filgueiras", "Levou o Ceará ao vice da Copa do Brasil de 1994 e foi campeão cearense em 1996."], "Alexandre Nepomuceno", [
+        ["Aloísio Linhares", "Tricampeão cearense de 1961 a 1963."], ["William Pontes", "Tricampeão cearense de 1961 a 1963."], ["Mauro Calixto", "Tricampeão de 1961 a 1963."], ["Alexandre Nepomuceno", "444 jogos, cinco estaduais."], ["Carneiro", "Tricampeão cearense de 1961 a 1963."], ["Edmar", "590 jogos, recorde do clube."], ["Artur", "Eleito no meio-campo em 2014."], ["Zé Eduardo", "Unânime na eleição de 2014."], ["Sérgio Alves", "O Carrasco, terceiro maior artilheiro."], ["Gildo", "Maior artilheiro do clube."], ["Da Costa", "Eleito no ataque em 2014."]], "4-3-3"),
+      xi("Reserva", ["Janos Tatray", "Técnico húngaro, campeão cearense em 1961 e 1962. Trouxe Gildo para o clube."], "Lula Pereira", [
+        ["Éverson", "Goleiro da seleção da década de 2010."], ["Samuel Xavier", "Seleção da década de 2010."], ["Lula Pereira", "235 jogos, quatro estaduais."], ["Luiz Otávio", "Seleção da década de 2010."], ["Carlindo", "Entre os dez com mais jogos."], ["João Marcos", "376 jogos entre 2009 e 2017."], ["Ricardinho", "Mais de 300 jogos e sete títulos."], ["Vina", "No clube de 2020 a 2023, de volta em 2025."], ["Mota", "89 gols em quatro passagens."], ["Magno Alves", "103 gols em 224 jogos."], ["Mitotônio", "151 gols em 221 jogos."]], "4-3-3"),
+      xi("Suplente 1", ["Marcelo Chamusca", "Eleito técnico da seleção da década 2010-2019 do Ceará pelo O POVO."], "", [
+        ["Chico", "Goleiro do vice da Copa do Brasil de 1994."], ["Arlindo Maracanã", "Lateral-direito de várias passagens pelo clube."], ["Airton", "Vice da Copa do Brasil de 1994."], ["Fabrício", "Seleção da década de 2010."], ["Vicente", "Mais de 120 jogos."], ["Michel", "Quase 300 jogos pelo clube."], ["Richardson", "Seleção da década de 2010."], ["Ivanildo", "Vice da Copa do Brasil de 1994."], ["Iarley", "Destaque do time de 2001."], ["Arthur Cabral", "24 gols em 2018."], ["Antonino", "Artilheiro do Cearense de 1951."]], "4-4-2"),
+      insuf("Suplente 2")
+    ],
+    outros: [["Diego", "GOL"], ["Walter Barroso", "MEI"], ["Rubens Feijão", "ATA"], ["Pipiu", "ATA"]],
+    outrosTec: ["Lisca", "Caiçara"],
+    nota: "Tricampeão da Copa do Nordeste (2015, 2020 e 2023) e vice da Copa do Brasil de 1994. O Titular é o time eleito em 2014 na enquete do Diário do Nordeste.",
+    fontes: [["Wikipédia: ídolos, títulos e técnicos", WIKI + "Ceará_Sporting_Club"], ["O Ceará de todos os tempos (Diário do Nordeste, 2014)", "https://diariodonordeste.verdesmares.com.br/jogada/o-ceara-de-todos-os-tempos-1.1027663"], ["Os maiores ídolos e artilheiros (Ceará Sporting Club, fascículo 6)", "https://nacaocervejeira.com.br/ebook-revista/clubes/ceara/fasciculo06.pdf"], ["Seleção da década do Ceará, 2010 a 2019 (O POVO)", "https://www.opovo.com.br/esportes/futebol/times/ceara/2019/12/26/confira-a-selecao-da-decada-do-ceara--de-2010-ate-2019--eleita-por-o-povo-e-pela-torcida.html"], ["Ceará de Todos os Tempos (Bola Clássica)", "https://bolaclassica.wordpress.com/2022/07/23/ceara-de-todos-os-tempos/"], ["8 maiores artilheiros da história do Ceará (Verminosos por Futebol)", "https://www.verminososporfutebol.com.br/8-maiores-artilheiros-da-historia-do-ceara/"], ["Há 15 anos o Ceará fazia história na Copa do Brasil (Diário do Nordeste)", "https://diariodonordeste.verdesmares.com.br/jogada/ha-15-anos-o-ceara-fazia-historia-na-copa-do-brasil-1.341538"], ["Ainda pintando o sete (Diário do Nordeste)", "https://diariodonordeste.verdesmares.com.br/jogada/ainda-pintando-o-sete-1.687486"], ["Ceará Sporting Club (Wikipédia)", "https://pt.wikipedia.org/wiki/Ceará_Sporting_Club"]] };
 
   /* ---------------- Alagoas e Rio Grande do Norte ---------------- */
   R["csa"] = { status: "revisao", fundacao: 1913,
@@ -453,15 +514,36 @@
     nota: "O Titular reúne os ídolos que o clube lista por posição; como a lista não tem laterais, o time joga num 3-4-3. Não há ídolos suficientes para os outros times.",
     fontes: [["Wikipédia: ídolos por posição, artilheiros e títulos", WIKI + "Associação_Desportiva_Confiança"]] };
 
-  R["treze"] = { status: "pesquisa",
-    outros: [], outrosTec: [],
-    nota: "17 vezes campeão paraibano, incluindo o título invicto de 1966. A pesquisa não encontrou ídolos com posições nem escalações dos títulos.",
-    fontes: [["Wikipédia: títulos e história", WIKI + "Treze_Futebol_Clube"]] };
+  R["treze"] = { status: "revisao", fundacao: 1925,
+    capitao: "",
+    craques: [["Adelino", "O Leão do Galo, maior ídolo da torcida segundo o clube, com 151 gols em jogos oficiais."], ["Mário Buchudo", "Maior artilheiro da história do Treze, com 178 gols."], ["Harry Carey", "Goleiro dos anos 1950, o mais citado pelos torcedores antigos ouvidos pelo Museu Virtual do Esporte."]],
+    times: [
+      xi("Titular", ["Erandir Montenegro", "Campeão paraibano de 1989."], "", [
+        ["Harry Carey", "Goleiro do time dos anos 1950."], ["Santana", "Lateral-direito do time de 1987."], ["Uray", "Campeão paraibano de 1950."], ["Hélio Carioca", "Destaque da defesa campeã de 1989."], ["Marco Antônio", "Lateral-esquerdo do time de 1987."], ["Germano", "Volante lembrado pelo toque refinado."], ["Roberto Nascimento", "Cabeça de área campeão de 1989."], ["Ruivo", "Meio-campo dos anos 1950."], ["Neto Surubim", "Gol do título de 1989."], ["Adelino", "151 gols em jogos oficiais."], ["Mário Buchudo", "178 gols, recorde do clube."]], "4-4-2"),
+      pend("Reserva"),
+      pend("Suplente 1"),
+      insuf("Suplente 2")
+    ],
+    outros: [["Jorge Hipólito", "GOL"], ["Rocha", "ATA"], ["Bola Sete", "MEI"], ["Dão", "ZAG"], ["Araújo", "ATA"], ["Rinaldo", "MEI"], ["Rodrigo Tabata", "MEI"], ["Julinho", "PE"]],
+    outrosTec: ["Maurício Simões", "Janos Tatray"],
+    nota: "Campeão paraibano 17 vezes, incluindo o título invicto de 1966, e participante da Série A de 1986. Sem votação publicada, a escolha usa os artilheiros, os ídolos citados por torcedores e os times de 1987 e 1989.",
+    fontes: [["Wikipédia: títulos e história", WIKI + "Treze_Futebol_Clube"], ["Treze FC: perguntas frequentes", "https://trezefc.com.br/perguntas-frequentes/"], ["Jornal da Paraíba: Adelino, o Leão do Galo", "https://jornaldaparaiba.com.br/esportes/craques-do-passado-adelino-o-leao-do-galo"], ["Museu Virtual do Esporte: os maiores ídolos do futebol de Campina Grande", "https://museudoesportedecampinagrande.blogspot.com/2014/01/os-maiores-idolos-do-futebol-de-campina.html"], ["Museu Virtual do Esporte: Uray", "https://museudoesportedecampinagrande.blogspot.com/2012/12/idolos-do-futebol-de-campina-grande-uray.html"], ["Retalhos Históricos: Treze campeão paraibano de 1989", "https://cgretalhos.blogspot.com/2010/06/lembrancas-esportivas-treze-campeao.html"], ["Retalhos Históricos: Treze e Botafogo", "https://cgretalhos.blogspot.com/2017/03/memoria-futebolistica-treze-e-botafogo.html"], ["Retalhos Históricos: Jorge Hipólito", "https://cgretalhos.blogspot.com/2014/03/homenagem-jorge-hipolito-goleiro-que.html"], ["Meu Time na Rede: Treze 2 x 1 Criciúma, 1987", "https://www.meutimenarede.com.br/partidas/1766/campeonato-brasileiro-serie-b/1987-09-27/treze-pb-2-x-1-criciuma"]] };
 
-  R["crb"] = { status: "pesquisa",
-    outros: [], outrosTec: [],
-    nota: "45 vezes campeão alagoano. A pesquisa ainda não encontrou ídolos com posições nem escalações dos títulos.",
-    fontes: [["Wikipédia: títulos", WIKI + "Clube_de_Regatas_Brasil"]] };
+  R["crb"] = { status: "revisao", fundacao: 1912,
+    capitao: "",
+    craques: [["Joãozinho Paulista", "Maior artilheiro da história do CRB e autor dos três gols na decisão de um dos turnos de 1976 contra o CSA."], ["Silva", "O Silva Cão, ponta-esquerda, marcou na vitória sobre o CSA que deu o tetracampeonato alagoano de 1979."], ["Roberval Davino", "Meia campeão alagoano em três décadas, depois escolhido pelo ge como melhor técnico do clube."]],
+    times: [
+      xi("Titular", ["Jorge Vasconcellos", "Oito estaduais entre 1964 e 1979."], "", [
+        ["César", "Seis estaduais entre 1972 e 1979."], ["Melo", "Da geração do tetra de 1979."], ["Miguel Rosas", "Defensor do CRB de 1943 a 1963."], ["Zé Luiz", "Zagueiro campeão de 1964."], ["Carlinhos Pontal", "Lateral do tetra de 1979."], ["Roberto Menezes", "Campeão em 1970, 1972 e 1973."], ["Roberval Davino", "Oito estaduais como jogador."], ["Jorge da Sorte", "Abriu o ataque do tetra de 1979."], ["Joãozinho Paulista", "Maior artilheiro do clube."], ["Zé Carlos", "Zé do Gol, 19 na Série B de 2015."], ["Silva", "Marcou na decisão de 1979."]], "4-2-4"),
+      xi("Reserva", ["Roberval Davino", "Melhor técnico do clube na escolha do ge em 2026."], "", [
+        ["Vermelho", "Goleiro da decisão de 1973."], ["Ademir", "Titular na decisão de 1973."], ["Major", "Titular na decisão de 1973."], ["Adevaldo", "Titular na decisão de 1973."], ["Eraldo", "Titular na decisão de 1973."], ["Paulo Nylon", "Volante do time dos anos 1960."], ["Capeta", "Meio-campo da decisão de 1973."], ["Dario Marsiglia", "Pingo de Ouro, bi em 1950 e 1951."], ["Mano", "Ponta do time de 1973."], ["Canhoto", "Artilheiro alagoano em 1963 e 1964."], ["Santa Rita", "Ponta-esquerda dos anos 1950."]], "4-3-3"),
+      pend("Suplente 1"),
+      insuf("Suplente 2")
+    ],
+    outros: [["Jadílson", "LE"], ["Wagner Diniz", "LD"], ["Júnior Amorim", "ATA"], ["Aloísio Chulapa", "ATA"], ["Pompéia", "GOL"], ["Naldo", "PD"], ["Wailton", "PE"]],
+    outrosTec: [],
+    nota: "Tetracampeão alagoano de 1976 a 1979 e campeão de todos os estaduais de 2022 a 2026. A escolha se apoia na lista de ídolos do clube, na seleção de revelados do ge e nas escalações das decisões de 1973 e 1979.",
+    fontes: [["Wikipédia: títulos", WIKI + "Clube_de_Regatas_Brasil"], ["Conheça os grandes ídolos do CRB", "https://web.archive.org/web/20250207115612/https://brasileiraoserieb.com.br/conheca-os-grandes-idolos-do-crb/"], ["ge: seleção histórica dos jogadores revelados pelo CRB", "https://ge.globo.com/al/arquivo/futebol/times/crb/noticia/2026/06/04/iria-longe-na-copa-selecao-historica-dos-jogadores-revelados-pelo-crb-tem-firmino-e-pepe.ghtml"], ["CRB: reencontro com ídolos do tetracampeonato de 1979", "https://crboficial.com.br/futebol/crb-promove-reencontro-emocionante-com-idolos-do-tetracampeonato-de-1979"], ["Museu dos Esportes: os craques", "https://museudosesportes.blogspot.com/2014/01/os-craques.html"], ["Museu dos Esportes: jogos inesquecíveis", "https://museudosesportes.blogspot.com/2018/10/jogos-inesqueciveis-do-nosso-futebol.html"], ["Museu dos Esportes: fotos de lances do futebol", "https://museudosesportes.blogspot.com/2017/03/fotos-de-lances-do-futebol.html"], ["Campeões do Futebol: história do CRB", "https://www.campeoesdofutebol.com.br/hist_crb.html"], ["JBT Notícias: jogo beneficente com Carlinhos Pontal", "https://www.jbtnoticias.com.br/p/de-acordo-com-o-sindicato-dos-atletas.html"]] };
 
 
   /* ---------------- Goiás e Distrito Federal ---------------- */
@@ -489,20 +571,53 @@
     nota: "Clube fundado em 2000: o Titular é o time vice-campeão da Copa do Brasil de 2002; não há ídolos suficientes para os outros times.",
     fontes: [["Wikipédia: escalações das finais da Copa do Brasil de 2002", WIKI + "Final_da_Copa_do_Brasil_de_Futebol_de_2002"]] };
 
-  R["gama"] = { status: "pesquisa",
-    outros: [], outrosTec: ["Vagner Benazzi", "Orlando Lelé", "Martim Francisco"],
-    nota: "Campeão da Série B de 1998, com Vagner Benazzi, e 13 vezes campeão brasiliense. A escalação do título nacional ainda não foi encontrada.",
-    fontes: [["Wikipédia: títulos e técnicos", WIKI + "Sociedade_Esportiva_do_Gama"]] };
+  R["gama"] = { status: "revisao", fundacao: 1975,
+    capitao: "Fantato", capitaoNota: "Capitão do Gama em 1981, ano do título do Torneio Centro-Oeste, do qual foi artilheiro com 7 gols.",
+    craques: [["Fantato", "Centroavante campeão de 1979, com 49 gols em 68 jogos oficiais pelo Gama."], ["Rodrigo Beckham", "Meia destacado no título da Série B de 1998 e escalado no time dos sonhos de Manoel Silva."], ["Romualdo", "Atacante formado no clube, peça da conquista da Série B de 1998, com 109 jogos no estadual."]],
+    times: [
+      xi("Titular", ["Vagner Benazzi", "Campeão da Série B de 1998."], "Fantato", [
+        ["Marcelo Cruz", "Campeão da Série B de 1998."], ["Paulo Henrique", "118 jogos no estadual pelo Gama."], ["Gerson", "Titular na final de 1998."], ["Nen", "Mais de 200 jogos pelo clube."], ["Rochinha", "Campeão da Série B de 1998."], ["Deda", "110 jogos no estadual pelo Gama."], ["Kabila", "Campeão da Série B de 1998."], ["Rodrigo Beckham", "Craque da campanha de 1998."], ["Lindomar", "Melhor do Brasiliense de 1999."], ["Fantato", "49 gols em 68 jogos oficiais."], ["Romualdo", "Formado no clube, campeão de 1998."]], "4-4-2"),
+      xi("Reserva", ["Martim Francisco", "Campeão brasiliense de 1979."], "", [
+        ["Rodolfo", "No time dos sonhos de Manoel Silva."], ["Carlão", "123 jogos no estadual pelo Gama."], ["Jairo", "Titular na final de 1998."], ["Zinha", "139 jogos no estadual pelo Gama."], ["Manoel Silva", "Lateral do Gama nos primeiros anos."], ["Santana", "Titular da equipe campeã de 1979."], ["Humberto", "Volante da Série B de 1998."], ["Rodriguinho", "Oitavo maior artilheiro do DF."], ["Manoel Ferreira", "Meio-campo campeão de 1979."], ["Dimba", "Artilheiro do Brasil em 2002."], ["Robertinho", "Atacante campeão de 1979."]], "4-4-2"),
+      pend("Suplente 1"),
+      insuf("Suplente 2")
+    ],
+    outros: [["Kidão", "ZAG"], ["Péricles", "MEI"], ["Roldão", "PD"], ["Lino", "ATA"], ["Hélio", "GOL"], ["Ésio", "VOL"], ["Nei Bala", "ATA"]],
+    outrosTec: ["Orlando Lelé", "Airton Nogueira"],
+    nota: "Campeão da Série B de 1998 e de 15 estaduais, o primeiro em 1979. A escolha cruza o time dos sonhos do ex-jogador Manoel Silva com os recordes de jogos e gols e com as equipes de 1979 e 1998.",
+    fontes: [["Wikipédia: títulos e técnicos", WIKI + "Sociedade_Esportiva_do_Gama"], ["Almanaque do Futebol Brasiliense: Dream Team do Gama", "https://historiafutebolbrasiliense.blogspot.com/2017/02/dream-team-gama.html"], ["Superesportes: 20 anos do título da Série B", "https://www.df.superesportes.com.br/app/noticias/futebol/futebol-candango/2018/12/20/noticia_futebol_candango,63501/20-anos-titulo-serie-b-gama.shtml"], ["Almanaque: os vinte jogadores que mais defenderam o Gama", "https://historiafutebolbrasiliense.blogspot.com/2025/02/top-20-os-vinte-jogadores-que-mais.html"], ["Almanaque: Fantato", "https://historiafutebolbrasiliense.blogspot.com/2024/03/craques-de-ontem-e-de-hoje-fantato.html"], ["Almanaque: Lindomar", "https://historiafutebolbrasiliense.blogspot.com/2020/05/aniversariante-do-dia-lindomar.html"], ["Almanaque: Romualdo", "https://historiafutebolbrasiliense.blogspot.com/2026/11/esquecidos-pelo-tempo-romualdo.html"], ["Almanaque: Paulo Henrique", "https://historiafutebolbrasiliense.blogspot.com/2026/07/ficha-tecnica-paulo-henrique.html"], ["Almanaque: Gerson", "https://historiafutebolbrasiliense.blogspot.com/2018/03/ficha-tecnica-gerson.html"], ["Almanaque: Nen", "https://historiafutebolbrasiliense.blogspot.com/2023/03/craques-de-ontem-e-de-hoje-nen.html"], ["Almanaque: Chaguinha", "https://historiafutebolbrasiliense.blogspot.com/2020/04/ficha-tecnica-chaguinha.html"], ["Almanaque: Zinha", "https://historiafutebolbrasiliense.blogspot.com/2023/01/ficha-tecnica-zinha.html"], ["Almanaque: Dimba", "https://historiafutebolbrasiliense.blogspot.com/2017/12/craques-de-ontem-e-de-hoje-dimba.html"], ["Almanaque: Rodriguinho", "https://historiafutebolbrasiliense.blogspot.com/2023/12/serie-os-dez-maiores-artilheiros-do_01209457836.html"], ["Almanaque: formação de 1979", "https://historiafutebolbrasiliense.blogspot.com/2023/02/formacoes-gama-1979.html"], ["Meu Time na Rede: Criciúma 1 x 1 Gama, 1998", "https://www.meutimenarede.com.br/partidas/997/campeonato-brasileiro-serie-b/1998-11-19/criciuma-1-x-1-gama-df"], ["Meu Time na Rede: Gama 1 x 2 Criciúma, 2002", "https://www.meutimenarede.com.br/partidas/740/copa-do-brasil/2002-02-20/gama-df-1-x-2-criciuma"]] };
 
-  R["vila-nova"] = { status: "pesquisa",
-    outros: [["Túlio Maravilha", "ATA"]], outrosTec: ["Márcio Fernandes", "Teodorico"],
-    nota: "Tricampeão da Série C (1996, 2015 e 2020). Túlio Maravilha é o maior artilheiro do clube, com 99 gols.",
-    fontes: [["Wikipédia: artilheiro, técnicos e títulos", WIKI + "Vila_Nova_Futebol_Clube"]] };
+  R["vila-nova"] = { status: "revisao", fundacao: 1943,
+    capitao: "Tim", capitaoNota: "Capitão no título goiano de 2005.",
+    craques: [["Guilherme", "Centroavante eleito o maior jogador do clube em 2013 e unanimidade entre os comentaristas da Sagres."], ["Zé Henrique", "Ponta-direita do tetracampeonato goiano e artilheiro do estadual em 1980 e 1984."], ["Túlio Maravilha", "99 gols pelo clube e artilheiro da Série C de 2007 e da Série B de 2008."]],
+    times: [
+      xi("Titular", ["Márcio Fernandes", "Campeão da Série C em 2015 e 2020."], "Tim", [
+        ["Serginho", "Goleiro do time de 1978 a 1980."], ["Zé Luís", "No clube entre 1969 e 1984."], ["Timoura", "Campeão goiano de 1978 a 1980 e em 1982."], ["Rafael Donato", "160 jogos e 17 gols."], ["Cândido", "138 jogos pelo clube."], ["Roberto Oliveira", "Seis títulos goianos."], ["Tim", "Goiano de 1995 e 2005, Série C de 1996."], ["Zé Henrique", "Artilheiro do Goiano em 1980 e 1984."], ["Guilherme", "Eleito o maior jogador do clube em 2013."], ["Túlio Maravilha", "99 gols pelo clube."], ["Paulinho", "No clube de 1978 a 1983."]], "4-2-4"),
+      xi("Reserva", ["Roberval Davino", "Campeão invicto da Série C de 1996."], "", [
+        ["Humberto", "Campeão da Série C de 1996."], ["Triel", "No clube de 1979 a 1981."], ["Wladimir", "Campeão da Série C de 1996."], ["Higo", "No clube de 2002 a 2009."], ["Willian Formiga", "Série C de 2020 e acesso de 2026."], ["Heleno", "Titular na final goiana de 2005."], ["João Vieira", "98 jogos de liga e 15 gols."], ["Alan Mineiro", "45 gols; marcou na final da Série C de 2020."], ["Danival", "No clube em 1979-80 e 1984."], ["Wando", "190 jogos e 30 gols."], ["Roni", "Campeão da Série C de 1996."]], "4-4-2"),
+      pend("Suplente 1"),
+      insuf("Suplente 2")
+    ],
+    outros: [["Georgemy", "GOL"], ["Jorge Vitório", "GOL"], ["Marquinhos Paraná", "LD"], ["Jorge Fernandes", "ZAG"], ["Luciano", "LE"], ["Sabino", "MEI"], ["Fernandinho", "PD"], ["Bé", "ATA"], ["Silvinho", "ATA"]],
+    outrosTec: ["Guto Ferreira", "Vail Mota", "Teodorico"],
+    nota: "Tricampeão da Série C (1996, 2015 e 2020) e promovido à Série A pela primeira vez em 2026. Túlio Maravilha é o maior artilheiro do clube, com 99 gols.",
+    fontes: [["Wikipédia: artilheiro, técnicos e títulos", WIKI + "Vila_Nova_Futebol_Clube"], ["Qual o maior ídolo do Vila Nova? (Sagres)", "https://sagresonline.com.br/qual-o-maior-idolo-do-vila-nova-heroi-colorado-e-unanimidade-entre-comentaristas-da-sagres/"], ["Top 5 ídolos do Vila Nova (Futebol na Veia)", "https://www.futebolnaveia.com.br/top-5-idolos-do-futebol-vila-nova-go/"], ["Relembre o título de 1996 (Sagres)", "https://sagresonline.com.br/relembre-o-titulo-conquistado-pelo-vila-nova-em-1996/"], ["Vila Nova campeão da Série C de 2020 (FGF)", "https://www.fgf.esp.br/pt/noticias/view.php?q=22591"], ["Temporada 2026 do Vila Nova (Wikipédia em inglês)", "https://en.wikipedia.org/wiki/2026_Vila_Nova_Futebol_Clube_season"], ["Futebol de Goyaz, fichas de jogadores e partidas", "https://futeboldegoyaz.com.br/"], ["Tim, capitão do título goiano de 2005 (Mais Goiás)", "https://www.maisgoias.com.br/esportes/futebol/futebol-goiano/vila-nova/comparado-a-idolo-do-vila-joao-vieira-sonha-com-acesso-e-elege-melhor-jogo-pelo-tigrao/"]] };
 
-  R["atletico-go"] = { status: "pesquisa",
-    outros: [["Baltazar", "ATA"], ["Tarzan", "ATA"], ["Dadi", "ATA"], ["Luiz Fernando", "ATA"]], outrosTec: [],
+  R["atletico-go"] = { status: "revisao", fundacao: 1937,
+    capitao: "Márcio", capitaoNota: "Goleiro e capitão por mais de nove anos, com 532 jogos e 37 gols.",
+    craques: [["Márcio", "Goleiro citado pelos seis comentaristas na lista da Sagres; 532 jogos e 37 gols."], ["Baltazar", "Fez 31 gols no Goiano de 1978, recorde do campeonato segundo o clube."], ["Robston", "Volante campeão da Série C de 2008 e melhor jogador do Goiano de 2010."]],
+    times: [
+      xi("Titular", ["Marcelo Cabo", "Campeão da Série B de 2016."], "Márcio", [
+        ["Márcio", "532 jogos e 37 gols."], ["Rafael Cruz", "Campeão da Série C de 2008."], ["Gilson", "Campeão da Série C de 2008."], ["Jairo", "Campeão da Série C de 2008."], ["Chiquinho", "Campeão da Série C de 2008."], ["Robston", "Melhor jogador do Goiano de 2010."], ["Pituca", "Goiano de 2007, 2010 e 2011."], ["Lindomar", "Campeão da Série C em 1990 e 2008."], ["Anaílson", "Campeão da Série C de 2008."], ["Baltazar", "31 gols no Goiano de 1978."], ["Valdeir", "Campeão goiano em 1985 e 1988."]], "4-4-2"),
+      xi("Reserva", ["Mauro Fernandes", "Técnico durante a Série C de 2008."], "", [
+        ["Maurício Kozlinski", "Destaque do acesso de 2019."], ["Dudu", "139 jogos entre 2020 e 2022."], ["Gilvan", "129 jogos de liga e 8 gols."], ["Lino", "Campeão da Série B de 2016."], ["Thiago Feltri", "78 jogos de liga em duas passagens."], ["Marlon Freitas", "163 jogos entre 2020 e 2022."], ["Agenor", "Campeão goiano de 2011."], ["Jorginho", "329 jogos, segundo em partidas."], ["Elias", "12 gols no Brasileirão de 2010."], ["Marcão", "25 gols na Série C de 2008."], ["Luiz Fernando", "Artilheiro do Goiano em 2023 e 2024."]], "4-4-2"),
+      pend("Suplente 1"),
+      insuf("Suplente 2")
+    ],
+    outros: [["Kléver", "GOL"], ["Matheus Ribeiro", "LD"], ["Marllon", "ZAG"], ["Marçal", "ZAG"], ["Natanael", "LE"], ["Michel", "VOL"], ["Epitácio", "MEI"], ["Júlio César", "ATA"], ["Juninho", "ATA"], ["Júnior Viçosa", "ATA"], ["Tarzan", "ATA"], ["Dadi", "ATA"]],
+    outrosTec: ["René Simões", "Geninho"],
     nota: "Campeão da Série B de 2016 e semifinalista da Copa Sul-Americana de 2022. Baltazar tem o recorde de gols numa temporada (31, em 1978).",
-    fontes: [["Wikipédia: artilheiros e títulos", WIKI + "Atlético_Clube_Goianiense"]] };
+    fontes: [["Wikipédia: artilheiros e títulos", WIKI + "Atlético_Clube_Goianiense"], ["Top 5 do Atlético Goianiense nos seus 84 anos (Sagres)", "https://sagresonline.com.br/top-5-do-atletico-clube-goianiense-nos-seus-84-anos/"], ["Top 5 ídolos do Atlético-GO (Futebol na Veia)", "https://www.futebolnaveia.com.br/top-5-idolos-do-futebol-atletico-go/"], ["História do clube (site oficial)", "https://atleticogoianiense.com.br/historia.html"], ["Fim da era Márcio (O Hoje)", "https://ohoje.com/2016/07/27/fim-da-era-marcio/"], ["Elias relembra o ano de 2010 (Sagres)", "https://sagresonline.com.br/atletico-go-elias-relembra-o-emocionante-ano-de-2010-da-muitas-saudades/"], ["Atlético-GO 5 x 3 Tupi, Série B 2016 (Gazeta Esportiva)", "https://www.gazetaesportiva.com/?p=2383569"], ["O mais longevo do Atlético-GO (Dragão Goiano)", "https://dragaogoiano.com/noticias-do-atletico-goianiense/quem-e-o-mais-longevo-do-atletico-go-saida-de-baralhas-deixa-espaco-para-outro-jogador-com-mais-de-100-atuacoes/"], ["Futebol de Goyaz, fichas de jogadores", "https://futeboldegoyaz.com.br/"]] };
 
   /* ---------------- Mato Grosso e Mato Grosso do Sul ---------------- */
   R["cuiaba"] = { status: "revisao", fundacao: 2001,
@@ -519,10 +634,20 @@
     nota: "Clube fundado em 2001, bicampeão da Copa Verde (2015 e 2019). O Titular reúne os recordistas de jogos de cada posição e o maior artilheiro.",
     fontes: [["Wikipédia: mais jogos (com posições), artilheiros, técnicos e títulos", WIKI + "Cuiabá_Esporte_Clube"]] };
 
-  R["operario-ms"] = { status: "pesquisa",
-    outros: [], outrosTec: ["Carlos Castilho"],
-    nota: "Semifinalista do Brasileiro de 1977, com Carlos Castilho no comando, e campeão do Módulo Branco de 1987. A pesquisa não encontrou ídolos com posições nem escalações.",
-    fontes: [["Wikipédia: títulos e história", WIKI + "Operário_Futebol_Clube"]] };
+  R["operario-ms"] = { status: "revisao", fundacao: 1938,
+    capitao: "",
+    craques: [["Manga", "Goleiro da campanha do 3º lugar no Brasileiro de 1977. Sofreu 13 gols em 20 jogos."], ["Arturzinho", "Eleito o melhor jogador da Copa Presidente de 1982, na Coreia do Sul, torneio dividido com a seleção sul-coreana."], ["Lima", "Centroavante de 51 gols pelo clube, vendido ao Corinthians em 1984."]],
+    times: [
+      xi("Titular", ["Carlos Castilho", "Treinou o time do 3º lugar no Brasileiro de 1977."], "", [
+        ["Manga", "13 gols sofridos em 20 jogos."], ["Paulinho", "Semifinalista do Brasileiro de 1977."], ["Silveira", "Semifinalista do Brasileiro de 1977."], ["Biluca", "Semifinalista do Brasileiro de 1977."], ["Escurinho", "Semifinalista do Brasileiro de 1977."], ["Edson", "Semifinalista do Brasileiro de 1977."], ["Arturzinho", "Melhor jogador do torneio da Coreia em 1982."], ["Roberto César", "8 gols no Brasileiro de 1977."], ["Tadeu Santos", "Gol da vitória sobre o São Paulo na semifinal."], ["Lima", "51 gols pelo clube."], ["Peri", "Titular no 1 a 0 sobre o São Paulo em 1978."]], "4-3-3"),
+      pend("Reserva"),
+      insuf("Suplente 1"),
+      insuf("Suplente 2")
+    ],
+    outros: [["Everaldo", "ATA"], ["Tadeu Macrini", "ATA"], ["Pastoril", "MEI"], ["Marinho", "MEI"], ["Cuca", "PE"], ["Amarildo Carvalho", "ZAG"], ["Jones", "ATA"]],
+    outrosTec: [],
+    nota: "Terceiro lugar no Brasileiro de 1977, o clube tem quatro títulos mato-grossenses e 15 sul-mato-grossenses. O Titular parte do time de 1977, com Arturzinho e Lima pelas marcas individuais nos anos 1980.",
+    fontes: [["Wikipédia: títulos e história", WIKI + "Operário_Futebol_Clube"], ["Campo Grande News: Morenão, 55 anos", "https://www.campograndenews.com.br/beba-das-cronicas/morenao-55-anos-de-historias-e-muitas-aventuras"], ["Campeões do Futebol: Operário no Brasileiro de 1977", "https://www.campeoesdofutebol.com.br/bras77_operarioms.html"], ["Wikipédia: Campeonato Brasileiro de 1977", "https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_1977"], ["Campo Grande News: o título na Coreia do Sul", "https://www.campograndenews.com.br/esportes/ha-43-anos-o-operario-conquistava-o-seu-mundial-na-coreia-do-sul"], ["Campo Grande News: Tadeu Macrini e Lima", "https://www.campograndenews.com.br/esportes/tadeu-macrini-e-lima-encontro-de-idolos-dos-bons-tempos-do-operario"], ["Campo Grande News: Manga no Operário", "https://www.campograndenews.com.br/esportes/recorde-como-o-ex-goleiro-manga-chegou-ao-operario-em-1977"], ["Campo Grande News: Pastoril", "https://www.campograndenews.com.br/esportes/de-idolo-do-futebol-a-gerente-de-loja-de-tapecaria-a-vida-fora-dos-gramados"], ["Campeões do Futebol: Operário", "https://www.campeoesdofutebol.com.br/hist_operarioms.html"]] };
 
   /* ---------------- Norte ---------------- */
   R["paysandu"] = { status: "revisao", fundacao: 1914,
@@ -538,11 +663,22 @@
     nota: "Campeão da Série B (1991 e 2001) e da Copa dos Campeões de 2002, que levou o clube à Libertadores de 2003.",
     fontes: [["Wikipédia: títulos, técnicos e escalações de 2001 e 2002", WIKI + "Paysandu_Sport_Club"]] };
 
-  R["remo"] = { status: "pesquisa",
-    outros: [["Francelísio", "GOL"], ["Orlando Brito", "GOL"], ["Édson Cimento", "GOL"], ["Aranha", "LD"], ["Lulu", "ZAG"], ["Coelho", "ZAG"], ["Rubilar", "ATA"], ["Alcino", "ATA"], ["Bira", "ATA"], ["Amoroso", "ATA"], ["Robilotta", "ATA"]],
-    outrosTec: ["Danilo Alvim", "Valdemar Carabina", "Agnaldo de Jesus", "Roberto Fernandes"],
-    nota: "Campeão da Série C de 2005 e da Copa Verde de 2021, com 48 títulos paraenses. Aranha (1972) e Édson Cimento (1977) foram Bola de Prata; Bira foi artilheiro do Paraense em 1978 e 1979. Faltam meio-campistas confirmados para montar o time.",
-    fontes: [["Wikipédia: história, títulos e jogadores", WIKI + "Clube_do_Remo"]] };
+  R["remo"] = { status: "revisao", fundacao: 1905,
+    capitao: "Mesquita", capitaoNota: "Meia do Remo nos anos 70 e 80. Era o capitão do time antes de Pagani, segundo o Diário do Pará.",
+    craques: [["Alcino", "Tratado como maior ídolo do clube, ficou fora da votação de 2020 por ser considerado insuperável. Artilheiro do tricampeonato de 1973 a 1975."], ["Bira", "Fez 115 gols pelo Remo e foi artilheiro do Paraense em 1978 e 1979."], ["Dico", "Goleiro do Remo entre 1971 e 1981, com seis títulos paraenses. A imprensa do Pará o elegeu o melhor goleiro do estado no século 20."]],
+    times: [
+      xi("Titular", ["Joubert Meira", "Dirigiu o Remo em 1977 e 1978. É o técnico da seleção histórica do Bola Clássica."], "Mesquita", [
+        ["Clemer", "Goleiro do Remo nos anos 90."], ["Marquinhos Belém", "Campeão da Série C de 2005."], ["Belterra", "Seis títulos paraenses pelo Remo."], ["Pagani", "Campeão paraense de 1986."], ["Cuca", "No clube de 1972 a 1976 e de 1979 a 1981."], ["Agnaldo de Jesus", "Eleito pela torcida em 2020, com 65,2% dos votos."], ["Artur", "Eleito pela torcida em 2020, com 59,2% dos votos."], ["Mesquita", "Eleito pela torcida em 2020, com 55,4% dos votos."], ["Ageu Sabiá", "Titular na Série A de 1993."], ["Alcino", "Fora de votação, por ser hors concours."], ["Bira", "115 gols pelo clube."]], "4-3-3"),
+      xi("Reserva", ["Danilo Alvim", "Campeão paraense invicto em 1968."], "", [
+        ["Dico", "Seis títulos paraenses."], ["Aranha", "Bola de Prata de 1972."], ["Chico Monte Alegre", "Terceiro da posição na votação de 2020, com 11,4% dos votos."], ["Dutra", "Zagueiro do tricampeonato dos anos 70."], ["Rômulo", "Segundo da posição na votação de 2020, com 23,4% dos votos."], ["Serginho", "Segundo da posição na votação de 2020, com 18,5% dos votos."], ["Gian", "Segundo da posição na votação de 2020, com 31,1% dos votos."], ["Rogério Belém", "Tetracampeão paraense em 1996."], ["Alex Dias", "Segundo da posição na votação de 2020, com 20,2% dos votos."], ["Luciano Viana", "Segundo da posição na votação de 2020, com 21,6% dos votos."], ["Roberto Diabo Louro", "Atacante do tricampeonato dos anos 70."]], "4-3-3"),
+      xi("Suplente 1", ["Valdemar Carabina", "Campeão paraense de 1991, no terceiro título seguido do clube."], "", [
+        ["Édson Cimento", "Bola de Prata de 1977."], ["Rosemiro", "Tricampeão paraense de 1973 a 1975."], ["Rui Azevedo", "Tricampeão paraense nos anos 70."], ["Mário César", "Titular na Série A de 1993."], ["Júnior", "Terceiro da posição na votação de 2020, com 20,8% dos votos."], ["Adérson", "Terceiro da posição na votação de 2020, com 11,2% dos votos."], ["Elias", "Volante do tricampeonato dos anos 70."], ["Alex Oliveira", "Terceiro da posição na votação de 2020, com 5,9% dos votos."], ["Luiz Müller", "Terceiro da posição na votação de 2020, com 15% dos votos."], ["Quiba", "Terceiro da posição na votação de 2020, com 19,3% dos votos."], ["Dadinho", "Quarto da posição na votação de 2020, com 12,1% dos votos."]], "4-4-2"),
+      insuf("Suplente 2")
+    ],
+    outros: [["Francelísio", "GOL"], ["Orlando Brito", "GOL"], ["Lulu", "ZAG"], ["Coelho", "ZAG"], ["Rubilar", "ATA"], ["Amoroso", "ATA"], ["Robilotta", "ATA"], ["Neves", "ATA"], ["Júlio César Uri Geller", "ATA"]],
+    outrosTec: ["Givanildo Oliveira", "Roberto Fernandes", "Agnaldo de Jesus"],
+    nota: "Campeão da Série C de 2005 e da Copa Verde de 2021, com 48 títulos paraenses. Aranha (1972) e Édson Cimento (1977) foram Bola de Prata; Bira foi artilheiro do Paraense em 1978 e 1979. O Titular e o Reserva seguem a votação feita pelo clube em 2020, com Alcino fora da disputa por ser considerado insuperável.",
+    fontes: [["Wikipédia: história, títulos e jogadores", WIKI + "Clube_do_Remo"], ["Remo de todos os tempos: percentuais da votação (Torcedores)", "https://www.torcedores.com/noticias/2020/05/torcida-do-remo-elege-melhor-time-de-todos-os-tempos"], ["Torcida azulina forma o Remo de todos os tempos (O Liberal)", "https://www.oliberal.com/esportes/remo/torcida-azulina-elege-jogadores-e-forma-o-remo-de-todos-os-tempos-1.272014"], ["Remo de todos os tempos: Bira fecha o elenco (ge)", "https://ge.globo.com/pa/futebol/times/remo/noticia/remo-de-todos-os-tempos-bira-e-eleito-o-melhor-centroavante-depois-de-alcino-e-fecha-elenco.ghtml"], ["Pagani, dois anos no Remo (Diário do Pará)", "https://diariodopara.com.br/noticias/pagani-dois-anos-no-remo-e-uma-eternidade-no-coracao-do-baenao/"], ["Dico, o gigante azulino (Diário do Pará)", "https://diariodopara.com.br/noticias/gratidao-e-reconhecimento-dico-o-gigante-azulino/"], ["Remo de Todos os Tempos (Bola Clássica)", "https://bolaclassica.wordpress.com/2024/06/03/remo-de-todos-os-tempos/"], ["Ídolo do Remo revela luta contra o câncer (DOL)", "https://dol.com.br/esporte/esporte-para/noticia-573161-idolo-do-remo-revela-luta-contra-o-cancer.html"], ["Grandes jogadores paraenses que serviram à Seleção (Trivela)", "https://trivela.com.br/brasil/nos-400-anos-de-belem-um-timaco-so-com-grandes-jogadores-paraenses-que-serviram-a-selecao/"], ["Clube do Remo (Wikipédia)", "https://pt.wikipedia.org/wiki/Clube_do_Remo"]] };
 
   R["amazonas"] = { status: "revisao", fundacao: 2019,
     capitao: "", craques: [["Sassá", "Titular na final da Série C de 2023 e artilheiro do clube em 2024."], ["Rafael Tavares", "Artilheiro da Série D de 2022, com 11 gols."], ["Ítalo", "Artilheiro da Série D de 2022, com 11 gols."]],
@@ -557,11 +693,264 @@
     fontes: [["Wikipédia: títulos, técnicos e escalação da final da Série C de 2023", WIKI + "Amazonas_Futebol_Clube"]] };
 
   /* ---------------- Espírito Santo ---------------- */
-  R["rio-branco-es"] = { status: "pesquisa",
-    outros: [["Jorge Reis", "GOL"], ["Rodolfo", "GOL"]], outrosTec: [],
-    nota: "39 vezes campeão capixaba. Alcy Simões é o maior artilheiro (213 gols); o goleiro Jorge Reis ficou 1.604 minutos sem sofrer gols em 1971.",
-    fontes: [["Wikipédia: artilheiros, jogadores e títulos", WIKI + "Rio_Branco_Atlético_Clube"]] };
+  R["rio-branco-es"] = { status: "revisao", fundacao: 1913,
+    capitao: "",
+    craques: [["Alcy Simões", "Maior artilheiro do clube, com 213 gols em 255 jogos, e apontado como o maior craque capixaba."], ["Paixão", "Primeiro grande ídolo, campeão em 1918, 1919, 1921 e 1924 e goleador do time de 1917 a 1928."], ["Jorge Reis", "Goleiro que passou 1.605 minutos sem sofrer gol em 1971."]],
+    times: [
+      xi("Titular", ["Laerte de Lima Soares", "Dirigia a equipe do Brasileiro de 1937."], "", [
+        ["Jorge Reis", "1.605 minutos sem sofrer gol."], ["Reynaldo Ribeiro", "Campeão em 1919, técnico em 1938."], ["Hélio", "Zagueiro entre os ídolos do clube."], ["Alemão", "Médio do time de 1937."], ["José Pereira", "Centromédio do time de 1937."], ["Zemar", "Médio do time de 1937."], ["Marcionílio", "Ponta do time de 1937."], ["Paixão", "Campeão em 1918, 1919, 1921 e 1924."], ["Alcy Simões", "213 gols em 255 jogos."], ["Carlinhos Gabiru", "Segundo maior goleador do clube."], ["Renato", "Ponta do time de 1937."]], "2-3-5"),
+      xi("Reserva", ["Paulinho de Almeida", "Técnico no Brasileiro de 1986."], "", [
+        ["Rodolfo", "Goleiro do Brasileiro de 1986."], ["China", "Lateral do Brasileiro de 1986."], ["Edson Oliveira", "Zagueiro do Brasileiro de 1986."], ["Vicente", "Zagueiro do time de 1937."], ["Nonoca", "Lateral do Brasileiro de 1986."], ["Sidnei", "Volante do Brasileiro de 1986."], ["Cacau", "Volante do Brasileiro de 1986."], ["João Francisco", "91 gols pelo clube."], ["Baiano", "Cinco estaduais nos anos 1970."], ["Caxambu", "Centroavante do time de 1937."], ["Parafuso", "Atacante de 1925 a 1929."]], "4-4-2"),
+      pend("Suplente 1"),
+      insuf("Suplente 2")
+    ],
+    outros: [["Lacínio", "MEI"], ["Humberto", "ZAG"], ["Wilson Pereira", "MEI"], ["Dias", "GOL"], ["Ronicley", "MEI"], ["Mazolinha", "ATA"], ["Jones", "ATA"]],
+    outrosTec: ["Lulu Rocha"],
+    nota: "Maior campeão capixaba, com 39 estaduais, incluindo o hexa de 1934 a 1939, e terceiro colocado no Brasileiro de 1937. A escolha une os ídolos do centenário no ge, os artilheiros e os times de 1937 e 1986.",
+    fontes: [["Wikipédia: artilheiros, jogadores e títulos", WIKI + "Rio_Branco_Atlético_Clube"], ["ge: Rio Branco, 100 anos de história", "http://globoesporte.globo.com/es/noticia/2013/06/rio-branco-100-anos-de-historia-do-clube-que-nasceu-para-ser-do-povo.html"], ["Federação capixaba: ídolos do Rio Branco", "https://www.futebolcapixaba.com/arquivo/idolos-3/"], ["Campeões do Futebol: grandes craques do Rio Branco-ES", "https://www.campeoesdofutebol.com.br/rbrancoes_idolos.html"], ["Rio Branco: história", "https://site.riobrancoes.com.br/historia/"], ["História do Futebol: Rio Branco em 1937", "https://historiadofutebol.com/blog/?p=104548"], ["História do Futebol: Rio Branco em 1937, segunda página", "https://historiadofutebol.com/blog/?p=134895"], ["Meu Time na Rede: Rio Branco 1 x 1 Criciúma", "https://www.meutimenarede.com.br/partidas/1708/campeonato-brasileiro-serie-a/1987-01-25/rio-branco-es-1-x-1-criciuma"]] };
 
   window.LFB = window.LFB || {};
+  R["mirassol"] = { status: "revisao", fundacao: 1925,
+    capitao: "Reinaldo", capitaoNota: "Capitão no elenco de 2026 e lateral da seleção do Brasileirão de 2025.",
+    craques: [["Xuxa", "Maior artilheiro do clube, com cerca de 55 gols em mais de 150 jogos."], ["Neto Moura", "Recordista de partidas, com 200 jogos, da Série D de 2020 à Libertadores de 2026."], ["Reinaldo", "Lateral com 13 gols na Série A de 2025, premiado com a Bola de Prata."]],
+    times: [
+      xi("Titular", ["Rafael Guanaes", "Quarto lugar na Série A de 2025, eleito o melhor técnico."], "Reinaldo", [
+        ["Walter", "Bola de Prata de 2025."], ["Lucas Ramon", "Titular de 2023 a 2025."], ["João Victor", "Titular no acesso de 2024."], ["Jemmes", "Titular na Série A de 2025."], ["Reinaldo", "13 gols na Série A de 2025."], ["Neto Moura", "200 jogos, recorde do clube."], ["Xuxa", "Maior artilheiro do clube."], ["Camilo", "Nove gols na Série C de 2022."], ["Negueba", "Mais de 150 jogos."], ["Dellatorre", "17 gols em 2024."], ["Alesson", "Seis gols na Série A de 2025."]], "4-3-3"),
+      xi("Reserva", ["Mozart", "Acesso à Série A em 2024."], "", [
+        ["Alex Muralha", "Mais de 145 jogos."], ["Luiz Otávio", "Titular no acesso de 2024."], ["Rodrigo Sam", "Campeão da Série C de 2022."], ["Luiz Gustavo", "Campeão da Série C de 2022."], ["Daniel Borges", "Duas passagens desde 2018."], ["Danielzinho", "145 jogos."], ["Gabriel", "132 jogos e 20 gols."], ["Chico Kim", "Mais de 110 jogos."], ["Zeca", "Titular no acesso de 2024."], ["Fernandinho", "Titular no acesso de 2024."], ["Chico da Costa", "Seis gols em 20 jogos em 2025."]], "3-5-2"),
+      insuf("Suplente 1"),
+      insuf("Suplente 2")
+    ],
+    outros: [["João Carlos", "ATA"], ["Vinícius Mingotti", "ATA"], ["Iury Castilho", "ATA"]],
+    outrosTec: ["Ricardo Catalá", "Eduardo Baptista"],
+    nota: "Campeão da Série C de 2022, estreou na Série A em 2025 com um quarto lugar. As escolhas refletem as campanhas recentes, as mais bem documentadas.",
+    fontes: [["Recordes de jogos no Mirassol (Bolavip)", "https://br.bolavip.com/futebol/com-145-jogos-muralha-mira-recorde-de-partidas-no-mirassol-mas-sequencia-e-interrompida"], ["Trio do Mirassol pode quebrar recordes (Diário do Estado)", "https://diariodoestadogo.com.br/trio-de-astros-do-mirassol-pode-quebrar-recordes-em-2025-se-permanecer-no-clube/"], ["Volante recordista de jogos pelo Mirassol (Informa Noroeste)", "https://informanoroeste.com.br/novorizontino-anuncia-volante-recordista-de-jogos-pelo-mirassol/"], ["Bola de Prata 2025 (Itatiaia)", "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/brasileirao-serie-a/bola-de-prata-2025-veja-lista-de-premiados-e-selecao-do-brasileirao/"], ["Guia do Brasileirão 2025: Mirassol (Lance!)", "https://www.lance.com.br/brasileirao/guia-do-brasileirao-mirassol-chega-a-elite-pela-primeira-vez.html"], ["Mirassol campeão da Série C de 2022 (Trivela)", "https://trivela.com.br/brasil/lado-b-de-brasil/inspirado-por-camilo-o-mirassol-e-campeao-nacional-de-novo-e-fatura-tambem-a-serie-c/"], ["Mirassol x Chapecoense, 2024 (ESPN)", "https://africa.espn.com/football/match/_/gameId/700282"], ["Temporada 2024 do Mirassol (Wikipédia em inglês)", "https://en.wikipedia.org/wiki/2024_Mirassol_Futebol_Clube_season"], ["Temporada 2025 do Mirassol (Wikipédia em inglês)", "https://en.wikipedia.org/wiki/2025_Mirassol_Futebol_Clube_season"]] };
+
+  R["operario-pr"] = { status: "revisao", fundacao: 1912,
+    capitao: "Boschilia", capitaoNota: "Capitão e camisa 10 nos anos do bicampeonato paranaense.",
+    craques: [["Simão", "Goleiro mais votado pela imprensa de Ponta Grossa em 2020 e campeão da Série C de 2018."], ["Boschilia", "Camisa 10 do bicampeonato paranaense, eleito o melhor jogador da edição de 2026."], ["Duílio Dias", "Maior artilheiro da história do clube, com 60 gols entre 1950 e 1954."]],
+    times: [
+      xi("Titular", ["Gerson Gusmão", "Campeão da Série C de 2018."], "Boschilia", [
+        ["Simão", "Mais votado na eleição da imprensa em 2020, campeão da Série C."], ["Danilo Baia", "Campeão paranaense de 2015."], ["Sosa", "Campeão paranaense de 2015 e da Série C de 2018."], ["Alisson", "Campeão da Série C de 2018."], ["Peixoto", "Campeão paranaense de 2015 e da Série C de 2018, mais de 100 jogos."], ["Chicão", "Campeão paranaense de 2015 e da Série C de 2018."], ["Erick", "Campeão da Série C de 2018."], ["Boschilia", "Bicampeão paranaense em 2025 e 2026, maior artilheiro do clube no século."], ["Mário Carioca", "Meia canhoto dos anos 1990, entre os mais votados em 2020."], ["Lucas Batatinha", "31 gols em 135 jogos."], ["Duílio Dias", "Maior artilheiro da história do clube, com 60 gols."]], "4-4-2"),
+      xi("Reserva", ["Itamar Schülle", "Campeão paranaense de 2015."], "", [
+        ["Elias", "Campeão paranaense de 2025, decisivo nos pênaltis."], ["Diogo Mateus", "Campeão paranaense de 2025."], ["Gabriel", "Zagueiro votado pela imprensa em 2020."], ["Allan Godói", "Campeão paranaense de 2025."], ["Gabriel Feliciano", "Campeão paranaense de 2025."], ["Fransérgio", "Campeão paranaense de 2025."], ["Vinicius Diniz", "Campeão paranaense de 2026."], ["Leocádio", "Meia-esquerda, entre os mais votados em 2020."], ["Hélio Silvestre", "Meia do fim dos anos 1950 e dos anos 1960."], ["Bruno Batata", "Fez o gol do título da Série C de 2018."], ["Otavinho", "Ponta-esquerda do time de 1961, entre os mais votados em 2020."]], "4-4-2"),
+      pend("Suplente 1"),
+      pend("Suplente 2")
+    ],
+    outros: [["Arlindo", "GOL"], ["Jhonatan", "GOL"], ["Lisa", "LD"], ["Ribamar", "ZAG"], ["Douglas Mendes", "ZAG"], ["Nego Zeca", "MEI"], ["Ruy", "MEI"], ["Alex", "ATA"], ["Baiano", "ATA"], ["Joelson", "ATA"], ["Quirino", "ATA"]],
+    outrosTec: ["Bruno Pivetti", "Luizinho Lopes"],
+    nota: "Campeão da Série D de 2017, da Série C de 2018 e do Paranaense de 2015, 2025 e 2026. A escolha parte da votação da imprensa de Ponta Grossa, de 2020, e soma os campeões mais recentes.",
+    fontes: [["Os maiores jogadores da história do Operário", "https://www.bandab.com.br/esporte/futebol/paranaense/os-maiores-jogadores-da-historia-do-operario/"], ["Final da Série C: Cuiabá x Operário", "https://www.tribunapr.com.br/esportes/final-serie-c-cuiaba-operario/"], ["Final do Paranaense de 2015, Banda B", "https://www.bandab.com.br/?p=69110"], ["Alô, Série C: o Fantasma chegou para assombrar", "https://radardabola.com/2017/08/alo-serie-c-o-fantasma-chegou-para-assombrar/"], ["Operário vence o Maringá nos pênaltis e é o campeão paranaense de 2025", "https://www.bemparana.com.br/esportes/operario-vence-o-maringa-nos-penaltis-e-e-o-campeao-paranaense-de-2025/"], ["Operário x Maringá: ficha técnica da final de 2025", "https://www.umdoisesportes.com.br/campeonatos/operario-maringa-resultado-gols-ficha-tecnica-final-campeonato-paranaense-2025/"], ["Operário vence o Londrina nos pênaltis e se consagra bicampeão paranaense", "https://www.bemparana.com.br/esportes/operario-vence-o-londrina-nos-penaltis-e-se-consagra-bicampeao-paranaense/"], ["Boschilia se torna o maior artilheiro do Operário no século XXI", "https://dpontanews.com.br/esporte/boschilia-se-torna-o-maior-artilheiro-do-operario-ferroviario-no-seculo-xxi/"], ["Maior artilheiro do século pelo Operário é confirmado no Paraná", "https://www.umdoisesportes.com.br/parana-clube/parana-confirma-lucas-batatinha-maior-artilheiro-operario/"], ["Campeonato Paranaense reconhece os melhores de 2026", "https://www.parana.pr.gov.br/aen/Noticia/Apoiado-pelo-Estado-Campeonato-Paranaense-reconhece-os-melhores-de-2026"], ["Operário Ferroviário Esporte Clube", "https://pt.wikipedia.org/wiki/Operário_Ferroviário_Esporte_Clube"]] };
+
+  R["maringa"] = { status: "revisao", fundacao: 2010,
+    capitao: "Léo Maringá", capitaoNota: "Capitão do time vice-campeão paranaense de 2014.",
+    craques: [["Léo Maringá", "Volante e capitão, campeão nas divisões de acesso em 2010, 2013 e 2017."], ["Gabriel Barcos", "Melhor jogador do Paranaense de 2014, com 14 gols."], ["Cristiano", "26 gols pelo clube e nome da seleção dos dez anos."]],
+    times: [
+      xi("Titular", ["Fernando Marchiori", "Eleito o técnico dos dez anos do clube."], "Léo Maringá", [
+        ["Ednaldo", "Campeão da segunda divisão em 2013 e 2017."], ["Reginaldo", "Melhor lateral-direito do Paranaense de 2014."], ["Fabiano", "Eleito para a seleção dos dez anos."], ["Marcelo Xavier", "Eleito para a seleção dos dez anos."], ["Edinho", "Jogou pelo clube em 2015, eleito para a seleção dos dez anos."], ["Serginho Paulista", "Jogou pelo clube em 2014 e 2015."], ["Léo Maringá", "Campeão de acesso em 2010, 2013 e 2017."], ["Max", "Camisa 10, melhor meia do Paranaense de 2014."], ["Andrezinho", "Jogou pelo clube em 2016 e 2017."], ["Cristiano", "26 gols pelo clube."], ["Gabriel Barcos", "Melhor jogador do Paranaense de 2014, com 14 gols."]], "4-4-2"),
+      xi("Reserva", ["Jorge Castilho", "Vice-campeão paranaense de 2022, 2024 e 2025."], "Ronald", [
+        ["Dheimison", "Titular nas finais do Paranaense de 2022, 2024 e 2025."], ["Marcos Vinícius", "Titular nas finais do Paranaense de 2022 e 2024."], ["Ronald", "Capitão no acesso à Série B em 2026."], ["Gustavo Vilar", "Na seleção do Paranaense de 2023."], ["Caíque", "Melhor lateral-esquerdo do Paranaense de 2023, 56 jogos."], ["Lucas Bonifácio", "Fez gol na final da Série C de 2026."], ["Matheus Bianqui", "Titular na final do Paranaense de 2022."], ["Zé Vitor", "Titular na final do Paranaense de 2024."], ["Negueba", "No elenco dos acessos de 2024 e 2026."], ["Matheus Moraes", "22 gols em 88 jogos."], ["Ronald Camarão", "Fez gol na final da Série C de 2026."]], "4-3-3"),
+      pend("Suplente 1"),
+      insuf("Suplente 2")
+    ],
+    outros: [["Raphinha", "LD"], ["Tito", "ZAG"], ["Max Miller", "LE"], ["Iago Santana", "VOL"], ["João Denoni", "VOL"], ["Léo Ceará", "MEI"], ["Guilherme Pira", "MEI"], ["Robertinho", "ATA"], ["Júlio Rodrigues", "ATA"], ["Serginho", "ATA"], ["Caíque Calito", "ATA"]],
+    outrosTec: ["Ivan Campanari"],
+    nota: "Campeão da Série C de 2026 e da Copa Paraná de 2015 e 2017, além de quatro vices paranaenses. O Titular é a seleção dos dez anos, eleita por imprensa e torcida em 2020, e o Reserva reúne os nomes dos anos seguintes.",
+    fontes: [["Maringá FC anuncia a seleção dos seus 10 anos", "https://gmconline.com.br/esportes/futebol/maringa-fc-anuncia-a-selecao-do-seus-10-anos-confira/"], ["Rádio Gol, sobre Léo Maringá", "https://radiogol.com.br/22650-2/"], ["Maringá vence Ferroviária e conquista título inédito da Série C", "https://gazetadoparana.com.br/esportes/maringa-vence-ferroviaria-e-conquista-titulo-inedito-da-serie-c"], ["Elenco do Maringá FC que subiu para a Série B tem cinco remanescentes do acesso de 2024", "https://gmconline.com.br/esportes/futebol/futebol-maringaense/elenco-do-maringa-fc-que-subiu-para-a-serie-b-tem-cinco-remanescentes-do-acesso-de-2024/"], ["Coritiba vence o Maringá e conquista o título de 2022", "https://www.bemparana.com.br/esportes/coritiba/coritiba-vence-o-maringa-conquista-o-titulo-e-termina-como-o-melhor-em-tudo/"], ["Athletico vence o Maringá e conquista o Paranaense 2024", "https://www.bemparana.com.br/esportes/atletico-paranaense/athletico-vence-o-maringa-conquista-o-paranaense-2024-e-coroa-o-centenario-com-titulo/"], ["Seleção do Campeonato Paranaense de 2023", "https://www.bemparana.com.br/esportes/atletico-paranaense/bem-parana-apresenta-a-selecao-do-campeonato-paranaense-de-2023/"], ["Seleção dos melhores do Campeonato Paranaense é dominada por veteranos", "https://www.bemparana.com.br/esportes/selecao-dos-melhores-do-campeonato-paranaense-e-dominada-por-veteranos/"], ["Seleção do Campeonato Paranaense 2026", "https://www.bemparana.com.br/esportes/confira-a-selecao-do-campeonato-paranaense-2026/"], ["Maringá FC renova o contrato de Matheus Moraes", "https://gmconline.com.br/esportes/futebol/futebol-maringaense/maringa-fc-renova-o-contrato-de-matheus-moraes-e-anuncia-a-contratacao-de-goleiro-e-rescisao-de-dois-jogadores/"], ["Adversário do Maringá na Série C tem antigos conhecidos da torcida", "https://maringapost.com.br/2026/07/27/adversario-do-maringa-na-serie-c-tem-no-elenco-antigos-conhecidos-da-torcida-tricolor/"], ["Maringá Futebol Clube (2010)", "https://pt.wikipedia.org/wiki/Maringá_Futebol_Clube_(2010)"]] };
+
+  R["cascavel"] = { status: "revisao", fundacao: 2008,
+    capitao: "",
+    craques: [["Robinho", "Meia e maior artilheiro da história do clube, com 40 gols."], ["Libano", "Lateral-direito com mais de 150 jogos, vice paranaense em 2021 e 2023."], ["Léo Itaperuna", "Atacante do vice de 2021, chegou a ser o maior artilheiro do clube."]],
+    times: [
+      xi("Titular", ["Luís Carlos Cruz", "Vice paranaense e melhor técnico da edição de 2023."], "", [
+        ["André Luiz", "Vice paranaense e na seleção da edição de 2023."], ["Libano", "Vice paranaense em 2021 e 2023, na seleção de 2023."], ["Willian Gomes", "Titular nas finais do Paranaense de 2021 e 2023."], ["Rafael", "Titular na final do Paranaense de 2023."], ["Wilian Simões", "Titular nas finais do Paranaense de 2021."], ["Jacy", "Vice paranaense e na seleção da edição de 2023."], ["Oberdan", "Jogou no time vice-campeão paranaense de 2021."], ["Gama", "Titular em finais do Paranaense de 2021 e 2023."], ["Robinho", "Maior artilheiro do clube, com 40 gols."], ["Léo Itaperuna", "Vice paranaense em 2021, 19 gols em 77 jogos."], ["Lucas Tocantins", "14 gols, foi o maior artilheiro do clube até 2021."]], "4-4-2"),
+      pend("Reserva"),
+      insuf("Suplente 1"),
+      insuf("Suplente 2")
+    ],
+    outros: [["Ricardo", "GOL"], ["Lucas Oliveira", "ZAG"], ["Afonso", "ZAG"], ["Matheus", "LE"], ["Duda", "VOL"], ["Lucas Coelho", "ATA"], ["Gaspar", "ATA"], ["Rogério", "ATA"]],
+    outrosTec: ["Tcheco", "Paulo Foiani", "Marcelo Caranhato"],
+    nota: "Vice-campeão paranaense de 2021 e 2023 e campeão da segunda divisão estadual de 2014. A escolha se apoia nesses dois vices, na seleção do Paranaense de 2023 e nos maiores artilheiros.",
+    fontes: [["Futebol Clube Cascavel", "https://pt.wikipedia.org/wiki/Futebol_Clube_Cascavel"], ["Seleção do Campeonato Paranaense de 2023", "https://www.bemparana.com.br/esportes/atletico-paranaense/bem-parana-apresenta-a-selecao-do-campeonato-paranaense-de-2023/"], ["FC Cascavel x Athletico: ficha técnica da ida da final de 2023", "https://www.umdoisesportes.com.br/athletico/fccascavel-athletico-paranaense-2023-final-resultado-ficha-tecnica/"], ["Athletico x FC Cascavel: ficha técnica da volta da final de 2023", "https://www.umdoisesportes.com.br/athletico/athletico-x-fc-cascavel-paranaense-2023-final-resultado-ficha-tecnica/"], ["Londrina bate Cascavel nos pênaltis e conquista o Paranaense de 2021", "https://www.bandab.com.br/esporte/futebol-paranaense/nos-penaltis-londrina-bate-cascavel-e-conquista-o-paranaense-de-2021/amp/"], ["FC Cascavel empata com o Londrina na decisão do Paranaense", "https://www.bandab.com.br/esporte/futebol/paranaense/com-gol-no-fim-fc-cascavel-empata-com-o-londrina-na-decisao-do-paranaense/amp/"], ["Cascavel surpreende o Athletico e vai à final do Paranaense", "https://www.terra.com.br/esportes/atletico-pr/cascavel-surpreende-o-athletico-e-vai-a-final-do-paranaense,d132e1f7a37e94c938a9f65ccc6d680629zu1roh.html"], ["Uma despedida definitiva ou um até logo de Robinho no Cascavel", "https://gazetadoparana.com.br/esportes/uma-despedida-definitiva-ou-um-ate-logo-de-robinho-no-cascavel"], ["FC Cascavel apresenta elenco para 2025", "https://oparana.com.br/esportes/com-novo-comandante-e-reforcos-fc-cascavel-apresenta-elenco-para-2025/"], ["Léo Itaperuna se torna o maior artilheiro da história do Cascavel", "https://www.terra.com.br/esportes/futebol/leo-itaperuna-se-torna-o-maior-artilheiro-da-historia-do-cascavel,db01e929be8e7fb30e7dd2aad9a76021auetopkd.html"], ["Volante paranaense Oberdan conquista a Coreia", "https://www.umdoisesportes.com.br/futebol-paranaense/volante-paranaense-oberdan-conquista-coreia/"]] };
+
+  R["ypiranga-rs"] = { status: "revisao", fundacao: 1924,
+    capitao: "",
+    craques: [["Paulo Gaúcho", "Artilheiro do Gauchão de 1994, com 24 gols, no ano do terceiro lugar."], ["Erick", "Artilheiro do Gauchão de 2022, com seis gols, e vice-campeão."], ["Edson", "Goleiro do vice de 2022 e da seleção do campeonato."]],
+    times: [
+      xi("Titular", ["Luizinho Vieira", "Vice gaúcho e melhor técnico da edição de 2022."], "", [
+        ["Edson", "Vice gaúcho e na seleção da edição de 2022."], ["Gedeílson", "Vice gaúcho e na seleção da edição de 2022."], ["Carlos Alexandre", "Vice gaúcho em 2022."], ["Bruno Bispo", "Vice gaúcho em 2022."], ["Diego Porfírio", "Vice gaúcho e na seleção da edição de 2022."], ["Lorran", "Vice gaúcho em 2022."], ["Falcão", "Vice gaúcho e na seleção da edição de 2022."], ["Matheus Santos", "Vice gaúcho em 2022."], ["Marcelinho", "Vice gaúcho em 2022."], ["Erick", "Artilheiro do Gauchão de 2022, com seis gols."], ["Paulo Gaúcho", "Artilheiro do Gauchão de 1994, com 24 gols."]], "4-4-2"),
+      pend("Reserva"),
+      pend("Suplente 1"),
+      insuf("Suplente 2")
+    ],
+    outros: [["Pedruca", "MEI"], ["Maicon Sapucaia", "MEI"], ["Paulo Baier", "MEI"], ["Aílton", "ATA"], ["Sandro Pires", "ATA"], ["Vágner", "ATA"], ["João Paulo", "ATA"], ["Hugo Almeida", "ATA"], ["Galego", "ATA"]],
+    outrosTec: [],
+    nota: "Vice-campeão gaúcho de 2022, a melhor campanha de sua história, e cinco vezes campeão da Divisão de Acesso. A base é o time de 2022, com Paulo Gaúcho, artilheiro do Gauchão de 1994, no ataque.",
+    fontes: [["Ypiranga Futebol Clube (Erechim)", "https://pt.wikipedia.org/wiki/Ypiranga_Futebol_Clube_(Erechim)"], ["Seleção do Gauchão surpreende com oito jogadores do Ypiranga", "https://www.torcedores.com/noticias/2022/04/gremio-selecao-gauchao-surpreende-oito-jogadores-ypiranga"], ["Grêmio x Ypiranga: escalações da final de 2022", "https://www.espn.com/soccer/lineups/_/gameId/633417"], ["Ypiranga x Brasil de Pelotas: escalação da semifinal de 2022", "https://www.goal.com/br/not%C3%ADcias/ypiranga-x-brasil-de-pelotas-escalacao-desfalques-e-mais-do-campeonato-gaucho-2022/blte033cdfdabe33e1d"], ["Grêmio é pentacampeão gaúcho", "https://gremio.net/noticias/detalhes/25134/gremio-e-pentacampeao-gaucho---"], ["Ypiranga se reapresenta com mudanças no elenco", "https://www.jornalbomdia.com.br/noticia/54294/ypiranga-se-reapresenta-com-mudancas-no-elenco"], ["A fórmula de sucesso do Ypiranga no Gauchão 2022", "https://jornalboavista.com.br/a-formula-de-sucesso-do-ypiranga-no-gauchao-2022/"], ["Galego do Ypiranga é o artilheiro do Campeonato Gaúcho 2025", "https://jornalboavista.com.br/galego-do-ypiranga-e-o-artilheiro-do-campeonato-gaucho-2025/"], ["Campeonato Gaúcho de 1994", "https://pt.wikipedia.org/wiki/Campeonato_Gaúcho_de_Futebol_de_1994_-_Série_A"]] };
+
+  R["ipatinga"] = { status: "revisao", fundacao: 1998,
+    capitao: "William", capitaoNota: "Líder do título mineiro de 2005, lembrado como eterno capitão.",
+    craques: [["Rodrigo Posso", "Goleiro campeão mineiro de 2005 e recordista de jogos, com 217."], ["Alessandro", "Artilheiro da Série B de 2007, com 25 gols, e da de 2010, com 21."], ["Walter Minhoca", "Meia campeão mineiro de 2005, escolhido o melhor da final."]],
+    times: [
+      xi("Titular", ["Ney Franco", "Campeão mineiro de 2005."], "William", [
+        ["Rodrigo Posso", "Campeão mineiro de 2005, recordista com 217 jogos."], ["Luizinho", "Campeão mineiro de 2005."], ["William", "Capitão e autor de gol na final do Mineiro de 2005."], ["Irineu", "Campeão mineiro de 2005."], ["Beto", "Campeão mineiro de 2005."], ["Fahel", "Campeão mineiro de 2005."], ["Leandro Salino", "Campeão mineiro de 2005."], ["Léo Medeiros", "Fez gol nas duas partidas da final do Mineiro de 2005."], ["Walter Minhoca", "Campeão mineiro de 2005, melhor da final."], ["Kanu", "Campeão mineiro de 2005."], ["Alessandro", "Artilheiro da Série B de 2007 e de 2010."]], "4-4-2"),
+      pend("Reserva"),
+      pend("Suplente 1"),
+      insuf("Suplente 2")
+    ],
+    outros: [["Gian", "ZAG"], ["Paulinho", "MEI"], ["Augusto Recife", "VOL"], ["Marinho", "ATA"], ["Gustavinho", "ATA"], ["Camanducaia", "ATA"], ["Adeílson", "ATA"]],
+    outrosTec: [],
+    nota: "Campeão mineiro de 2005, semifinalista da Copa do Brasil de 2006 e vice da Série B de 2007. A seleção é o time de 2005 com Alessandro, artilheiro da Série B de 2007 e de 2010, no ataque.",
+    fontes: [["Ipatinga Futebol Clube, o campeão mineiro de 2005", "https://defatoonline.com.br/ipatinga-futebol-clube-o-campeao-mineiro-de-2005/"], ["No mês das bodas de prata, dois ícones do Ipatinga FC relembram momentos", "https://www.diariodoaco.com.br/noticia/0106763-no-mes-das-bodas-de-prata-dois-icones-do-ipatinga-fc-relembram-momentos-e-contam-sua-trajetoria"], ["Finais do Mineiro: Ipatinga foi a última das zebras a vencer o estadual", "https://www.otempo.com.br/sports/atletico/finais-do-mineiro-ipatinga-foi-ultima-das-zebras-a-vencer-o-estadual-relembre-1.2840798"], ["Ipatinga, campeão mineiro de 2005", "https://www.ocuriosodofutebol.com.br/2017/12/ipatinga-campeao-mineiro-de-2005.html"], ["Minhoca exibiu todo seu talento com a 10", "https://www.otempo.com.br/opiniao/super-historias/minhoca-exibiu-todo-seu-talento-com-a-10-1.2025492"], ["Ipatinga Futebol Clube", "https://pt.wikipedia.org/wiki/Ipatinga_Futebol_Clube"], ["Alessandro (futebolista, 1982)", "https://pt.wikipedia.org/wiki/Alessandro_(futebolista,_1982)"], ["Campeonato Mineiro de 2005", "https://pt.wikipedia.org/wiki/Campeonato_Mineiro_de_Futebol_de_2005"]] };
+
+  R["comercial-ms"] = { status: "revisao", fundacao: 1943,
+    capitao: "",
+    craques: [["Cido", "Ponta e terceiro maior artilheiro do clube, com 115 gols."], ["Búfalo Gil", "Fez de cabeça o gol da vitória por 1 a 0 sobre o Santos de Pelé, em 1973."], ["Gonçalves", "Volante do time de 1973, ficou cinco anos no clube."]],
+    times: [
+      xi("Titular", ["Nestor Alves", "Estreou no 1 a 0 sobre o Santos, em 1973."], "", [
+        ["Careca", "Destaque na vitória sobre o Santos em 1973."], ["Bira", "Vitória sobre o Santos de Pelé em 1973."], ["Morais", "Anulou Pelé no 1 a 0 de 1973."], ["Álvaro", "Vitória sobre o Santos de Pelé em 1973."], ["Henrique Pereira", "Vitória sobre o Santos de Pelé em 1973."], ["Gonçalves", "Cinco anos de clube a partir de 1973."], ["Ivo Sodré", "Vitória sobre o Santos de Pelé em 1973."], ["Copeu", "No clube de 1973 a 1975."], ["Adãozinho", "Vitória sobre o Santos de Pelé em 1973."], ["Búfalo Gil", "Autor do gol sobre o Santos em 1973."], ["Jurandir", "Vitória sobre o Santos de Pelé em 1973."]], "4-2-4"),
+      pend("Reserva"),
+      insuf("Suplente 1"),
+      insuf("Suplente 2")
+    ],
+    outros: [["Cido", "PD"], ["Pastoril", "MEI"], ["Paulinho Rezende", "ZAG"], ["Dias", "VOL"]],
+    outrosTec: [],
+    nota: "Campeão mato-grossense de 1975 e nove vezes campeão sul-mato-grossense, o clube chegou às quartas de final da Copa do Brasil de 1994. O Titular é o time que venceu o Santos de Pelé por 1 a 0 em 1973.",
+    fontes: [["História do Futebol: Comercial 1 x 0 Santos, 1973", "https://historiadofutebol.com/blog/?p=92467"], ["Campo Grande News: ídolos dos tempos de glória", "https://www.campograndenews.com.br/esportes/idolos-dos-tempos-de-gloria-do-futebol-em-ms-sao-demitidos-pela-prefeitura"], ["Campo Grande News: Cido", "https://www.campograndenews.com.br/esportes/idolo-de-comercial-e-operario-ex-ponta-conta-historia-e-torce-por-bom-jogo"], ["Campo Grande News: Pelé em Campo Grande", "https://www.campograndenews.com.br/esportes/tricampeao-mundial-pele-reencontrou-velho-conhecido-em-derrota-para-comercial"], ["Campeões do Futebol: Comercial", "https://www.campeoesdofutebol.com.br/comercial_campo_grande.html"]] };
+
+  R["river-pi"] = { status: "revisao", fundacao: 1946,
+    capitao: "",
+    craques: [["Sima", "Artilheiro do Piauiense pelo River em 1977, 1978 e 1979, com 33, 24 e 27 gols. Campeão em 1977, 1978 e 1980."], ["Vilmar", "Ídolo do River nos anos 1960, citado entre os maiores meias do futebol piauiense."], ["Tassu", "Ponta-esquerda, tratado como um dos maiores jogadores dos anos 1960 no estado."]],
+    times: [
+      xi("Titular", ["Flávio Araújo", "Vice-campeão da Série D de 2015, com acesso à Série C."], "", [
+        ["Batista", "Na pré-lista do centenário piauiense."], ["Tuica", "Na pré-lista do centenário piauiense."], ["Marins", "Na pré-lista do centenário piauiense."], ["Zé Artur", "Na pré-lista do centenário piauiense."], ["Bitonho", "Convocado para a seleção sub-20."], ["Meinha", "Na pré-lista do centenário piauiense."], ["Vilmar", "Ídolo do clube nos anos 1960."], ["Sima", "Três vezes artilheiro do estadual pelo clube."], ["Edmar", "Na pré-lista do centenário piauiense."], ["Júlio", "Na pré-lista do centenário piauiense."], ["Tassu", "Um dos maiores do estado nos anos 1960."]], "4-3-3"),
+      pend("Reserva"),
+      insuf("Suplente 1"),
+      insuf("Suplente 2")
+    ],
+    outros: [["Derivaldo", "PE"], ["Isiris", "ZAG"], ["Nonato Leite", "VOL"], ["Gérson Andreoti", "VOL"], ["Waldeck", "PD"], ["Gringo", "PD"], ["Quincas", "LE"], ["Naylson", "GOL"], ["Nunes", "MEI"]],
+    outrosTec: ["Mormaço", "Zé Barros"],
+    nota: "O River tem 32 títulos piauienses e foi vice-campeão da Série D de 2015. O Titular usa os nomes do clube na pré-lista da seleção do centenário do futebol piauiense, de 2016.",
+    fontes: [["Cidadeverde.com: a seleção piauiense do centenário", "https://cidadeverde.com/noticias/234535/a-selecao-piauiense-do-centenario-do-nosso-futebol"], ["Cidadeverde.com: homenagem a Sima", "https://cidadeverde.com/esporte/33964/homenagem-ao-maior-artilheiro-piauiense-de-todos-os-tempos"], ["Site do Buim: Eu fiz história", "https://sitedobuim.blogspot.com/p/eu-fiz-historia.html"], ["Cidadeverde.com: Flávio Araújo e o River de 2015", "https://cidadeverde.com/noticias/324635/a-classificacao-de-2015-marcou-flavio-araujo-no-river"], ["Wikipédia: River Atlético Clube", "https://pt.wikipedia.org/wiki/River_Atlético_Clube"], ["Última Divisão: a seleção da Série D 2015", "https://www.ultimadivisao.com.br/o-que-vimos-de-melhor-a-selecao-da-serie-d-2015/"]] };
+
+  R["tocantinopolis"] = { status: "pesquisa", fundacao: 1989,
+    capitao: "",
+    craques: [],
+    times: [
+      pend("Titular"),
+      insuf("Reserva"),
+      insuf("Suplente 1"),
+      insuf("Suplente 2")
+    ],
+    outros: [["Jheimy", "ATA"]],
+    outrosTec: ["Jairo Nascimento"],
+    nota: "O Tocantinópolis ganhou o primeiro estadual profissional do Tocantins, em 1993, e soma sete títulos: 1993, 2002, 2015, 2021, 2022, 2023 e 2026. Em 2022, chegou à terceira fase da Copa do Brasil.",
+    fontes: [["Wikipédia: Tocantinópolis Esporte Clube", "https://pt.wikipedia.org/wiki/Tocantinópolis_Esporte_Clube"], ["Wikipédia: Campeonato Tocantinense", "https://pt.wikipedia.org/wiki/Campeonato_Tocantinense_de_Futebol"], ["Goal: Tocantinópolis x Athletico, 2022", "https://www.goal.com/br/not%C3%ADcias/tocantinopolis-x-athletico-pr-escalacao-desfalques-e-mais-do/bltdeabb43815288438"]] };
+
+  R["porto-velho"] = { status: "pesquisa", fundacao: 2018,
+    capitao: "",
+    craques: [["Digão", "Goleiro que defendeu dois pênaltis na final do Rondoniense de 2025 e foi decisivo contra Remo e Cuiabá na Copa do Brasil."], ["Emerson Bacas", "Meia campeão rondoniense em 2020 e 2021, em sua quarta passagem pelo clube em 2023."]],
+    times: [
+      pend("Titular"),
+      insuf("Reserva"),
+      insuf("Suplente 1"),
+      insuf("Suplente 2")
+    ],
+    outros: [["Digão", "GOL"], ["Emerson Bacas", "MEI"]],
+    outrosTec: ["Wesley Edson"],
+    nota: "Profissional desde 2018, o Porto Velho já soma cinco títulos rondonienses: 2020, 2021, 2023, 2024 e 2025. Digão e Emerson Bacas são os nomes com marca individual confirmada.",
+    fontes: [["News Rondônia: o título de 2025", "https://newsrondonia.com.br/esportes/2025/04/17/gazin-porto-velho-conquista-o-pentacampeonato-rondoniense-com-brilho-de-digao-nos-penaltis/"], ["Rondônia em Pauta: Digão e o título de 2025", "https://rondoniaempauta.com.br/porto-velho-leva-gol-no-fim-conta-com-digao-milagreiro-e-se-torna-pentacampeao-rondoniense/"], ["Rolnews: a final de 2025", "https://www.rolnews.com.br/noticia/porto-velho-e-pentacampeao-rondoniense-em-final-historica-decidida-nos-penaltis-com-o-guapore"], ["Portal do Holanda: Emerson Bacas", "https://www.portaldoholanda.com.br/esportes/emerson-bacas-deixa-o-nacional-e-acerta-retorno-ao-porto-velho-ro"], ["Wikipédia: Porto Velho Esporte Clube", "https://pt.wikipedia.org/wiki/Porto_Velho_Esporte_Clube"], ["Wikipedia: 2020 Campeonato Rondoniense", "https://en.wikipedia.org/wiki/2020_Campeonato_Rondoniense"]] };
+
+  R["rio-branco-ac"] = { status: "revisao", fundacao: 1919,
+    capitao: "",
+    craques: [["Juliano César", "Marcou 115 gols pelo clube e foi sete vezes artilheiro do Acreano."], ["Testinha", "Campeão da Copa Norte de 1997 e escolhido o melhor meio-campista da Série C de 2009."], ["Palmiro", "Centroavante que marcou na final da Copa Norte de 1997, contra o Remo, em Belém."]],
+    times: [
+      xi("Titular", ["Marcelo Altino", "Campeão da Copa Norte de 1997."], "", [
+        ["Illimani", "No clube a partir de 1973, campeão de tudo em 1979."], ["Paulo Roberto", "Campeão do Copão da Amazônia de 1979."], ["Chicão", "Zagueiro dos campeões de 1979."], ["Neórico", "Zagueiro do Copão da Amazônia de 1984."], ["Duda", "Lateral driblador e cobrador de faltas."], ["Ico", "Campeão da Copa Norte de 1997."], ["Mário Sales", "Volante dos campeões de 1979."], ["Testinha", "Melhor meio-campista da Série C de 2009."], ["Mário Vieira", "Meia dos campeões de 1979."], ["Palmiro", "Gol na final da Copa Norte de 1997."], ["Juliano César", "115 gols pelo clube."]], "4-4-2"),
+      xi("Reserva", ["Antônio Leó", "Reformulou o time campeão de tudo em 1979."], "", [
+        ["Klowsbey", "Goleiro da base campeã acreana de 1992."], ["Ley", "Melhor lateral da Série C de 2008."], ["Carlos", "No time principal a partir de 1986."], ["Cleiber", "Zagueiro dos campeões de 1979."], ["Tião", "Lateral dos campeões de 1979."], ["Merica", "Volante campeão acreano de 1992."], ["Passada Larga", "Cinco títulos entre 1956 e 1962."], ["Mariceudo", "Meia do time dos anos 1980."], ["Eli", "Atacante dos campeões de 1979."], ["Nino", "Atacante dos campeões de 1979."], ["Irineu", "Atacante dos campeões de 1979."]], "4-3-3"),
+      insuf("Suplente 1"),
+      insuf("Suplente 2")
+    ],
+    outros: [["Tadeu", "VOL"], ["Zé Marco", "VOL"], ["Jorge Cubu", "LE"], ["Bruno Couro Velho", "ATA"], ["Gil", "PD"], ["Marcelo Brás", "ATA"], ["Venícius", "ATA"], ["Adalberto", "MEI"]],
+    outrosTec: ["Paulo Roberto"],
+    nota: "Campeão da Copa Norte de 1997 e três vezes do Copão da Amazônia, o clube é o maior vencedor do Acreano. Os times juntam os campeões de 1979 e de 1997 com nomes de marca individual.",
+    fontes: [["Memórias do Futebol Acreano: textos", "https://memoriasdofutebolacreano.com/textos/"], ["Memórias do Futebol Acreano: verbetes", "https://memoriasdofutebolacreano.com/verbetes-de-a-a-z/"], ["A Gazeta do Acre: artilheiros do Rio Branco", "https://agazetadoacre.com/2010/03/noticias/esporte/ataque-do-rio-branco-tem-sete-titulos-de-artilheiros-no-acreano/"], ["O Alto Acre: artilharia do Campeonato Acreano", "https://oaltoacre.com/rio-branco-lidera-artilharia-do-campeonato-acreano-com-21-conquistas/"], ["Na Marca da Cal: a Copa Norte de 1997", "https://namarcadacal.com.br/ha-duas-decadas-o-rio-branco-conquistava-a-i-copa-norte-2/"], ["Wikipédia: Rio Branco Football Club", "https://pt.wikipedia.org/wiki/Rio_Branco_Football_Club"]] };
+
+  R["trem"] = { status: "pesquisa", fundacao: 1947,
+    capitao: "",
+    craques: [["Mário Sérgio", "Está na lista de ídolos do site oficial e foi titular no terceiro jogo da final do Copão da Amazônia de 1986."], ["Fanta", "Está na lista de ídolos do site oficial e foi titular no terceiro jogo da final do Copão da Amazônia de 1986."], ["Maneca", "Está na lista de ídolos do site oficial e foi titular no terceiro jogo da final do Copão da Amazônia de 1986."]],
+    times: [
+      pend("Titular"),
+      pend("Reserva"),
+      insuf("Suplente 1"),
+      insuf("Suplente 2")
+    ],
+    outros: [],
+    outrosTec: ["Roberto Foguetinho", "Vítor Jaime", "Temica", "Fran Costa"],
+    nota: "O Trem é multicampeão do Copão da Amazônia, com cinco ou seis títulos conforme a fonte, e venceu o Amapaense de 2021 a 2025. Os destaques vêm da lista de ídolos do clube e do time campeão de 1986.",
+    fontes: [["Trem Desportivo Clube: história", "https://tremdesportivoclub.com/historia/"], ["Campeões do Futebol: Trem", "https://www.campeoesdofutebol.com.br/trem_desportivo.html"], ["Wikipédia: Trem Desportivo Clube", "https://pt.wikipedia.org/wiki/Trem_Desportivo_Clube"]] };
+
+  R["sao-raimundo-rr"] = { status: "revisao", fundacao: 1963,
+    capitao: "Belão", capitaoNota: "Volante e capitão do octacampeonato roraimense, de 2016 a 2023. Chegou a 104 jogos pelo clube em 2022.",
+    craques: [["Belão", "Volante e capitão do octacampeonato roraimense. Passou de 100 jogos pelo clube em 2022."], ["Tavinho", "Meia e artilheiro do time na Série D de 2023, com quatro gols."], ["Juninho", "Atacante titular na conquista do hexacampeonato, em 2021."]],
+    times: [
+      xi("Titular", ["Chiquinho Viana", "Chegou a 14 temporadas seguidas no comando em 2024."], "Belão", [
+        ["André Regly", "Campeão roraimense de 2021."], ["Carlinhos", "Campeão roraimense de 2021."], ["Selson", "Campeão roraimense de 2021."], ["Lucão", "Campeão roraimense de 2021."], ["Maia", "Campeão roraimense de 2021."], ["Ygor", "Campeão roraimense de 2021."], ["Belão", "Capitão do octacampeonato."], ["Tavinho", "Artilheiro do time na Série D de 2023."], ["Fininho", "Campeão roraimense de 2021."], ["Juninho", "Campeão roraimense de 2021."], ["Eric", "Campeão roraimense de 2021."]], "4-4-2"),
+      pend("Reserva"),
+      insuf("Suplente 1"),
+      insuf("Suplente 2")
+    ],
+    outros: [["Marcos Felipe", "ATA"], ["Monga", "ATA"], ["Paulo Meneses", "VOL"], ["Pitoco", "GOL"], ["Teca", "VOL"], ["Gerson Viana", "ATA"]],
+    outrosTec: [],
+    nota: "O São Raimundo tem 14 títulos roraimenses, oito deles seguidos, de 2016 a 2023, e eliminou o Cuiabá na Copa do Brasil de 2023. O Titular é o time da final de 2021, a do hexacampeonato.",
+    fontes: [["Assembleia Legislativa de Roraima: o hexacampeonato", "https://al.rr.leg.br/2021/06/04/sao-raimundo-conquista-o-hexacampeonato-roraimense-com-transmissao-ao-vivo-pela-tv-assembleia-canal-57-3/"], ["Folha BV: o hexacampeonato", "https://www.folhabv.com.br/esporte/sao-raimundo-conquista-o-hexacampeonato-roraimense/"], ["Folha BV: a temporada de 2024 do São Raimundo", "https://www.folhabv.com.br/?p=398576"], ["Folha BV: Belão, 104 jogos", "https://www.folhabv.com.br/?p=84890"], ["Folha BV: Belão", "https://www.folhabv.com.br/?p=399659"], ["Wikipédia: São Raimundo (Roraima)", "https://pt.wikipedia.org/wiki/São_Raimundo_Esporte_Clube_(Roraima)"]] };
+
+  R["asa"] = { status: "revisao", fundacao: 1952,
+    capitao: "",
+    craques: [["Freitas", "Maior artilheiro do ASA, com 158 gols, e eleito maior ídolo do clube em enquete do ge."], ["Didira", "Meia revelado no clube, titular na campanha do vice da Copa do Nordeste de 2013."], ["Jaelson", "Volante que marcou o gol do título alagoano de 2000, o primeiro do ASA desde 1953."]],
+    times: [
+      xi("Titular", ["Vica", "Acesso à Série B e vice da Série C em 2009."], "", [
+        ["Gilson", "Goleiro da final do Nordeste de 2013."], ["Osmar", "Lateral do vice do Nordeste de 2013."], ["Fabiano", "Zagueiro do vice do Nordeste de 2013."], ["Edson Veneno", "Marcou no jogo do acesso de 2009."], ["Chiquinho Baiano", "Lateral do vice do Nordeste de 2013."], ["Cal", "Volante do time de 2012 e 2013."], ["Jaelson", "Gol do título alagoano de 2000."], ["Didira", "Revelado no clube e finalista em 2013."], ["Jorginho", "Meia do vice do Nordeste de 2013."], ["Freitas", "158 gols, recorde do clube."], ["Lúcio Maranhão", "21 gols pelo ASA em 2012."]], "4-4-2"),
+      pend("Reserva"),
+      insuf("Suplente 1"),
+      insuf("Suplente 2")
+    ],
+    outros: [["Léo Gamalho", "ATA"], ["Berinho", "MEI"], ["Tutti", "GOL"], ["Leandro Cardoso", "ZAG"], ["Nena", "ATA"], ["Audálio", "VOL"], ["Júnior Viçosa", "ATA"]],
+    outrosTec: ["Leandro Campos", "Paulo Roberto Guillardi"],
+    nota: "Sete vezes campeão alagoano, vice da Série C de 2009 e da Copa do Nordeste de 2013. A escolha parte da enquete de maior ídolo do ge, da lista de artilheiros e dos times de 2000, 2009 e 2013.",
+    fontes: [["ASA: história", "https://asadearapiraca.com/historia/"], ["ge: Freitas é eleito maior ídolo do ASA", "https://ge.globo.com/al/futebol/times/asa/noticia/eleito-maior-idolo-do-asa-freitas-revela-os-segredos-de-um-centroavante.ghtml"], ["BR104: as cinco maiores vitórias do ASA", "https://www.br104.com.br/esporte/cidades/asa-74-anos-relembre-as-cinco-maiores-vitorias-da-historia-do-alvinegro"], ["7Segundos: os goleadores da história do ASA", "https://www.7segundos.com.br/arapiraca/esportes/2017/03/19/8962-asa-e-seus-artilheiros-confira-os-goleadores-da-historia-do-clube"], ["Gazeta de Alagoas: Arapiraca é terra de campeões", "https://www.gazetadealagoas.com.br/esportes/853736/arapiraca-e-terra-de-campeoes"], ["Prefeitura de Arapiraca: encontro de ídolos do ASA", "https://web.arapiraca.al.gov.br/2024/04/centenario-esporte-promove-encontro-de-idolos-da-historia-do-asa-de-arapiraca/"], ["Meu Time na Rede: Criciúma 2 x 1 ASA, 2012", "https://www.meutimenarede.com.br/partidas/84/campeonato-brasileiro-serie-b/2012-09-14/criciuma-2-x-1-asa-al"]] };
+
+  R["america-rn"] = { status: "revisao", fundacao: 1915,
+    capitao: "",
+    craques: [["Souza", "Meia revelado no clube, unânime na votação de 2011 e líder do acesso à Série A em 2006."], ["Ivan Silva", "Lateral-direito sete vezes campeão estadual, presente nas duas seleções votadas do América."], ["Scala", "Zagueiro presente nas duas seleções votadas do clube, chegou em 1973 e foi campeão em 1974."]],
+    times: [
+      xi("Titular", ["Adílson Batista", "Técnico mais votado em 2011, com 40%."], "", [
+        ["Ubirajara", "Campeão em 1974 e 1975."], ["Ivan Silva", "Sete estaduais entre 1974 e 1982."], ["Scala", "Nas duas seleções votadas."], ["Gito", "Nove gols na Série A de 1997."], ["Olímpio", "Eleito para o time do Machadão."], ["Carioca", "Gol na final do Nordeste de 1998."], ["Moura", "Meia do título do Nordeste de 1998."], ["Souza", "Unânime na votação de 2011."], ["Paulo Isidoro", "Ponta mais votado em 2011."], ["Max", "Acesso à Série A em 2006."], ["Severinho", "Ponta mais votado em 2011."]], "4-3-3"),
+      xi("Reserva", ["Ferdinando Teixeira", "Eleito técnico da seleção das seleções do RN."], "", [
+        ["Rafael", "Goleiro da seleção do século."], ["Gilson", "Titular na final do Nordeste de 1998."], ["Djalma", "Zagueiro da seleção do século."], ["Lima", "Titular na final do Nordeste de 1998."], ["Sérgio Poti", "Lateral da seleção do século."], ["Baltazar", "Volante da seleção do século."], ["Hélcio", "Meio-campo da seleção do século."], ["Véscio", "Meio-campo da seleção do século."], ["Evaldo", "Irmão de Saquinho no ataque."], ["Saquinho", "65 gols pelo clube."], ["Aloísio", "Ataque da seleção do século."]], "4-3-3"),
+      pend("Suplente 1"),
+      insuf("Suplente 2")
+    ],
+    outros: [["Helinho", "ATA"], ["Marinho Apolônio", "MEI"], ["Wallace Pernambucano", "ATA"], ["Biro-Biro", "MEI"], ["Paulinho Kobayashi", "ATA"], ["Rogers", "ATA"], ["Pancinha", "ATA"]],
+    outrosTec: ["Arturzinho", "Sebastião Leônidas", "Roberto Fernandes"],
+    nota: "Campeão da Copa do Nordeste de 1998, da Série D de 2022 e de 40 estaduais. O Titular segue a votação de internautas da Tribuna do Norte em 2011 e o Reserva parte da seleção do século do clube.",
+    fontes: [["Tribuna do Norte: seleção do poema de concreto", "https://tribunadonorte.com.br/esportes/selecao-do-poema-de-concreto/"], ["Tribuna do Norte: as seleções do século", "https://tribunadonorte.com.br/?p=360654"], ["Tribuna do Norte: eleita a seleção das seleções no RN", "https://tribunadonorte.com.br/esportes/eleita-a-selecao-das-selecoes-no-rn/"], ["Vermelho de Paixão: morre Ubirajara, ex-goleiro do América", "http://www.vermelhodepaixao.com.br/2021/07/morre-ubirajara-ex-goleiro-do-america.html"], ["Wikipédia: América Futebol Clube (Rio Grande do Norte)", "https://pt.wikipedia.org/wiki/Am%C3%A9rica_Futebol_Clube_(Rio_Grande_do_Norte)"]] };
+
+  R["paulistano"] = { status: "revisao", fundacao: 1900,
+    capitao: "",
+    craques: [["Friedenreich", "Centroavante da excursão à Europa em 1925, com 12 gols em 10 jogos, e várias vezes artilheiro paulista."], ["Rubens Salles", "Centromédio seis vezes campeão paulista e autor do gol do título da Copa Roca de 1914 pela Seleção."], ["Filó", "Ponta-direita tricampeão paulista e artilheiro de 1926, depois campeão do mundo pela Itália em 1934."]],
+    times: [
+      xi("Titular", ["Rubens Salles", "Técnico na seleção histórica do Bola Clássica."], "", [
+        ["Nestor", "Campeão em 1926, 1927 e 1929."], ["Clodô", "Dez jogos na excursão de 1925."], ["Barthô", "Dez jogos na excursão de 1925."], ["Sérgio", "Dez jogos na excursão de 1925."], ["Rubens Salles", "Seis títulos paulistas."], ["Abate", "Dez jogos na excursão de 1925."], ["Filó", "Artilheiro paulista de 1926."], ["Mário", "Oito gols na excursão de 1925."], ["Friedenreich", "12 gols na excursão de 1925."], ["Seixas", "Seis jogos na excursão de 1925."], ["Netinho", "Dez jogos na excursão de 1925."]], "2-3-5"),
+      pend("Reserva"),
+      insuf("Suplente 1"),
+      insuf("Suplente 2")
+    ],
+    outros: [["Formiga", "ATA"], ["Kuntz", "GOL"], ["Orlando Pereira", "ZAG"], ["Carlito", "ZAG"], ["Nondas", "VOL"], ["Zito", "VOL"], ["Mariano", "VOL"], ["Arnaldo", "GOL"]],
+    outrosTec: ["Angelo Bernardelli"],
+    nota: "Campeão paulista 11 vezes, com o único tetra seguido da competição, de 1916 a 1919, e campeão da Copa dos Campeões de 1920. A escolha segue a seleção do Bola Clássica e o time da excursão à Europa em 1925.",
+    fontes: [["Bola Clássica: Paulistano de todos os tempos", "https://bolaclassica.wordpress.com/2025/11/13/paulistano-de-todos-os-tempos/"], ["Campeões do Futebol: os reis do futebol", "https://www.campeoesdofutebol.com.br/reis_do_futebol.html"], ["RSSSF: European Trip of CA Paulistano in 1925", "https://rsssf.org/tablesp/paultrip25.html"], ["Wikipédia: Club Athletico Paulistano", "https://pt.wikipedia.org/wiki/Club_Athletico_Paulistano"]] };
+
   window.LFB.regionais = R;
 })();

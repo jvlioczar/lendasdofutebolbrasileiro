@@ -236,21 +236,21 @@
       var y = n === 1 ? 50 : 72 - li * (72 - 13) / (n - 1);
       var row = t.jog.slice(idx, idx + m);
       row.forEach(function (j, k) {
-        var x = 12 + 76 * ((m - 1 - k) + 0.5) / m; // a lista vai da direita para a esquerda
-        out.push(playerDot(c, t, j, x, y, nums[idx + k]));
+        var x = 7 + 86 * ((m - 1 - k) + 0.5) / m; // a lista vai da direita para a esquerda
+        out.push(playerDot(c, t, j, x, y, nums[idx + k], false, m));
       });
       idx += m;
     });
     return '<div class="pitch">' + PITCH_SVG + out.join("") + "</div>";
   }
-  function playerDot(c, t, j, x, y, num, gk) {
+  function playerDot(c, t, j, x, y, num, gk, m) {
     var cap = j[0] === t.cap ? '<i class="cap-mark" title="Capitão">C</i>' : "";
     return '<div class="pl' + (gk ? " gk" : "") + '" style="left:' + x.toFixed(1) + "%;top:" + y.toFixed(1) + '%" title="' + esc(POS_NAME[j[1]] || j[1]) + '">' +
-      '<b class="shirt">' + num + cap + "</b><span>" + label(j[0]) + "</span></div>";
+      '<b class="shirt">' + num + cap + "</b><span>" + label(j[0], m > 3 ? 9 : 12) + "</span></div>";
   }
-  // nome no campo: até 13 letras numa linha; acima disso, quebra no espaço mais perto do meio
-  function label(nome) {
-    if (nome.length <= 13 || nome.indexOf(" ") < 0) return esc(nome);
+  // nome no campo: até 12 letras numa linha (9 nas linhas de quatro ou mais); acima disso, quebra no espaço mais perto do meio
+  function label(nome, max) {
+    if (nome.length <= max || nome.indexOf(" ") < 0) return esc(nome);
     var mid = nome.length / 2, best = -1;
     for (var i = 0; i < nome.length; i++) if (nome[i] === " " && (best < 0 || Math.abs(i - mid) < Math.abs(best - mid))) best = i;
     return esc(nome.slice(0, best)) + "<br>" + esc(nome.slice(best + 1));
@@ -345,7 +345,7 @@
     if (c.nota) notes.push(esc(c.nota));
     if (c.status === "revisao") notes.push("<b>Em revisão:</b> seleções montadas a partir das fontes listadas; os números citados vêm delas. As escolhas ainda podem mudar.");
     if (c.times.some(function (x) { return x.insuficiente; })) notes.push("<b>Times incompletos:</b> o clube não tem craques e ídolos suficientes para preencher todas as seleções.");
-    if (c.status === "pesquisa") notes.push("<b>Em pesquisa:</b> as quatro seleções deste time ainda serão montadas e checadas nas fontes.");
+    if (c.status === "pesquisa") notes.push("<b>Em pesquisa:</b> ainda faltam jogadores com a posição provada nas fontes para montar as seleções deste time.");
     if (c.sugerido) notes.push("<b>Sugerido:</b> clube acrescentado à lista original por sua relevância histórica.");
     if (c.coresPendentes) notes.push("Cores do clube a confirmar.");
     html += '<p class="note-box">' + notes.join(" ") + ' <a href="' + ROOT + 'sobre.html#metodo">Como as seleções são montadas</a>.</p>';
@@ -373,7 +373,7 @@
     var p = team.querySelector(".pitch, .pend-box");
     if (!p || team.hidden || innerWidth < 961) { team.style.removeProperty("--pitch-w"); return; }
     var top = p.getBoundingClientRect().top + scrollY, coach = team.querySelector(".coach");
-    var h = Math.max(320, innerHeight - top - (coach ? coach.offsetHeight + 12 : 0) - 28);
+    var h = Math.max(390, innerHeight - top - (coach ? coach.offsetHeight + 12 : 0) - 28);
     team.style.setProperty("--pitch-w", Math.round(h * 68 / 92) + "px");
   }
   window.addEventListener("resize", fitPitch);
