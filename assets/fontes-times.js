@@ -49,7 +49,9 @@
     total.innerHTML = "<strong>" + nT + "</strong> times · <strong>" + nF + "</strong> fontes";
   }
   q.addEventListener("input", render);
-  render();
+  // a lista já vem pronta no HTML (lendas-tools/gerar.html); só redesenha quando há filtro
+  if (q.value || !list.firstElementChild) render();
+  L.htmlFontes = function () { render(); return { lista: list.innerHTML, total: total.innerHTML }; };
   function flash() {
     var el = location.hash && document.getElementById(location.hash.slice(1));
     if (!el) return;

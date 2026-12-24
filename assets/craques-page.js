@@ -142,12 +142,26 @@
   }
   function gravarHash() { history.replaceState(null, "", "#" + (estado.time ? estado.time + "/" : "") + estado.pos); }
 
+  // rankings do Brasil inteiro numa posição
+  function itensBrasil(g) {
+    return g.lista.slice(0, LIMITE[g.id] || 6).map(function (p, i) {
+      var pres = presencas(p[0], g.pos === "TÉC");
+      return '<li class="rank-item"><span class="rank-n">' + (i + 1) + "º</span><div><h3>" + nomeLink(null, p[0]) + "</h3>" +
+        '<p class="rank-meta">' + esc([p[1], p[2]].filter(Boolean).join(" · ")) + "</p><p>" + esc(p[3]) + "</p>" + awardsHTML(p[0]) +
+        (pres.length ? '<p class="rank-in"><span>Nas seleções do LFB:</span> ' + pres.join("") + "</p>" : "") + "</div></li>";
+    });
+  }
+  function blocoLista(g, itens) {
+    return '<h2 class="pos-title">' + esc(g.nome) + " <small>top " + (LIMITE[g.id] || 6) + "</small></h2>" +
+      (itens.length ? '<ol class="rank">' + itens.join("") + "</ol>" : '<p class="muted">Ainda não há nomes nesta posição para este time.</p>');
+  }
+
   function render() {
     sel.value = estado.time;
     var c = estado.time ? comTimes.filter(function (x) { return x.id === estado.time; })[0] : null;
     var g = GRUPOS.filter(function (x) { return x.id === estado.pos; })[0];
     [].forEach.call(tabs.children, function (b) { b.setAttribute("aria-selected", b.dataset.id === g.id); });
-    var lim = LIMITE[g.id] || 6, tec = g.pos === "TÉC", itens;
+    var lim = LIMITE[g.id] || 6, itens;
 
     if (c) {
       var xis = c.times.slice(0, 2).filter(function (t) { return !t.pendente; });
@@ -159,16 +173,10 @@
       $("#cq-intro").innerHTML = "Os melhores de cada posição na história do " + esc(c.nome) + ", na ordem das seleções do time (Titular, Reserva e suplentes) e depois dos outros nomes. <a href=\"times/" + c.id + ".html\">Ver a página do time</a>.";
     } else {
       xiBox.innerHTML = blocoSelecao(selecaoBrasil(), null, "Seleção de todos os tempos do futebol brasileiro");
-      itens = g.lista.slice(0, lim).map(function (p, i) {
-        var pres = presencas(p[0], tec);
-        return '<li class="rank-item"><span class="rank-n">' + (i + 1) + "º</span><div><h3>" + nomeLink(null, p[0]) + "</h3>" +
-          '<p class="rank-meta">' + esc([p[1], p[2]].filter(Boolean).join(" · ")) + "</p><p>" + esc(p[3]) + "</p>" + awardsHTML(p[0]) +
-          (pres.length ? '<p class="rank-in"><span>Nas seleções do LFB:</span> ' + pres.join("") + "</p>" : "") + "</div></li>";
-      });
+      itens = itensBrasil(g);
       $("#cq-intro").innerHTML = "Os maiores jogadores e técnicos brasileiros de todos os tempos em cada posição, tenham ou não entrado nas seleções dos times. A seleção de todos os tempos reúne os primeiros de cada ranking no Titular e os segundos no Reserva.";
     }
-    list.innerHTML = '<h2 class="pos-title">' + esc(g.nome) + " <small>top " + lim + "</small></h2>" +
-      (itens.length ? '<ol class="rank">' + itens.join("") + "</ol>" : '<p class="muted">Ainda não há nomes nesta posição para este time.</p>');
+    list.innerHTML = blocoLista(g, itens);
     document.title = (c ? c.nome + " · " : "") + g.nome + " · Craques · Lendas do Futebol Brasileiro";
   }
 
@@ -179,4 +187,8 @@
   sel.addEventListener("change", function () { estado.time = sel.value; gravarHash(); render(); });
   window.addEventListener("hashchange", function () { lerHash(); render(); });
   lerHash(); render();
+  // o que o gerador (lendas-tools/gerar.html) grava em craques.html, para ler sem JavaScript: todas as posições de uma vez
+  L.htmlCraques = function () {
+    return { times: sel.innerHTML, abas: tabs.innerHTML, xi: xiBox.innerHTML, lista: GRUPOS.map(function (g) { return blocoLista(g, itensBrasil(g)); }).join("") };
+  };
 })();
