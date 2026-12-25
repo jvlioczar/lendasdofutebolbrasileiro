@@ -90,24 +90,25 @@
     '<rect x="2" y="2" width="64" height="88"/><line x1="2" y1="46" x2="66" y2="46"/><circle cx="34" cy="46" r="8"/>' +
     '<rect x="14" y="2" width="40" height="14"/><rect x="24" y="2" width="20" height="5"/><path d="M27 16 A8 8 0 0 0 41 16"/>' +
     '<rect x="14" y="76" width="40" height="14"/><rect x="24" y="85" width="20" height="5"/><path d="M27 76 A8 8 0 0 1 41 76"/></g></svg>';
-  function label(nome) {
-    if (nome.length <= 13 || nome.indexOf(" ") < 0) return esc(nome);
+  // como na página do time: até 12 letras numa linha (9 nas linhas de quatro ou mais); acima disso, quebra no espaço
+  function label(nome, max) {
+    if (nome.length <= max || nome.indexOf(" ") < 0) return esc(nome);
     var mid = nome.length / 2, best = -1;
     for (var i = 0; i < nome.length; i++) if (nome[i] === " " && (best < 0 || Math.abs(i - mid) < Math.abs(best - mid))) best = i;
     return esc(nome.slice(0, best)) + "<br>" + esc(nome.slice(best + 1));
   }
   function campo(t) {
     var lines = FORMS[t.formacao] || FORMS["4-3-3"], out = [], idx = 1, n = lines.length;
-    out.push(dot(t.jog[0], 50, 90, true));
+    out.push(dot(t.jog[0], 50, 90, 12, true));
     lines.forEach(function (m, li) {
       var y = 72 - li * (72 - 13) / (n - 1);
-      t.jog.slice(idx, idx + m).forEach(function (j, k) { out.push(dot(j, 12 + 76 * ((m - 1 - k) + 0.5) / m, y)); });
+      t.jog.slice(idx, idx + m).forEach(function (j, k) { out.push(dot(j, 7 + 86 * ((m - 1 - k) + 0.5) / m, y, m >= 4 ? 9 : 12)); });
       idx += m;
     });
     return '<div class="pitch">' + PITCH_SVG + out.join("") + "</div>";
   }
-  function dot(j, x, y, gk) {
-    return '<div class="pl' + (gk ? " gk" : "") + '" style="left:' + x.toFixed(1) + "%;top:" + y.toFixed(1) + '%"><b class="shirt">' + esc(j[1]) + "</b><span>" + label(j[0]) + "</span></div>";
+  function dot(j, x, y, max, gk) {
+    return '<div class="pl' + (gk ? " gk" : "") + '" style="left:' + x.toFixed(1) + "%;top:" + y.toFixed(1) + '%"><b class="shirt">' + esc(j[1]) + "</b><span>" + label(j[0], max) + "</span></div>";
   }
   // cores das camisas: as do clube; na visão Brasil, o amarelo e o verde da Seleção
   function cores(clube) {

@@ -78,7 +78,7 @@
   function torcida(c) { var t = torcidas(c); return t.length ? t[0].v : null; }
   // link para a Wikipédia em português, quando a página do jogador foi encontrada e conferida
   function wk(c, nome) {
-    var t = WIKI[c.id + "|" + nome] || WIKI["*|" + nome];
+    var t = WIKI[c.id + "|" + nome];
     return t ? '<a class="wk" href="https://pt.wikipedia.org/wiki/' + encodeURIComponent(t.replace(/ /g, "_")) + '" target="_blank" rel="noopener" title="Wikipédia: ' + esc(t) + '">' + esc(nome) + "</a>" : esc(nome);
   }
   function lum(hex) {

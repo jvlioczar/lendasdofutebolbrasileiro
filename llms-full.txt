@@ -2,7 +2,7 @@
 
 > O Lendas do Futebol Brasileiro monta as seleções de todos os tempos da Seleção Brasileira e de clubes de todos os 27 estados do Brasil. Cada time tem quatro seleções (Titular, Reserva, Suplente 1 e Suplente 2), cada uma com seu treinador, além do capitão de todos os tempos, dos três maiores craques e de outros nomes. As escolhas pesam marcas individuais (prêmios mundiais, artilharias, recordes de jogos), marcas coletivas (títulos) e representação popular (idolatria da torcida), com fontes listadas em cada time. Clubes sem ídolos suficientes podem ter menos seleções. O site é em português e é um projeto de Julio Cesar Prava, parte da BiblioVerse.
 
-Atualizado em 2026-12-24. Site: https://lendasdofutebolbrasileiro.biblioverse.org/. Posições: GOL goleiro, LD lateral-direito, ZAG zagueiro, LE lateral-esquerdo, VOL volante, MEI meia, PD ponta-direita, PE ponta-esquerda, ATA centroavante, TÉC técnico. Os técnicos de cada clube seguem a ordem de títulos conquistados no clube. Os clubes ainda em pesquisa não aparecem aqui.
+Atualizado em 2026-12-25. Site: https://lendasdofutebolbrasileiro.biblioverse.org/. Posições: GOL goleiro, LD lateral-direito, ZAG zagueiro, LE lateral-esquerdo, VOL volante, MEI meia, PD ponta-direita, PE ponta-esquerda, ATA centroavante, TÉC técnico. Os técnicos de cada clube seguem a ordem de títulos conquistados no clube. Os clubes ainda em pesquisa não aparecem aqui.
 
 # Os melhores do futebol brasileiro por posição
 
@@ -1123,7 +1123,7 @@ O clube não tem craques e ídolos suficientes para preencher este time.
 
 O clube não tem craques e ídolos suficientes para preencher este time.
 
-Outros nomes que poderiam estar nas seleções do Paulistano: Zonzo (PD), Botelho (MEI), Cassiano (PE), Formiga (ATA), Kuntz (GOL), Orlando Pereira (ZAG), Carlito (ZAG), Nondas (VOL), Zito (VOL), Mariano (VOL), Arnaldo (GOL), Angelo Bernardelli (TÉC).
+Outros nomes que poderiam estar nas seleções do Paulistano: Zonzo (PD), Botelho (MEI), Cassiano (PE), Formiga (PD), Kuntz (GOL), Orlando Pereira (ZAG), Carlito (ZAG), Nondas (VOL), Zito (VOL), Mariano (VOL), Arnaldo (GOL), Angelo Bernardelli (TÉC).
 
 Fontes: Bola Clássica: Paulistano de todos os tempos <https://bolaclassica.wordpress.com/2025/11/13/paulistano-de-todos-os-tempos/>; Campeões do Futebol: os reis do futebol <https://www.campeoesdofutebol.com.br/reis_do_futebol.html>; RSSSF: European Trip of CA Paulistano in 1925 <https://rsssf.org/tablesp/paultrip25.html>; Wikipédia: Club Athletico Paulistano <https://pt.wikipedia.org/wiki/Club_Athletico_Paulistano>; História do Futebol: Copa dos Campeões Estaduais de 1920 <https://historiadofutebol.com/blog/?p=104537>; RSSSF Brasil: Copa dos Campeões Estaduais de 1920 <https://rsssfbrasil.com/tablesae/ccest1920.htm>.
 
@@ -4164,6 +4164,43 @@ O clube não tem craques e ídolos suficientes para preencher este time.
 Outros nomes que poderiam estar nas seleções do Rio Branco-AC: Tadeu (VOL), Zé Marco (VOL), Jorge Cubu (LE), Bruno Couro Velho (ATA), Gil (PD), Marcelo Brás (ATA), Venícius (ATA), Adalberto (MEI), Paulo Roberto (TÉC).
 
 Fontes: Memórias do Futebol Acreano: textos <https://memoriasdofutebolacreano.com/textos/>; Memórias do Futebol Acreano: verbetes <https://memoriasdofutebolacreano.com/verbetes-de-a-a-z/>; A Gazeta do Acre: artilheiros do Rio Branco <https://agazetadoacre.com/2010/03/noticias/esporte/ataque-do-rio-branco-tem-sete-titulos-de-artilheiros-no-acreano/>; O Alto Acre: artilharia do Campeonato Acreano <https://oaltoacre.com/rio-branco-lidera-artilharia-do-campeonato-acreano-com-21-conquistas/>; Na Marca da Cal: a Copa Norte de 1997 <https://namarcadacal.com.br/ha-duas-decadas-o-rio-branco-conquistava-a-i-copa-norte-2/>; Wikipédia: Rio Branco Football Club <https://pt.wikipedia.org/wiki/Rio_Branco_Football_Club>.
+
+## Trem
+
+Página: https://lendasdofutebolbrasileiro.biblioverse.org/times/trem.html
+Cidade: Macapá, Amapá. Fundado em 1947.
+Os 3 maiores craques: 1º Mário Sérgio (Meio-campista do clube nas décadas de 1980 e 1990, na lista de ídolos do site oficial); 2º Sené (Centroavante campeão, artilheiro e melhor jogador do Copão da Amazônia de 1985); 3º Nerivaldo (Lateral-esquerdo campeão do Copão da Amazônia de 1985 a 1988).
+
+### Titular (4-4-2)
+
+- GOL · Camecran: Goleiro do Copão de 1980 e da final de 1986.
+- LD · Faustino: Campeão amapaense de 1984.
+- ZAG · João Oliveira: Zagueiro campeão do Copão pelo clube no fim dos anos 1980.
+- ZAG · Turíbio: Zagueiro central campeão amapaense de 1952.
+- LE · Nerivaldo: Quatro títulos do Copão, de 1985 a 1988.
+- VOL · Roberto Foguetinho: Volante formado no clube, campeão amapaense de 1984.
+- VOL · Zezinho Farias: Volante do clube de 1980 a 1985.
+- MEI · Mário Sérgio: Meio-campista das décadas de 1980 e 1990.
+- MEI · Jorginho Macapá: Meia-atacante formado no clube, ao lado de Mário Sérgio e Roberto Foguetinho.
+- ATA · Sené: Artilheiro e melhor jogador do Copão de 1985.
+- ATA · João de Deus: Artilheiro do Copão de 1980.
+- Técnico · Manga: Dirigiu Roberto Foguetinho, Vítor Jaime e Mário Sérgio no clube.
+
+### Reserva
+
+Em pesquisa.
+
+### Suplente 1
+
+O clube não tem craques e ídolos suficientes para preencher este time.
+
+### Suplente 2
+
+O clube não tem craques e ídolos suficientes para preencher este time.
+
+Outros nomes que poderiam estar nas seleções do Trem: Vítor Jaime (LE), Roberto Foguetinho (TÉC), Vítor Jaime (TÉC), Temica (TÉC), Fran Costa (TÉC).
+
+Fontes: Trem Desportivo Clube: história <https://tremdesportivoclub.com/historia/>; Campeões do Futebol: Trem <https://www.campeoesdofutebol.com.br/trem_desportivo.html>; Wikipédia: Trem Desportivo Clube <https://pt.wikipedia.org/wiki/Trem_Desportivo_Clube>; Tribuna Amapaense: Camecran <https://tribunaamapaense.blogspot.com/2013/09/camecran-jose-da-silva-goleiro-reinaldo.html>; Tribuna Amapaense: Faustino <https://tribunaamapaense.blogspot.com/2012/01/atleta-do-passado-manoel-reis-o.html>; Tribuna Amapaense: João Oliveira <https://tribunaamapaense.blogspot.com/2013/01/atleta-do-passado-joao-oliveira.html>; Porta-Retrato: Turíbio Guimarães <https://porta-retrato-ap.blogspot.com/2018/11/foto-memoria-do-esporte-amapaense-ex.html>; Tribuna Amapaense: Nerivaldo <https://tribunaamapaense.blogspot.com/2019/06/atleta-do-passadp-nerivaldo-de-jesus.html>; Tribuna Amapaense: Roberto Foguetinho <https://tribunaamapaense.blogspot.com/2013/08/atleta-do-passado-roberto-damasceno.html>; Tribuna Amapaense: Zezinho Farias <https://tribunaamapaense.blogspot.com/2013/07/atleta-do-passado.html>; Tribuna Amapaense: Lico e Mário Sérgio <https://tribunaamapaense.blogspot.com/2019/07/craque-da-semana.html>; Tribuna Amapaense: João de Deus <https://tribunaamapaense.blogspot.com/2019/02/atleta-do-passado-joao-de-deus-silva.html>; Tribuna Amapaense: Jorginho Macapá <https://tribunaamapaense.blogspot.com/2019/02/atleta-do-passado_15.html>; Tribuna Amapaense: Sené <https://tribunaamapaense.blogspot.com/2018/12/atleta-do-passado.html>; Porta-Retrato: Manga <https://porta-retrato-ap.blogspot.com/2024/09/relembrandohomenagem-historia-e.html>; Trem Desportivo Clube: o título de 2025 <https://tremdesportivoclub.com/trem-e-pentacampeao-amapense/>.
 
 ## São Raimundo-RR
 

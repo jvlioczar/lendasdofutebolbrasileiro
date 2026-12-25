@@ -4,7 +4,7 @@
 
 O Lendas do Futebol Brasileiro monta as seleções de todos os tempos da Seleção Brasileira e de clubes de todos os 27 estados do Brasil. Cada time tem quatro seleções (Titular, Reserva, Suplente 1 e Suplente 2), cada uma com seu treinador, além do capitão de todos os tempos, dos três maiores craques e de outros nomes. As escolhas pesam marcas individuais (prêmios mundiais, artilharias, recordes de jogos), marcas coletivas (títulos) e representação popular (idolatria da torcida), com fontes listadas em cada time. Clubes sem ídolos suficientes podem ter menos seleções. O site é em português e é um projeto de Julio Cesar Prava, parte da BiblioVerse.
 
-Atualizado em 2026-12-24. Todas as seleções em texto corrido: [llms-full.txt](https://lendasdofutebolbrasileiro.biblioverse.org/llms-full.txt).
+Atualizado em 2026-12-25. Todas as seleções em texto corrido: [llms-full.txt](https://lendasdofutebolbrasileiro.biblioverse.org/llms-full.txt).
 
 ## Páginas principais
 
@@ -83,6 +83,7 @@ Atualizado em 2026-12-24. Todas as seleções em texto corrido: [llms-full.txt](
 - [Tocantinópolis (Tocantinópolis, TO)](https://lendasdofutebolbrasileiro.biblioverse.org/times/tocantinopolis.html): 1 de 4 seleções montadas; maiores craques: Everson Bilau, Jheimy e Alan Maia
 - [Porto Velho (Porto Velho, RO)](https://lendasdofutebolbrasileiro.biblioverse.org/times/porto-velho.html): 1 de 4 seleções montadas; maiores craques: Digão, Emerson Bacas e Yan Philippe
 - [Rio Branco-AC (Rio Branco, AC)](https://lendasdofutebolbrasileiro.biblioverse.org/times/rio-branco-ac.html): 2 de 4 seleções montadas; maiores craques: Juliano César, Testinha e Palmiro
+- [Trem (Macapá, AP)](https://lendasdofutebolbrasileiro.biblioverse.org/times/trem.html): 1 de 4 seleções montadas; maiores craques: Mário Sérgio, Sené e Nerivaldo
 - [São Raimundo-RR (Boa Vista, RR)](https://lendasdofutebolbrasileiro.biblioverse.org/times/sao-raimundo-rr.html): 2 de 4 seleções montadas; maiores craques: Belão, Tavinho e Juninho; capitão: Belão
 - [Operário-MS (Campo Grande, MS)](https://lendasdofutebolbrasileiro.biblioverse.org/times/operario-ms.html): 2 de 4 seleções montadas; maiores craques: Manga, Arturzinho e Lima
 - [Comercial-MS (Campo Grande, MS)](https://lendasdofutebolbrasileiro.biblioverse.org/times/comercial-ms.html): 2 de 4 seleções montadas; maiores craques: Cido, Búfalo Gil e Diogo
@@ -92,4 +93,4 @@ Atualizado em 2026-12-24. Todas as seleções em texto corrido: [llms-full.txt](
 
 ## Optional
 
-Clubes ainda em pesquisa (seleções a montar): Trem (AP).
+Clubes ainda em pesquisa (seleções a montar): .
